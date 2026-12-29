@@ -4,7 +4,7 @@ import type { Soegning } from '../supabase/functions/jobagent/match'
 import { SUPABASE_KEY, SUPABASE_URL } from './config'
 
 export const sb = SUPABASE_URL ? createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { flowType: 'pkce' } }) : null
-export type Agent = { id: string; navn: string; soegning: Soegning; hyppighed: 'straks' | 'daglig' | 'ugentlig'; aktiv: boolean }
+export type Agent = { id: string; navn: string; soegning: Soegning; hyppighed: 'straks' | 'daglig' | 'ugentlig'; aktiv: boolean; sidst_set: string }
 
 export const lager = {
   hent<V>(k: string, d: V): V { try { return (JSON.parse(localStorage.getItem(k) ?? 'null') as V) ?? d } catch { return d } },
@@ -28,7 +28,7 @@ export function useKonto() {
   }, [])
 
   const hentAgenter = useCallback(async () => {
-    const r = await sb!.from('jobagenter').select('id,navn,soegning,hyppighed,aktiv').order('oprettet')
+    const r = await sb!.from('jobagenter').select('id,navn,soegning,hyppighed,aktiv,sidst_set').order('oprettet')
     if (r.data) setAgenter(r.data as Agent[])
   }, [])
 
@@ -50,7 +50,7 @@ export function useKonto() {
     const r = fandtes ? await sb.from('gemte_job').delete().eq('job_id', job) : await sb.from('gemte_job').insert({ job_id: job })
     if (r.error) setGemte(gemte)
   }
-  const opretAgent = async (a: Omit<Agent, 'id' | 'aktiv'>, sprog: string) => { const r = await sb!.from('jobagenter').insert({ ...a, sprog }); if (!r.error) await hentAgenter(); return !r.error }
+  const opretAgent = async (a: Omit<Agent, 'id' | 'aktiv' | 'sidst_set'>, sprog: string) => { const r = await sb!.from('jobagenter').insert({ ...a, sprog }); if (!r.error) await hentAgenter(); return !r.error }
   const retAgent = async (aid: string, v: Partial<Agent>) => { await sb!.from('jobagenter').update(v).eq('id', aid); await hentAgenter() }
   const sletAgent = async (aid: string) => { await sb!.from('jobagenter').delete().eq('id', aid); await hentAgenter() }
   const logUd = async () => { await sb!.auth.signOut(); setGemte([]) }

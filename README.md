@@ -13,14 +13,18 @@ Der gemmes kun fakta (titel, arbejdsgiver, sted, frist). Annoncetekst, billeder 
 Svarer en kilde ikke, vises dens seneste liste. En kilde fjernes ved at slette dens linje i `KILDER` nederst i `hent/kilder.mjs`.
 
 ## Database
-Brugere og jobagenter ligger i samme Supabase-projekt som init.gl (`cozygdgasiigkujiuknr`) og deler login med det. Tabeller: `jobagenter`, `gemte_job`, `jobagent_sendt`.
+Jobsiden har sit eget Supabase-projekt (`uayykpeszaokzyeajjoh`), adskilt fra init.gl. Kør filerne i `supabase/migrations/` i rækkefølge.
+Administratorer står i tabellen `admins`. Tilføj en, når personen har oprettet en bruger: `insert into admins(user_id) select id from auth.users where email = '...';`
 Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` er sat ind i `index.ts`. Ret begge steder.
 
 ## Job fra virksomheder og statistik
-Virksomheder opretter job på `#opret`. En administrator godkender dem på `#admin`, hvor besøgstallene også ligger. Administratorer er dem, som `public.er_admin()` fra init.gl godkender.
-Tabeller: `virksomhedsjob`, `jobside_log`. Besøgstal gemmes uden cookies, IP-adresser og id.
+Virksomheder opretter job på `#opret`. En administrator godkender dem på `#admin`, hvor besøgstallene også ligger. Administratoren kan også fremhæve job, skjule opslag, som en kilde vil have fjernet, og læse beskeder fra kontaktformularen.
+Tabeller: `virksomhedsjob`, `jobside_log`, `skjulte_job`, `beskeder`. Besøgstal gemmes uden cookies, IP-adresser og id.
 
 ## Opsætning af jobagent
 1. Kør SQL-filen i `supabase/migrations/` i Supabase.
 2. Udgiv funktionen `jobagent` (uden JWT-krav) med hemmelighederne `RESEND_API_KEY`, `MAIL_FRA` og `SITE_URL`.
 3. Sæt `SUPABASE_URL` og nøglen i `src/config.ts` og repo-variablen `SUPABASE_URL` i GitHub Actions.
+
+## Før siden udgives
+Udfyld `ANSVARLIG` i `src/config.ts`, så privatlivspolitikken viser, hvem der står bag.

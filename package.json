@@ -12,6 +12,7 @@
     "test": "node --test hent/hent.test.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/familjen-grotesk": "^6.0.1",
     "@supabase/supabase-js": "^2.121.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

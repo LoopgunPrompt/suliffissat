@@ -5,7 +5,7 @@ export type Job = {
   kilder: { navn: string; url: string }[]; set: string; opslag?: string
 }
 /** Job, som en virksomhed selv har oprettet på siden. */
-export type Opslag = { id: string; titel: string; firma: string; by: string; kommune: string; branche: string; beskrivelse: string; ansoeg: string; frist: string; bolig: boolean; deltid: boolean; midlertidig: boolean; laerling: boolean; godkendt_tid: string }
+export type Opslag = { id: string; titel: string; firma: string; by: string; kommune: string; branche: string; beskrivelse: string; ansoeg: string; frist: string; bolig: boolean; deltid: boolean; midlertidig: boolean; laerling: boolean; godkendt_tid: string; fremhaevet_til?: string | null }
 export const egetId = (id: string) => 'e' + id.replace(/-/g, '').slice(0, 15)
 export const fraOpslag = (o: Opslag, side: string): Job => ({
   id: egetId(o.id), titel: o.titel, under: '', firma: o.firma, by: o.by, kommune: o.kommune, branche: o.branche, opslaaet: o.godkendt_tid.slice(0, 10), frist: o.frist,
@@ -28,3 +28,6 @@ export function passer(j: Job, s: Soegning): boolean {
 export function overskrift(j: Job): string {
   return j.under && j.under.length <= 110 && j.under.toLowerCase().includes(j.titel.toLowerCase().slice(0, 6)) ? j.under : j.titel
 }
+/** Fjerner opslag, som en kilde har bedt om at få taget ned. Ligger jobbet også hos en anden kilde, bliver det stående der. */
+export const udenSkjulte = (jobs: Job[], skjulte: Set<string>): Job[] =>
+  skjulte.size ? jobs.map(j => ({ ...j, kilder: j.kilder.filter(k => !skjulte.has(k.url)) })).filter(j => j.kilder.length) : jobs

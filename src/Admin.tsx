@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useState } from 'react'
 import { KontoForm } from './Dialoger'
+import { Drift, type KildeStatus } from './Drift'
 import { sb, type Konto } from './konto'
 import { OpslagVis } from './Opret'
+import type { Job } from '../supabase/functions/jobagent/match'
 import type { Tekst } from './tekst'
 import type { EgetJob, Statistik } from './virksomhed'
 
 type Raekke = { job: EgetJob; email: string }
-const SIDER: Record<string, string> = { '': 'Forsiden', loen: 'Tjek din løn', opret: 'Opret job', 'min-side': 'Min side' }
+const SIDER: Record<string, string> = { '': 'Forsiden', loen: 'Tjek din løn', opret: 'Opret job', 'min-side': 'Min side', kontakt: 'Kontakt', privatliv: 'Privatliv' }
+const iDag = (plus = 0) => new Date(Date.now() + plus * 864e5).toISOString().slice(0, 10)
 const tal = (n: number) => new Intl.NumberFormat('da-DK').format(n)
 
 function Liste({ titel, data, tom }: { titel: string; data: { navn: string; antal: number }[]; tom: string }) {
@@ -15,7 +18,7 @@ function Liste({ titel, data, tom }: { titel: string; data: { navn: string; anta
 }
 
 /** Kun for administratorer. Rettighederne håndhæves i databasen, ikke her. */
-export function Admin({ t, konto, fmt, titelPaa, aendret }: { t: Tekst; konto: Konto; fmt: (d: string) => string; titelPaa: (id: string) => string; aendret: () => void }) {
+export function Admin({ t, konto, fmt, titelPaa, aendret, jobs, kilder }: { jobs: Job[]; kilder: KildeStatus[]; t: Tekst; konto: Konto; fmt: (d: string) => string; titelPaa: (id: string) => string; aendret: () => void }) {
   const [dage, setDage] = useState(30), [st, setSt] = useState<Statistik | null>(null), [job, setJob] = useState<Raekke[]>([]), [fejl, setFejl] = useState('')
   const [aaben, setAaben] = useState(''), [grund, setGrund] = useState(''), [peg, setPeg] = useState(-1)
   const admin = konto.admin
@@ -61,8 +64,9 @@ export function Admin({ t, konto, fmt, titelPaa, aendret }: { t: Tekst; konto: K
             <Liste titel="Enheder" data={st.enheder.map(x => ({ ...x, navn: x.navn === 'mobil' ? 'Mobil' : 'Computer' }))} tom="Ingen besøg endnu." />
           </div></>}
       </section>
+      <Drift {...{ jobs, kilder, dage, fmt, aendret }} />
       {resten.length > 0 && <section><h2>Øvrige virksomhedsjob</h2><ul className="agenter">{resten.map(({ job: j, email }) => (
-        <li key={j.id}><div><h3>{j.titel}</h3><p>{j.firma}, {email}, frist {fmt(j.frist)}</p></div><span className={`status ${j.status}`}>{t.job.status[j.status]}</span>{j.status === 'godkendt' && <div className="goer"><button type="button" onClick={() => void afgoer(j.id, { status: 'lukket' })}>Tag jobbet af siden</button></div>}</li>))}</ul></section>}
+        <li key={j.id}><div><h3>{j.titel}</h3><p>{j.firma}, {email}, frist {fmt(j.frist)}</p></div><span className={`status ${j.status}`}>{t.job.status[j.status]}</span>{j.status === 'godkendt' && <div className="goer"><button type="button" onClick={() => void afgoer(j.id, { status: 'lukket' })}>Tag jobbet af siden</button>{j.fremhaevet_til && j.fremhaevet_til >= iDag() ? <><span>Fremhævet til {fmt(j.fremhaevet_til)}</span><button type="button" onClick={() => void afgoer(j.id, { fremhaevet_til: null })}>Stop fremhævning</button></> : <><button type="button" onClick={() => void afgoer(j.id, { fremhaevet_til: iDag(14) })}>Fremhæv i 14 dage</button><button type="button" onClick={() => void afgoer(j.id, { fremhaevet_til: iDag(30) })}>Fremhæv i 30 dage</button></>}</div>}</li>))}</ul></section>}
     </main>
   )
 }

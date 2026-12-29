@@ -1,11 +1,12 @@
 // Sender jobagenternes mails. Kaldes af GitHub Actions efter hver indsamling.
 // Kaldet er åbent, men ufarligt: hvert job sendes højst én gang pr. agent, og hyppigheden overholdes altid.
 import { createClient } from 'npm:@supabase/supabase-js@2'
-import { fraOpslag, overskrift, passer, type Job, type Opslag, type Soegning } from './match.ts'
+import { fraOpslag, overskrift, passer, udenSkjulte, type Job, type Opslag, type Soegning } from './match.ts'
 
 const DATA = 'https://raw.githubusercontent.com/LoopgunPrompt/suliffissat/main/data/jobs.json'
 const env = (n: string) => Deno.env.get(n) ?? ''
-const db = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } })
+const noegle = env('SUPABASE_SERVICE_ROLE_KEY') || (Object.values(JSON.parse(env('SUPABASE_SECRET_KEYS') || '{}'))[0] as string)
+const db = createClient(env('SUPABASE_URL'), noegle, { auth: { persistSession: false } })
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!)
 const TIMER: Record<string, number> = { straks: 0, daglig: 23, ugentlig: 24 * 7 - 1 }
 type Agent = { id: string; user_id: string; navn: string; soegning: Soegning; hyppighed: string; sprog: string; oprettet: string; sidst_sendt: string | null; afmeld: string }
@@ -34,7 +35,8 @@ Deno.serve(async req => {
   if (req.method !== 'POST') return new Response('POST', { status: 405 })
   if (!env('RESEND_API_KEY') || !env('MAIL_FRA') || !side) return Response.json({ fejl: 'RESEND_API_KEY, MAIL_FRA eller SITE_URL mangler' }, { status: 503 })
 
-  const { jobs } = await (await fetch(DATA)).json() as { jobs: Job[] }
+  const { data: skjulte } = await db.from('skjulte_job').select('url')
+  const jobs = udenSkjulte((await (await fetch(DATA)).json() as { jobs: Job[] }).jobs, new Set((skjulte ?? []).map(x => x.url as string)))
   const { data: egne } = await db.from('virksomhedsjob').select('*').eq('status', 'godkendt').gte('frist', new Date().toISOString().slice(0, 10)).limit(1000)
   jobs.push(...((egne ?? []) as Opslag[]).map(o => fraOpslag(o, side)))
   const { data: agenter, error } = await db.from('jobagenter').select('*').eq('aktiv', true).limit(1000)

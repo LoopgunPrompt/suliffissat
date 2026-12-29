@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap');
+@import '@fontsource-variable/familjen-grotesk';
 :root { --ink: #14262e; --sky: #24485f; --ice: #e8eff2; --line: #cbd8de; --mute: #4c626d;
-  font: 400 17px/1.45 'Familjen Grotesk', system-ui, sans-serif; color: var(--ink); background: #fff; }
+  font: 400 17px/1.45 'Familjen Grotesk Variable', system-ui, sans-serif; color: var(--ink); background: #fff; }
 * { box-sizing: border-box; margin: 0; }
 button, input, select { font: inherit; color: inherit; }
 button, select, label { cursor: pointer; }
@@ -11,7 +11,7 @@ header.lav :focus-visible { outline-color: #ffd36b; }
 .handel { color: #b3271e; } .skole { color: #7d2f4a; } .sundhed { color: #e2a516; } .teknik { color: #2c7550; } .hav { color: #2a6fb0; } .hotel { color: #c65d21; } .kontor { color: #6d8794; } .sikkerhed { color: #33424a; }
 
 header { position: relative; background: #f3b3c8; } header > .wrap { position: relative; }
-.fjord { position: absolute; inset: 0; overflow: hidden; background: #fff; } .fjord img, .fjord svg { position: absolute; left: 0; width: 100%; display: block; } .fjord img { top: 0; height: calc(100% - 92px); object-fit: cover; object-position: 30% 0; } .fjord svg { bottom: 0; height: 134px; }
+.fjord { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(#f3b3c8, #fbe3d6 70%, #fff); } .fjord img, .fjord svg { position: absolute; left: 0; width: 100%; display: block; } .fjord img { top: 0; height: calc(100% - 92px); object-fit: cover; object-position: 30% 0; } .fjord svg { bottom: 0; height: 134px; }
 header:not(.lav) :is(.logo, .menu button, h1) { color: var(--ink); } header:not(.lav) :focus-visible { outline-color: var(--ink); }
 .top { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; color: #fff; }
 .logo { font-size: 22px; letter-spacing: -.01em; font-weight: 700; background: none; border: 0; padding: 8px 0; }
@@ -103,6 +103,12 @@ textarea { font: inherit; color: inherit; width: 100%; padding: 11px 12px; borde
 .akse { display: flex; justify-content: space-between; margin-top: 6px; color: var(--mute); } .lister { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 48px; margin-top: 40px; } .lister > div { min-width: 0; }
 .toplist { list-style: none; padding: 0; margin-top: 8px; } .toplist li { position: relative; display: flex; justify-content: space-between; gap: 16px; padding: 7px 0 10px; } .toplist span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .toplist i { position: absolute; left: 0; bottom: 3px; height: 3px; background: #2a6fb0; }
 .menu [aria-current] { color: #fff; font-weight: 700; }
+
+.jobs .fremh { background: #fff6dc; margin-inline: -12px; padding-inline: 12px; } h3 .annonce { background: var(--ink); color: #fff; }
+.bred { max-width: 620px; } .form select { width: 100%; height: 48px; padding: 0 10px; border-radius: 4px; font-weight: 400; } .form textarea { font-weight: 400; }
+.politik section { margin-top: 28px; } .politik h2 { font-size: 21px; margin-bottom: 4px; } .politik p { max-width: 68ch; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-variant-numeric: tabular-nums; } th, td { text-align: left; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); } th { border-bottom: 2px solid var(--ink); }
+.soeg { width: 100%; max-width: 620px; margin: 12px 0; padding: 11px 12px; border: 1px solid #7f949e; border-radius: 4px; } .klaret { opacity: .7; } .admin section > h3 { margin-top: 24px; } footer .goer { gap: 0 20px; }
 
 @media (max-width: 900px) {
   .bygd { display: flex; overflow-x: auto; scroll-snap-type: x proximity; } .bygd button { flex: 0 0 104px; scroll-snap-align: start; } footer .wrap { grid-template-columns: 1fr; }
