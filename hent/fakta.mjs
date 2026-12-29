@@ -26,6 +26,9 @@ export const kommuneFor = by => BYER.find(b => b.navn === by)?.kommune ?? ''
 export const findKommune = t => KOMMUNER.find(k => (t ?? '').toLowerCase().includes(k.toLowerCase())) ?? ''
 
 const BRANCHER = [
+  // Klare titler først, så ord som "Formandens Departement" og "Ejendomsområdet" ikke trækker jobbet over i teknik
+  ['kontor', /departementschef|kontorchef|afdelingschef|fuldmægtig|jurist|økonom(?!a)|bogholder|sekretær|hr-|regnskab/i],
+  ['handel', /salgsmed|salgskons|butikschef|sælger/i],
   ['skole', /lærer|pædagog|skole|undervis|børnehave|vuggestue|daginstitution|dagtilbud|fritid|institution|atuarfi|meeqq|perorsaa|ilinniartits|studievejled|uddannelse|barnehjælp|støtteperson|censor|akuleri|kulturskole/i],
   ['sundhed', /læge|syge|sundhed|social|omsorg|pleje|plejer|terapeut|tandl|jordemoder|behandler|psykolog|rådgiver.*(familie|børn)|familie|hjemmehjælp|hjemmesyge|støttekorps|flyver|pension|handicap|bosted|alderdom|døgn|massør|portør|bioanalyt|napparsi/i],
   ['sikkerhed', /politi|betjent|fængsel|anstalt|brand|redning|beredskab|security|vagt|kriminal/i],
