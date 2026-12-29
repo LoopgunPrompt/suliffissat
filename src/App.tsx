@@ -3,9 +3,13 @@ import { overskrift, passer, type Job, type Soegning } from '../supabase/functio
 import { BYER, KOMMUNER } from './byer'
 import { DATA_URL, NAVN, SUPABASE_URL } from './config'
 import { AgentForm, Dialog, KontoForm } from './Dialoger'
+import { Kort } from './Kort'
 import { lager, useKonto, type Konto } from './konto'
+import { LoenTjek } from './Loen'
 import { BRANCHER, TEKST, type Branche, type Sprog, type Tekst } from './tekst'
 
+type Side = '' | 'min-side' | 'loen'
+const side = (): Side => (location.hash === '#min-side' ? 'min-side' : location.hash === '#loen' ? 'loen' : '')
 type Data = { hentet: string; kilder: { navn: string; antal: number; ok: boolean }[]; jobs: Job[] }
 const TIL = ['bolig', 'deltid', 'midlertidig', 'laerling'] as const
 const ANTAL = 30
@@ -36,34 +40,6 @@ function Hus({ b, lys }: { b: string; lys: boolean }) {
       <g fill={lys ? '#FFD36B' : '#F4F8FA'} stroke="#fff" strokeWidth="3"><rect x="41" y="33" width="18" height="16" /><rect x="20" y="62" width="19" height="20" /></g>
       <path d="M29.5 62v20M20 72h19" stroke="#fff" strokeWidth="2" /><rect x="56" y="62" width="20" height="42" fill="#fff" /><rect x="59" y="65" width="14" height="39" fill="#14262E" />
     </svg>
-  )
-}
-
-function Kyst({ findes, antal, by, vaelg, t }: { findes: Set<string>; antal: Record<string, number>; by?: string; vaelg: (b: string) => void; t: Tekst }) {
-  const { vest, oest, h } = useMemo(() => {
-    const med = BYER.filter(b => findes.has(b[0])), v = med.filter(b => b[2] < -42)
-    const top = Math.max(...v.map(b => b[1])), bund = Math.min(...v.map(b => b[1])), H = v.length * 27
-    let sidst = -99
-    const punkter = v.map(([navn, lat, lon], i) => { // halvt breddegrad, halvt rækkefølge, så byerne i syd ikke klumper sammen
-      const y = 14 + (0.4 * ((top - lat) / (top - bund || 1)) + 0.6 * (i / Math.max(1, v.length - 1))) * (H - 28), x = 12 + ((lon + 69.3) / 24.1) * 108
-      sidst = Math.max(y, sidst + 25); return { navn, x, y, ly: sidst }
-    })
-    return { vest: punkter, oest: med.filter(b => b[2] >= -42), h: sidst + 14 }
-  }, [findes])
-  const Knap = ({ navn, top }: { navn: string; top?: number }) => (
-    <button type="button" style={top === undefined ? undefined : { top: top - 12 }} aria-pressed={by === navn} disabled={!antal[navn] && by !== navn} onClick={() => vaelg(by === navn ? '' : navn)}><span>{navn}</span><b>{antal[navn] ?? 0}</b></button>
-  )
-  return (
-    <nav className="kyst" aria-label={t.kort}>
-      <div style={{ height: h, position: 'relative' }}>
-        <svg viewBox={`0 0 300 ${h}`} width="300" height={h} aria-hidden="true">
-          <polyline points={vest.map(d => `${d.x},${d.y}`).join(' ')} fill="none" stroke="#9DB4C0" strokeWidth="2" strokeLinejoin="round" />
-          {vest.map(d => <g key={d.navn} className={by === d.navn ? 'on' : ''}><path d={`M${d.x} ${d.y}L128 ${d.ly}H138`} fill="none" stroke="#C9D6DC" /><circle cx={d.x} cy={d.y} r={Math.min(12, 3 + Math.sqrt(antal[d.navn] ?? 0))} /></g>)}
-        </svg>
-        {vest.map(d => <Knap key={d.navn} navn={d.navn} top={d.ly} />)}
-      </div>
-      {oest.length > 0 && <div className="oest"><h3>{t.oestkyst}</h3>{oest.map(b => <Knap key={b[0]} navn={b[0]} />)}</div>}
-    </nav>
   )
 }
 
@@ -121,7 +97,7 @@ export default function App() {
   const [sprog, setSprog] = useState<Sprog>(() => (lager.hent<string>('sprog', 'da') === 'en' ? 'en' : 'da'))
   const [data, setData] = useState<Data | null>(null), [fejl, setFejl] = useState(false)
   const [s, setS] = useState<Soegning>(fraUrl), [sorter, setSorter] = useState<'nyest' | 'snart'>('nyest'), [max, setMax] = useState(ANTAL)
-  const [minside, setMinside] = useState(location.hash === '#min-side')
+  const [paa, setPaa] = useState<Side>(side), minside = paa === 'min-side'
   const [dialog, setDialog] = useState<'' | 'login' | 'agent' | 'kode'>('')
   const [afmeld, setAfmeld] = useState(() => new URLSearchParams(location.search).get('afmeld')), [afmeldt, setAfmeldt] = useState(false)
   const konto = useKonto(), t = TEKST[sprog], idag = idagNuuk()
@@ -131,13 +107,13 @@ export default function App() {
     try { const r = await fetch(DATA_URL); if (!r.ok) throw new Error(String(r.status)); setData(await r.json() as Data) } catch { setFejl(true) }
   }, [])
   useEffect(() => { void hent(); const i = setInterval(() => void hent(), 30 * 6e4); return () => clearInterval(i) }, [hent])
-  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${TEKST[sprog].h1}` }, [sprog])
-  useEffect(() => { const f = () => { setMinside(location.hash === '#min-side'); setS(fraUrl()) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
+  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${paa === 'loen' ? TEKST[sprog].loen.titel : TEKST[sprog].h1}` }, [sprog, paa])
+  useEffect(() => { const f = () => { setPaa(side()); setS(fraUrl()) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
   // Var brugeren i gang med en jobagent, da login blev nødvendigt, fortsætter den bagefter, også når mailen åbnes senere.
   useEffect(() => {
     if (!konto.bruger) return
     const v = lager.hent<Soegning | null>('ventende', null)
-    if (v) { lager.gem('ventende', null); setS(v); setMinside(false); history.replaceState(null, '', tilUrl(v)); setDialog('agent') }
+    if (v) { lager.gem('ventende', null); setS(v); setPaa(''); history.replaceState(null, '', tilUrl(v)); setDialog('agent') }
   }, [konto.bruger])
   useEffect(() => { if (konto.nyKode) { setDialog('kode'); konto.setNyKode(false) } }, [konto])
 
@@ -145,7 +121,7 @@ export default function App() {
     const ny = { ...s, ...v }; setS(ny); setMax(ANTAL)
     if (skub) history.pushState(null, '', tilUrl(ny)); else history.replaceState(null, '', tilUrl(ny))
   }
-  const gaaTil = (min: boolean, sg: Soegning = s) => { setMinside(min); setS(sg); setMax(ANTAL); history.pushState(null, '', tilUrl(sg) + (min ? '#min-side' : '')); scrollTo(0, 0) }
+  const gaaTil = (til: Side, sg: Soegning = s) => { setPaa(til); setS(sg); setMax(ANTAL); history.pushState(null, '', tilUrl(sg) + (til && `#${til}`)); scrollTo(0, 0) }
 
   const jobs = useMemo(() => data?.jobs.filter(j => !j.frist || j.frist >= idag) ?? [], [data, idag])
   const findes = useMemo(() => new Set(jobs.map(j => j.by)), [jobs])
@@ -161,15 +137,16 @@ export default function App() {
 
   return (
     <>
-      <header className={minside ? 'lav' : ''}>
+      <header className={paa ? 'lav' : ''}>
         <div className="wrap top">
-          <button type="button" className="logo" onClick={() => gaaTil(false, {})}>{NAVN}</button>
+          <button type="button" className="logo" onClick={() => gaaTil('', {})}>{NAVN}</button>
           <div className="menu">
-            <button type="button" onClick={() => (minside ? gaaTil(false) : gaaTil(true))}>{minside ? t.tilbage : konto.bruger ? t.minside : SUPABASE_URL ? t.login : t.gemte}</button>
+            <button type="button" aria-current={paa === 'loen' ? 'page' : undefined} onClick={() => gaaTil('loen')}>{t.loen.titel}</button>
+            <button type="button" onClick={() => (minside ? gaaTil('') : gaaTil('min-side'))}>{minside ? t.tilbage : konto.bruger ? t.minside : SUPABASE_URL ? t.login : t.gemte}</button>
             <button type="button" lang={sprog === 'da' ? 'en' : 'da'} onClick={() => setSprog(sprog === 'da' ? 'en' : 'da')}>{sprog === 'da' ? 'English' : 'Dansk'}</button>
           </div>
         </div>
-        {!minside && <>
+        {!paa && <>
           <div className="wrap hero"><h1>{t.h1}</h1><input type="search" value={s.q ?? ''} onChange={e => ret({ q: e.target.value }, false)} placeholder={t.soeg} aria-label={t.soeg} /></div>
           <div className="wrap bygd" role="group" aria-label={t.vaelgBranche}>
             {BRANCHER.map((b: Branche) => (
@@ -181,16 +158,16 @@ export default function App() {
         </>}
       </header>
 
-      {minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} vis={sg => gaaTil(false, sg)} skiftKode={() => setDialog('kode')} /> : (
+      {paa === 'loen' ? <LoenTjek sprog={sprog} visJob={branche => gaaTil('', { branche })} /> : minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} vis={sg => gaaTil('', sg)} skiftKode={() => setDialog('kode')} /> : (
         <main className="wrap liste">
-          <aside>{jobs.length > 0 && <Kyst findes={findes} antal={prBy} by={s.by} vaelg={by => ret({ by, kommune: '' })} t={t} />}</aside>
+          <aside>{jobs.length > 0 && <Kort findes={findes} antal={prBy} by={s.by} vaelg={by => ret({ by, kommune: '' })} t={t} />}</aside>
           <section>
             {fejl && !data && <p role="alert" className="tom">{t.fejl} <button type="button" className="link" onClick={() => void hent()}>{t.igen}</button></p>}
             {!fejl && !data && <p role="status" className="tom">{t.henter}</p>}
             {data && <>
               <div className="bar">
                 <h2 aria-live="polite">{t.antal(liste.length)}</h2>
-                {valgt && <button type="button" className="link" onClick={() => gaaTil(false, {})}>{t.nulstil}</button>}
+                {valgt && <button type="button" className="link" onClick={() => gaaTil('', {})}>{t.nulstil}</button>}
                 <button type="button" className="knap" onClick={agentKnap}>{t.opretAgent}</button>
               </div>
               <div className="filtre">

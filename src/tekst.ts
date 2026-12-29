@@ -8,7 +8,7 @@ const da = {
   antal: (n: number) => (n === 1 ? '1 ledigt job' : `${n} ledige job`), nulstil: 'Nulstil', flere: (n: number) => `Vis ${n} mere`,
   frist: 'Frist', loebende: 'Ingen frist oplyst', idag: 'Sidste dag i dag', imorgen: 'Frist i morgen', dage: (n: number) => `${n} dage tilbage`, ny: 'Ny',
   se: 'Se opslaget hos', ogsaa: 'Også hos', gem: 'Gem', gemt: 'Gemt', ingen: 'Ingen job passer til dine valg lige nu. Opret en jobagent, så får du besked, når der kommer et.',
-  kort: 'Vælg by på kortet', oestkyst: 'Østkysten', vaelgBranche: 'Vælg branche', henter: 'Henter job …', fejl: 'Jobbene kunne ikke hentes. Tjek din forbindelse, og prøv igen.', igen: 'Prøv igen',
+  kort: 'Vælg by på kortet', alleByer: (n: number) => `Vis alle ${n} byer og bygder`, faerreByer: 'Vis færre', vaelgBranche: 'Vælg branche', henter: 'Henter job …', fejl: 'Jobbene kunne ikke hentes. Tjek din forbindelse, og prøv igen.', igen: 'Prøv igen',
   opdateret: (t: string) => `Opdateret ${t}`, om: 'Sådan virker siden',
   omTekst: `${NAVN} samler ledige job fra jobportaler, kommuner og arbejdsgivere hver time. Du ser de vigtigste oplysninger her, og du læser hele opslaget og søger jobbet hos kilden. Job forsvinder, når fristen er gået.`,
   kilder: 'Kilder', kildeFejl: 'svarede ikke sidst, viser seneste liste',
@@ -21,6 +21,10 @@ const da = {
     afmeld: 'Vil du stoppe denne jobagent?', afmeldKnap: 'Stop jobagenten', afmeldt: 'Jobagenten er stoppet. Du får ikke flere mails fra den.' },
   gemte: 'Gemte job', ingenGemte: 'Du har ikke gemt nogen job endnu. Tryk på Gem ud for et job, så ligger det her.', udloebet: (n: number) => (n === 1 ? '1 gemt job er udløbet.' : `${n} gemte job er udløbet.`),
   sletBruger: 'Slet min bruger', sletSikker: 'Din bruger, dine jobagenter og dine gemte job slettes. Det kan ikke fortrydes.', sletJa: 'Slet alt', fortryd: 'Fortryd', skiftKode: 'Skift adgangskode',
+  loen: { titel: 'Tjek din løn', intro: (a: number) => `Se, hvad ansatte i Selvstyret og kommunerne i gennemsnit tjente om måneden før skat i ${a}.`, fag: 'Dit fag', vaelg: 'Vælg fag', din: 'Din månedsløn før skat (valgfri)', eksempel: 'F.eks. 32.000', privat: 'Beløbet bliver på din enhed og gemmes ikke.',
+    pr: 'om måneden i gennemsnit', over: (k: string, p: number) => `Du ligger ${k} (${p} %) over gennemsnittet.`, under: (k: string, p: number) => `Du ligger ${k} (${p} %) under gennemsnittet.`, lige: 'Du ligger på gennemsnittet.', dig: 'Din løn',
+    grund: 'Grundløn', tillaeg: 'Tillæg', overtid: 'Overtid', job: (b: string) => `Se job inden for ${b.toLowerCase()}`,
+    om: 'Brug tallene som en pejling', omTekst: 'Tallene er gennemsnit for fuld tid i det offentlige. Private arbejdsgivere kan betale mere eller mindre. Din egen løn afhænger også af anciennitet, sted, ansvar og overenskomst. Spørg din fagforening, hvis du vil vide, hvad du har krav på.', kilde: (a: number) => `Kilde: Grønlands Statistik, offentlig løn ${a}` },
 }
 const en: typeof da = {
   h1: 'Find work along the whole coast', soeg: 'Search jobs, employers or towns', by: 'Place', alt: 'All of Greenland', hele: 'All of',
@@ -29,7 +33,7 @@ const en: typeof da = {
   antal: n => (n === 1 ? '1 open job' : `${n} open jobs`), nulstil: 'Clear', flere: n => `Show ${n} more`,
   frist: 'Deadline', loebende: 'No deadline given', idag: 'Last day today', imorgen: 'Closes tomorrow', dage: n => `${n} days left`, ny: 'New',
   se: 'See the ad at', ogsaa: 'Also at', gem: 'Save', gemt: 'Saved', ingen: 'No jobs match your choices right now. Create a job alert and we will tell you when one appears.',
-  kort: 'Choose a town on the map', oestkyst: 'East coast', vaelgBranche: 'Choose a field', henter: 'Loading jobs …', fejl: 'The jobs could not be loaded. Check your connection and try again.', igen: 'Try again',
+  kort: 'Choose a town on the map', alleByer: n => `Show all ${n} towns and settlements`, faerreByer: 'Show fewer', vaelgBranche: 'Choose a field', henter: 'Loading jobs …', fejl: 'The jobs could not be loaded. Check your connection and try again.', igen: 'Try again',
   opdateret: t => `Updated ${t}`, om: 'How the site works',
   omTekst: `${NAVN} collects open jobs from job portals, municipalities and employers every hour. You see the key facts here, then read the full ad and apply at the source. Jobs disappear once the deadline has passed.`,
   kilder: 'Sources', kildeFejl: 'did not answer last time, showing the latest list',
@@ -42,6 +46,10 @@ const en: typeof da = {
     afmeld: 'Do you want to stop this job alert?', afmeldKnap: 'Stop the job alert', afmeldt: 'The job alert has stopped. You will get no more emails from it.' },
   gemte: 'Saved jobs', ingenGemte: 'You have no saved jobs yet. Press Save next to a job to keep it here.', udloebet: n => (n === 1 ? '1 saved job has expired.' : `${n} saved jobs have expired.`),
   sletBruger: 'Delete my account', sletSikker: 'Your account, job alerts and saved jobs will be deleted. This cannot be undone.', sletJa: 'Delete everything', fortryd: 'Cancel', skiftKode: 'Change password',
+  loen: { titel: 'Check your pay', intro: a => `See what employees of the Government of Greenland and the municipalities earned per month on average before tax in ${a}.`, fag: 'Your occupation', vaelg: 'Choose occupation', din: 'Your monthly pay before tax (optional)', eksempel: 'E.g. 32,000', privat: 'The amount stays on your device and is not saved.',
+    pr: 'per month on average', over: (k, p) => `You are ${k} (${p}%) above the average.`, under: (k, p) => `You are ${k} (${p}%) below the average.`, lige: 'You are at the average.', dig: 'Your pay',
+    grund: 'Basic pay', tillaeg: 'Supplements', overtid: 'Overtime', job: b => `See jobs in ${b.toLowerCase()}`,
+    om: 'Use the figures as a guide', omTekst: 'The figures are averages for full-time public sector work. Private employers may pay more or less. Your own pay also depends on seniority, place, responsibility and collective agreement. Ask your union if you want to know what you are entitled to.', kilde: a => `Source: Statistics Greenland, public sector pay ${a}` },
 }
 export const TEKST = { da, en }
 export type Sprog = keyof typeof TEKST

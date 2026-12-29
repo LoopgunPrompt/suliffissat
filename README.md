@@ -1,4 +1,4 @@
-# Suliffissat
+# Suliffik Nutaaq
 
 Ledige job i hele Grønland samlet ét sted, med fakta og link til det originale opslag.
 
