@@ -9,7 +9,7 @@ export type Opslag = { id: string; titel: string; firma: string; by: string; kom
 export const egetId = (id: string) => 'e' + id.replace(/-/g, '').slice(0, 15)
 export const fraOpslag = (o: Opslag, side: string): Job => ({
   id: egetId(o.id), titel: o.titel, under: '', firma: o.firma, by: o.by, kommune: o.kommune, branche: o.branche, opslaaet: o.godkendt_tid.slice(0, 10), frist: o.frist,
-  bolig: o.bolig, laerling: o.laerling, deltid: o.deltid, midlertidig: o.midlertidig, kilder: [{ navn: 'Suliffik Nutaaq', url: `${side}/?opslag=${o.id}` }], set: o.godkendt_tid, opslag: o.id,
+  bolig: o.bolig, laerling: o.laerling, deltid: o.deltid, midlertidig: o.midlertidig, kilder: [{ navn: 'Suliffiit', url: `${side}/?opslag=${o.id}` }], set: o.godkendt_tid, opslag: o.id,
 })
 export type Soegning = { q?: string; branche?: string; by?: string; kommune?: string; bolig?: boolean; deltid?: boolean; midlertidig?: boolean; laerling?: boolean }
 

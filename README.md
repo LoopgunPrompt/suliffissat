@@ -1,6 +1,8 @@
-# Suliffik Nutaaq
+# Suliffiit
 
 Ledige job i hele Grønland samlet ét sted, med fakta og link til det originale opslag.
+
+Adresse: www.suliffiit.gl (domænet er ikke købt endnu, og siden er ikke udgivet).
 
 - `hent/` henter alle kilder og samler dubletter. `npm run hent` skriver `data/jobs.json`. `npm test` tester reglerne.
 - `.github/workflows/hent-job.yml` kører hentningen hver time.

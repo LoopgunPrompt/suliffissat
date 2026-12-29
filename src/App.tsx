@@ -111,7 +111,7 @@ export default function App() {
     try { const r = await fetch(DATA_URL); if (!r.ok) throw new Error(String(r.status)); setData(await r.json() as Data) } catch { setFejl(true) }
   }, [])
   useEffect(() => { void hent(); const i = setInterval(() => void hent(), 30 * 6e4); return () => clearInterval(i) }, [hent])
-  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN}? – ${paa === 'loen' ? TEKST[sprog].loen.titel : paa === 'opret' ? TEKST[sprog].job.titel : paa === 'admin' ? 'Administrator' : paa === 'kontakt' ? TEKST[sprog].kontakt.titel : paa === 'privatliv' ? TEKST[sprog].privatliv : TEKST[sprog].h1}` }, [sprog, paa])
+  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${paa === 'loen' ? TEKST[sprog].loen.titel : paa === 'opret' ? TEKST[sprog].job.titel : paa === 'admin' ? 'Administrator' : paa === 'kontakt' ? TEKST[sprog].kontakt.titel : paa === 'privatliv' ? TEKST[sprog].privatliv : TEKST[sprog].h1}` }, [sprog, paa])
   useEffect(() => { const f = () => { setPaa(side()); setS(fraUrl()) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
   // Var brugeren i gang med en jobagent, da login blev nødvendigt, fortsætter den bagefter, også når mailen åbnes senere.
   useEffect(() => {
@@ -148,7 +148,7 @@ export default function App() {
       <header className={paa ? 'lav' : ''}>
         {!paa && <Fjord />}
         <div className="wrap top">
-          <button type="button" className="logo" onClick={() => gaaTil('', {})}>{NAVN}?</button>
+          <button type="button" className="logo" onClick={() => gaaTil('', {})}>{NAVN}</button>
           <div className="menu">
             {konto.admin && <button type="button" aria-current={paa === 'admin' ? 'page' : undefined} onClick={() => gaaTil('admin')}>Administrator</button>}
             <button type="button" aria-current={paa === 'opret' ? 'page' : undefined} onClick={() => gaaTil('opret')}>{t.job.titel}</button>
