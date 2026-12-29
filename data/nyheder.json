@@ -1,10 +1,22 @@
 {
  "nyheder": [
   {
+   "titel": "Husk turismelicensen",
+   "url": "https://sulisitsisut.gl/nyheder/husk-turismelicensen/",
+   "dato": "2026-12-29",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
    "titel": "Naalakkersuisut har i snart et halvt år undladt at besvare et §37-spørgsmål om Kuannersuit",
    "url": "https://www.sermitsiaq.ag/erhverv/naalakkersuisut-har-i-snart-et-halvt-ar-undladt-at-besvare-et-37-sporgsmal-om-kuannersuit/2462444",
    "dato": "2026-12-29",
    "kilde": "Sermitsiaq"
+  },
+  {
+   "titel": "Nye gebyrer for ansøgninger om opholds- og arbejdstilladelse fra 1. januar 2027",
+   "url": "https://sulisitsisut.gl/nyheder/nye-gebyrer-for-ansoegninger-om-opholds-og-arbejdstilladelse-fra-1-januar-2027/",
+   "dato": "2026-12-28",
+   "kilde": "Grønlands Erhverv"
   },
   {
    "titel": "SIK: Markante forbedringer på vej for statsansatte i Grønland – herunder 37 timers arbejdsuge",
@@ -83,6 +95,66 @@
    "url": "https://www.sermitsiaq.ag/erhverv/i-ar-skal-apollo-fra-saattut-danse-om-et-juletrae-af-plastik/2458874",
    "dato": "2026-12-19",
    "kilde": "Sermitsiaq"
+  },
+  {
+   "titel": "Grønlands Erhverv sætter fokus på nye muligheder for grønlandske virksomheder",
+   "url": "https://sulisitsisut.gl/nyheder/groenlands-erhverv-saetter-fokus-paa-nye-muligheder-for-groenlandske-virksomheder/",
+   "dato": "2026-12-16",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Forsvaret søger innovative maritime løsninger",
+   "url": "https://sulisitsisut.gl/nyheder/forsvaret-soeger-innovative-maritime-loesninger/",
+   "dato": "2026-12-16",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Nye betingelser i Naalakkersuisuts Fast Track-ordning fra 1. januar 2027",
+   "url": "https://sulisitsisut.gl/nyheder/nye-betingelser-i-naalakkersuisuts-fast-track-ordning-fra-1-januar-2027/",
+   "dato": "2026-12-14",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Advokat Jannik Isidor: ”Grønlands Erhverv er lokomotivet”",
+   "url": "https://sulisitsisut.gl/nyheder/advokat-jannik-isidor-groenlands-erhverv-er-lokomotivet/",
+   "dato": "2026-12-10",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Sulisitsisut bakker op om en styrkelse af kompetencerne i elbranchen med vigtigt kursus i installationsregler",
+   "url": "https://sulisitsisut.gl/nyheder/sulisitsisut-bakker-op-om-en-styrkelse-af-kompetencerne-i-elbranchen-med-vigtigt-kursus-i-installationsregler/",
+   "dato": "2026-12-10",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Erhvervsmagasinet 2026/2027",
+   "url": "https://sulisitsisut.gl/nyheder/erhvervsmagasinet-2026-2027/",
+   "dato": "2026-12-09",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Forsvaret søger grønlandske leverandører til skibsvedligehold i Arktis",
+   "url": "https://sulisitsisut.gl/nyheder/forsvaret-soeger-groenlandske-leverandoerer-til-skibsvedligehold-i-arktis/",
+   "dato": "2026-12-08",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Rekordstor interesse for samarbejde med Forsvaret: FMI vil møde erhvervslivet langs hele Grønlands kyst",
+   "url": "https://sulisitsisut.gl/nyheder/rekordstor-interesse-for-samarbejde-med-forsvaret-fmi-vil-moede-erhvervslivet-langs-hele-groenlands-kyst/",
+   "dato": "2026-12-04",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Polar Seafood: ”GE skal være erhvervslivets vagthund”",
+   "url": "https://sulisitsisut.gl/nyheder/polar-seafood-ge-skal-vaere-erhvervslivets-vagthund/",
+   "dato": "2026-12-03",
+   "kilde": "Grønlands Erhverv"
+  },
+  {
+   "titel": "Månedens Virksomhed: Tusass",
+   "url": "https://sulisitsisut.gl/nyheder/maanedens-virksomhed-tusass/",
+   "dato": "2026-12-03",
+   "kilde": "Grønlands Erhverv"
   },
   {
    "titel": "PPK og SIK støtter IMAK: Borgmesteren i Avannaata Kommunia gør os utrygge",
