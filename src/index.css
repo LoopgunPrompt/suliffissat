@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap');
+:root { --ink: #14262e; --sky: #24485f; --ice: #e8eff2; --line: #cbd8de; --mute: #4c626d;
+  font: 400 17px/1.45 'Familjen Grotesk', system-ui, sans-serif; color: var(--ink); background: #fff; }
+* { box-sizing: border-box; margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button, select, label { cursor: pointer; }
+:focus-visible { outline: 3px solid #1f6fb5; outline-offset: 2px; }
+header :focus-visible { outline-color: #ffd36b; }
+.wrap { max-width: 1120px; margin-inline: auto; padding-inline: 24px; }
+/* Husfarver efter den gamle grønlandske skik: rød handel, gul sundhed, grøn teknik, blå fiskeri, sort politi */
+.handel { color: #b3271e; } .skole { color: #7d2f4a; } .sundhed { color: #e2a516; } .teknik { color: #2c7550; } .hav { color: #2a6fb0; } .hotel { color: #c65d21; } .kontor { color: #6d8794; } .sikkerhed { color: #33424a; }
+
+header { background: linear-gradient(var(--sky) 0 calc(100% - 92px), #fff 0); }
+.top { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; color: #fff; }
+.logo { font-size: 22px; letter-spacing: -.01em; font-weight: 700; background: none; border: 0; padding: 8px 0; }
+.menu button { background: none; border: 0; color: #d5e3ea; padding: 8px 10px; }
+.menu { display: flex; } .menu button:hover { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
+.hero { padding-block: 36px 56px; }
+h1 { color: #fff; font-size: clamp(38px, 6.4vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; text-wrap: balance; }
+.hero input { width: 100%; max-width: 620px; margin-top: 28px; padding: 15px 18px; font-size: 19px; background: #fff; border: 0; border-radius: 4px; }
+.hero input::placeholder { color: var(--mute); }
+.bygd { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+.bygd button { background: none; border: 0; padding: 0; display: flex; flex-direction: column; align-items: center; }
+.hus { width: min(92%, 104px); display: block; }
+.bygd button:nth-child(even) .hus { width: min(78%, 88px); margin-top: auto; }
+.bygd .svag .hus { opacity: .45; }
+.skilt { height: 92px; padding-top: 12px; line-height: 1.2; text-align: center; font-weight: 500; }
+.skilt b { display: block; font-size: 22px; }
+[aria-pressed=true] .skilt { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+
+main.liste { display: grid; grid-template-columns: 306px minmax(0, 1fr); gap: 50px; padding-block: 32px 72px; }
+.kyst { width: 306px; }
+.kyst circle { fill: var(--sky); } .kyst .on circle { fill: #b3271e; }
+.kyst button { position: absolute; left: 136px; width: 170px; height: 24px; padding: 0 8px; display: flex; justify-content: space-between; align-items: center; border: 0; border-radius: 3px; background: none; }
+.kyst button:hover { background: var(--ice); }
+.kyst button[aria-pressed=true] { background: var(--ink); color: #fff; }
+.kyst button:disabled { color: #71858f; cursor: default; background: none; }
+
+.bar { display: flex; align-items: baseline; gap: 20px; }
+.bar h2 { white-space: nowrap; font-size: 30px; letter-spacing: -.02em; }
+.link { background: none; border: 0; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; }
+.filtre { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; padding-block: 14px 18px; border-bottom: 2px solid var(--ink); }
+.filtre label { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+.filtre input { width: 18px; height: 18px; accent-color: var(--ink); }
+select { padding: 6px 8px; background: #fff; border: 1px solid #7f949e; border-radius: 3px; }
+.sort { margin-left: auto; }
+.jobs { list-style: none; padding: 0; }
+.jobs li { display: grid; grid-template-columns: 26px minmax(0, 1fr) 190px; gap: 4px 16px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.gavl { width: 24px; height: 24px; margin-top: 1px; background: currentColor; clip-path: polygon(50% 0, 100% 42%, 100% 100%, 0 100%, 0 42%); }
+h3 { font-size: 20px; line-height: 1.25; letter-spacing: -.01em; overflow-wrap: anywhere; }
+h3 a { color: inherit; text-decoration: none; } h3 a:hover { text-decoration: underline; }
+.hvad p { color: var(--mute); } .hvad .maerker { color: var(--ink); }
+.naar span, .naar strong { display: block; } .naar strong { color: #a3231b; }
+.goer { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 0 20px; align-items: center; color: var(--mute); }
+.goer a { color: #195a94; text-underline-offset: 3px; padding-block: 4px; }
+.goer button { background: none; border: 0; padding: 4px 0; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
+.goer [aria-pressed=true] { color: var(--ink); font-weight: 700; }
+.tom { padding-block: 40px; font-size: 19px; max-width: 46ch; }
+footer { background: var(--ice); padding-block: 40px 56px; }
+footer h2 { font-size: 21px; } footer p { max-width: 68ch; margin-top: 8px; }
+footer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 56px; }
+.oest { padding: 12px 0 0 136px; } .oest h3 { font-size: 15px; padding-left: 8px; color: var(--mute); } .oest button { position: static; }
+h3 em { font-style: normal; font-size: 14px; font-weight: 700; margin-left: 10px; padding: 1px 7px; background: #ffd36b; border-radius: 3px; vertical-align: 2px; }
+.kl { font-size: 16px; }
+.knap { background: var(--ink); color: #fff; border: 0; border-radius: 4px; padding: 11px 18px; font-weight: 500; }
+.knap:hover { background: var(--sky); } .knap:disabled { opacity: .6; cursor: default; }
+.bar .knap { margin-left: auto; } .flere { display: block; margin: 28px auto 0; }
+header.lav { background: var(--sky); }
+.minside { padding-block: 40px 72px; } .minside h1 { color: var(--ink); font-size: 44px; } .minside h2 { font-size: 26px; letter-spacing: -.02em; margin-bottom: 8px; } .minside section { margin-top: 44px; }
+.hvem { color: var(--mute); margin-top: 8px; } .hvem .link { margin-left: 14px; color: var(--ink); }
+.agenter { list-style: none; padding: 0; border-top: 2px solid var(--ink); } .agenter li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; padding-block: 16px; border-bottom: 1px solid var(--line); align-items: center; } .agenter .goer { grid-column: 1 / -1; }
+.smal { max-width: 400px; margin-top: 20px; }
+.form { display: grid; gap: 16px; justify-items: start; margin-top: 16px; }
+.form > label { display: grid; gap: 6px; width: 100%; font-weight: 500; } .form input:not([type=radio]) { width: 100%; padding: 11px 12px; border: 1px solid #7f949e; border-radius: 4px; font-weight: 400; }
+.form fieldset { border: 0; padding: 0; } .form legend { font-weight: 500; padding: 0 0 4px; } .form fieldset label { display: flex; align-items: center; gap: 10px; min-height: 36px; } .form [type=radio] { width: 18px; height: 18px; accent-color: var(--ink); }
+.form small { color: var(--mute); font-size: 15px; font-weight: 400; } .fejl { color: #a3231b !important; } .ok { margin-top: 16px; font-weight: 500; }
+dialog { border: 0; border-radius: 6px; padding: 0; margin: auto; width: min(480px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); color: var(--ink); } dialog::backdrop { background: rgb(20 38 46 / .6); }
+.dialog { padding: 24px 28px 28px; } .dialog .bar { justify-content: space-between; } .dialog h2 { font-size: 24px; white-space: normal; }
+
+@media (max-width: 900px) {
+  .bygd { display: flex; overflow-x: auto; scroll-snap-type: x proximity; } .bygd button { flex: 0 0 104px; scroll-snap-align: start; } footer .wrap { grid-template-columns: 1fr; }
+
+  main.liste { display: block; } aside { display: none; } .sort { margin-left: 0; }
+}
+@media (max-width: 600px) {
+  .wrap { padding-inline: 16px; } .hero { padding-block: 16px 36px; }
+  .bygd { gap: 4px; } .bygd button { flex-basis: 84px; } .skilt { font-size: 14px; }
+  .filtre .sted, .filtre .sort { width: 100%; } .filtre select { flex: 1; min-height: 44px; }
+  .jobs li { grid-template-columns: 24px minmax(0, 1fr); gap: 4px 12px; } .naar { grid-column: 2; }
+  .naar span, .naar strong { display: inline; margin-right: 10px; }
+  .goer a, .goer button { padding-block: 10px; }
+}

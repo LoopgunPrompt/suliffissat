@@ -1,0 +1,2 @@
+[functions.jobagent]
+verify_jwt = false
