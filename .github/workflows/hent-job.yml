@@ -1,4 +1,4 @@
-# Henter alle jobopslag hver time og gemmer dem i data/jobs.json, som hjemmesiden læser direkte.
+# Henter alle jobopslag og nyheder hver time og gemmer dem i data/, som hjemmesiden læser direkte.
 name: Hent job
 on:
   schedule:
@@ -19,6 +19,8 @@ jobs:
           node-version: "22"
       - run: npm test
       - run: npm run hent
+      - run: npm run nyheder
+        continue-on-error: true # nyheder må aldrig stoppe jobbene
       - name: Gem listen
         run: |
           git config user.name "suliffissat-bot"

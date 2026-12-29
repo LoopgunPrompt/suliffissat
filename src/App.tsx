@@ -11,10 +11,11 @@ import { lager, useKonto, type Agent, type Konto } from './konto'
 import { LoenTjek } from './Loen'
 import { Opret, OpslagVis } from './Opret'
 import { BRANCHER, TEKST, type Branche, type Sprog, type Tekst } from './tekst'
+import { NyhedsBoks, NyhedsSide, useNyheder } from './Nyheder'
 import { Kontakt, Privatliv } from './Sider'
 import { fraOpslag, log, useOpslag } from './virksomhed'
 
-const SIDER = ['min-side', 'loen', 'opret', 'admin', 'kontakt', 'privatliv'] as const
+const SIDER = ['min-side', 'loen', 'opret', 'admin', 'kontakt', 'privatliv', 'nyheder'] as const
 type Side = '' | (typeof SIDER)[number]
 const side = (): Side => SIDER.find(x => location.hash === `#${x}`) ?? ''
 type Data = { hentet: string; kilder: { navn: string; antal: number; ok: boolean }[]; jobs: Job[] }
@@ -100,7 +101,7 @@ export default function App() {
   const [paa, setPaa] = useState<Side>(side), minside = paa === 'min-side'
   const [dialog, setDialog] = useState<'' | 'login' | 'agent' | 'kode'>('')
   const [afmeld, setAfmeld] = useState(() => new URLSearchParams(location.search).get('afmeld')), [afmeldt, setAfmeldt] = useState(false)
-  const konto = useKonto(), t = TEKST[sprog], idag = idagNuuk(), { opslag, skjulte, hent: hentOpslag } = useOpslag()
+  const nyheder = useNyheder(), konto = useKonto(), t = TEKST[sprog], idag = idagNuuk(), { opslag, skjulte, hent: hentOpslag } = useOpslag()
   const [opslagId, setOpslagId] = useState(() => new URLSearchParams(location.search).get('opslag') ?? ''), vist = opslag.find(o => o.id === opslagId)
   useEffect(() => log('visning', paa), [paa])
   // Den, der opretter en bruger for at slå et job op, kommer tilbage til formularen, når mailen er bekræftet.
@@ -111,7 +112,7 @@ export default function App() {
     try { const r = await fetch(DATA_URL); if (!r.ok) throw new Error(String(r.status)); setData(await r.json() as Data) } catch { setFejl(true) }
   }, [])
   useEffect(() => { void hent(); const i = setInterval(() => void hent(), 30 * 6e4); return () => clearInterval(i) }, [hent])
-  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${paa === 'loen' ? TEKST[sprog].loen.titel : paa === 'opret' ? TEKST[sprog].job.titel : paa === 'admin' ? 'Administrator' : paa === 'kontakt' ? TEKST[sprog].kontakt.titel : paa === 'privatliv' ? TEKST[sprog].privatliv : TEKST[sprog].h1}` }, [sprog, paa])
+  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${paa === 'loen' ? TEKST[sprog].loen.titel : paa === 'opret' ? TEKST[sprog].job.titel : paa === 'admin' ? 'Administrator' : paa === 'kontakt' ? TEKST[sprog].kontakt.titel : paa === 'privatliv' ? TEKST[sprog].privatliv : paa === 'nyheder' ? TEKST[sprog].nyheder.titel : TEKST[sprog].h1}` }, [sprog, paa])
   useEffect(() => { const f = () => { setPaa(side()); setS(fraUrl()) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
   // Var brugeren i gang med en jobagent, da login blev nødvendigt, fortsætter den bagefter, også når mailen åbnes senere.
   useEffect(() => {
@@ -153,6 +154,7 @@ export default function App() {
             {konto.admin && <button type="button" aria-current={paa === 'admin' ? 'page' : undefined} onClick={() => gaaTil('admin')}>Administrator</button>}
             <button type="button" aria-current={paa === 'opret' ? 'page' : undefined} onClick={() => gaaTil('opret')}>{t.job.titel}</button>
             <button type="button" aria-current={paa === 'loen' ? 'page' : undefined} onClick={() => gaaTil('loen')}>{t.loen.titel}</button>
+            <button type="button" aria-current={paa === 'nyheder' ? 'page' : undefined} onClick={() => gaaTil('nyheder')}>{t.nyheder.kort}</button>
             <button type="button" onClick={() => (minside ? gaaTil('') : gaaTil('min-side'))}>{minside ? t.tilbage : konto.bruger ? t.minside + (nye ? ` (${nye})` : '') : SUPABASE_URL ? t.login : t.gemte}</button>
             <button type="button" lang={sprog === 'da' ? 'en' : 'da'} onClick={() => setSprog(sprog === 'da' ? 'en' : 'da')}>{sprog === 'da' ? 'English' : 'Dansk'}</button>
           </div>
@@ -170,9 +172,9 @@ export default function App() {
       </header>
 
       {paa === 'opret' ? <Opret {...{ t, konto }} fmt={d => fmt(d, sprog)} aendret={() => void hentOpslag()} /> : paa === 'admin' ? <Admin {...{ t, konto, jobs }} kilder={data?.kilder ?? []} fmt={d => fmt(d, 'da')} titelPaa={id => { const j = jobs.find(x => x.id === id); return j ? overskrift(j) : '' }} aendret={() => void hentOpslag()} />
-        : paa === 'kontakt' ? <Kontakt t={t} /> : paa === 'privatliv' ? <Privatliv sprog={sprog} t={t} /> : paa === 'loen' ? <LoenTjek sprog={sprog} visJob={branche => gaaTil('', { branche })} /> : minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} aabn={setOpslagId} vis={sg => gaaTil('', sg)} skiftKode={() => setDialog('kode')} /> : (
+        : paa === 'kontakt' ? <Kontakt t={t} /> : paa === 'nyheder' ? <NyhedsSide {...{ nyheder, t }} fmt={d => fmt(d, sprog)} /> : paa === 'privatliv' ? <Privatliv sprog={sprog} t={t} /> : paa === 'loen' ? <LoenTjek sprog={sprog} visJob={branche => gaaTil('', { branche })} /> : minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} aabn={setOpslagId} vis={sg => gaaTil('', sg)} skiftKode={() => setDialog('kode')} /> : (
         <main className="wrap liste">
-          <aside>{jobs.length > 0 && <Kort findes={findes} antal={prBy} by={s.by} vaelg={by => ret({ by, kommune: '' })} t={t} />}</aside>
+          <aside>{jobs.length > 0 && <Kort findes={findes} antal={prBy} by={s.by} vaelg={by => ret({ by, kommune: '' })} t={t} />}<NyhedsBoks {...{ nyheder, t }} fmt={d => fmt(d, sprog)} alle={() => gaaTil('nyheder')} /></aside>
           <section>
             {fejl && !data && <p role="alert" className="tom">{t.fejl} <button type="button" className="link" onClick={() => void hent()}>{t.igen}</button></p>}
             {!fejl && !data && <p role="status" className="tom">{t.henter}</p>}

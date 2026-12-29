@@ -1,21 +1,8 @@
 // Én funktion pr. kilde. Hver returnerer en liste af rå job: { titel, under, firma, by, kommune, opslaaet, frist, url, ... }
 // Der hentes kun fakta. Annoncetekst, billeder og kontaktpersoner gemmes aldrig.
 import { dato, findBy, findKommune, rens } from './fakta.mjs'
-
-const UA = 'SuliffissatBot/1.0 (+https://github.com/LoopgunPrompt/suliffissat)'
-const pause = ms => new Promise(r => setTimeout(r, ms))
-async function hent(url, init = {}, forsoeg = 2) {
-  for (let i = 0; ; i++) {
-    try {
-      const r = await fetch(url, { ...init, headers: { 'user-agent': UA, ...init.headers }, signal: AbortSignal.timeout(30000) })
-      if (!r.ok) throw new Error(`HTTP ${r.status}`)
-      return r
-    } catch (e) { if (i >= forsoeg) throw new Error(`${new URL(url).host}: ${e.message}`); await pause(2000 * (i + 1)) }
-  }
-}
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', aelig: 'æ', oslash: 'ø', aring: 'å', AElig: 'Æ', Oslash: 'Ø', Aring: 'Å', eacute: 'é', ndash: '–', mdash: '—', rsquo: '’', rdquo: '”', ldquo: '“', bdquo: '„' }
-export const afkod = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m)
-export const tekst = h => rens(afkod((h ?? '').replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')))
+import { afkod, hent, pause, tekst } from './net.mjs'
+import { VIRKSOMHEDER } from './virksomheder.mjs'
 
 async function suliSide(side, culture) {
   return (await hent('https://suli.gl/api/job-advertisements/search', {
@@ -108,16 +95,19 @@ const mindkey = (id, navn) => async () => {
   const base = `https://mkjob${id}.azurewebsites.net/da-dk/default.aspx`
   return laesMindkey(await (await hent(base)).text(), base, navn)
 }
-export function laesMindkeyNy(h, base, navn, kunGL) {
-  return [...h.matchAll(/title-link" href="([^"]+)">([\s\S]*?)<\/a>(?:<p class="teaser-text">([\s\S]*?)<\/p>)?[\s\S]*?data-label="Ansøgningsfrist">([\s\S]*?)<\/td>/g)].flatMap(([, u, t, sted, frist]) => {
-    const titel = tekst(t), s = tekst(sted)
-    if (/uopfordre/i.test(titel) || (kunGL && !/grønland|greenland/i.test(s) && !findBy(titel))) return []
-    return [{ titel, firma: navn, by: findBy(s) || findBy(titel), kommune: '', opslaaet: null, frist: dato(tekst(frist)), url: new URL(afkod(u), base).href }]
+export function laesMindkeyNy(h, base, navn, kunGL) { // felterne findes hver for sig, for ikke alle viser frist og sted
+  const felt = (r, n) => tekst(r.match(new RegExp(`<td class="${n}"[^>]*>([\\s\\S]*?)</td>`))?.[1])
+  return h.split(/<tr\b/).flatMap(r => {
+    const a = r.match(/title-link" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/); if (!a) return []
+    const titel = tekst(a[2]), s = `${tekst(r.match(/teaser-text">([\s\S]*?)<\/p>/)?.[1])} ${felt(r, 'locations')}`, sted = findBy(felt(r, 'locations'))
+    if (!titel || /uopfordre/i.test(titel) || (kunGL && !/grønland|greenland/i.test(s) && !findBy(titel) && !sted)) return []
+    return [{ titel, firma: navn, by: sted || findBy(titel) || findBy(s), kommune: '', opslaaet: dato(felt(r, 'start-date')), frist: dato(felt(r, 'end-date')), aaben: true, url: new URL(afkod(a[1]), base).href }]
   })
 }
 const mindkeyNy = (id, navn, kunGL) => async () => {
-  const base = `https://${id}.recruiting.mindkey-app.com/`
-  return laesMindkeyNy(await (await hent(base + 'da-DK/open-vacancies')).text(), base, navn, kunGL)
+  const base = `https://${id}.recruiting.mindkey-app.com/`, h = await (await hent(base + 'da-DK/open-vacancies')).text()
+  if (!h.includes('mk-vacancy')) throw new Error(`${navn}: siden er bygget om`)
+  return laesMindkeyNy(h, base, navn, kunGL)
 }
 
 // Rækkefølgen bestemmer, hvilken kildes tekst der vises, når et job findes flere steder.
@@ -126,5 +116,7 @@ export const KILDER = [
   ['Kommuneqarfik Sermersooq', mindkey('sermersooq', 'Kommuneqarfik Sermersooq')], ['Avannaata Kommunia', mindkey('avannaata', 'Avannaata Kommunia')],
   ['Qeqqata Kommunia', mindkey('qeqqata', 'Qeqqata Kommunia')], ['Kommune Qeqertalik', mindkey('qeqertalik', 'Kommune Qeqertalik')],
   ['Kommune Kujalleq', mindkey('kujalleq', 'Kommune Kujalleq')], ['Pisiffik', mindkey('pisiffik', 'Pisiffik')], ['KNR', mindkey('knr', 'KNR')],
-  ['Royal Greenland', mindkeyNy('royalgreenland', 'Royal Greenland', true)], ['INI', mindkeyNy('ini', 'INI')], ['Alfreð', alfred],
+  ['Royal Greenland', mindkeyNy('royalgreenland', 'Royal Greenland', true)], ['INI', mindkeyNy('ini', 'INI')],
+  ['Nukissiorfiit', mindkeyNy('nukissiorfiit', 'Nukissiorfiit')], ['Air Greenland', mindkeyNy('airgreenland', 'Air Greenland')], ['Royal Arctic Line', mindkeyNy('ral', 'Royal Arctic Line')], ['KNI', mindkeyNy('kni', 'KNI')],
+  ...VIRKSOMHEDER, ['Alfreð', alfred],
 ]

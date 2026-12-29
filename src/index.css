@@ -113,7 +113,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 12px; font-variant-n
 @media (max-width: 900px) {
   .bygd { display: flex; overflow-x: auto; scroll-snap-type: x proximity; } .bygd button { flex: 0 0 104px; scroll-snap-align: start; } footer .wrap { grid-template-columns: 1fr; }
 
-  main.liste { display: block; } aside { display: none; } .sort { margin-left: 0; }
+  main.liste { display: flex; flex-direction: column; align-items: stretch; } main.liste > section { min-width: 0; } aside { order: 2; } aside .kort { display: none; } .sort { margin-left: 0; }
 }
 @media (max-width: 600px) {
   .wrap { padding-inline: 16px; } .loenform, .jobform, .lister { grid-template-columns: 1fr; } .noegle { grid-template-columns: 1fr 1fr; } .menu { flex-wrap: wrap; } .tal span { display: block; line-height: 1.4; } .top { flex-wrap: wrap; padding-block: 12px; } .menu { margin-left: -10px; } .hero { padding-block: 16px 150px; }
@@ -123,3 +123,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 12px; font-variant-n
   .naar span, .naar strong { display: inline; margin-right: 10px; }
   .goer a, .goer button { padding-block: 10px; }
 }
+
+/* Nyheder */
+.nyheder { list-style: none; padding: 0; margin: 12px 0 0; border-top: 2px solid var(--ink); } .nyheder li { padding-block: 12px; border-bottom: 1px solid var(--line); } .nyheder a { color: var(--ink); font-weight: 600; text-underline-offset: 3px; } .nyheder p { color: var(--mute); font-size: 15px; margin-top: 2px; }
+.nyhedsboks { margin-top: 36px; } .nyhedsboks h2 { font-size: 22px; letter-spacing: -.02em; } .nyhedsboks .link { margin-top: 10px; }

@@ -10,9 +10,13 @@ Adresse: www.suliffiit.gl (domænet er ikke købt endnu, og siden er ikke udgive
 - `supabase/` er databasen til brugere og jobagenter samt funktionen, der sender mails.
 
 ## Kilder
-suli.gl, SJOB, Alfreð, kommunerne, Pisiffik, KNR, Royal Greenland og INI. HireMe og Jobindex er bevidst udeladt.
+suli.gl, SJOB, Alfreð, kommunerne og arbejdsgivernes egne jobsider (Selvstyret, Sundhedsvæsenet, Tusass, Nukissiorfiit, Air Greenland, Greenland Airports, Royal Arctic Line, Royal Greenland, KNI, Pisiffik, Brugseni, KNR, INI, Ilisimatusarfik og flere hoteller og entreprenører). HireMe og Jobindex er bevidst udeladt.
+En almindelig hjemmeside tilføjes med én linje i `SIDER` i `hent/virksomheder.mjs`.
 Der gemmes kun fakta (titel, arbejdsgiver, sted, frist). Annoncetekst, billeder og kontaktpersoner gemmes ikke.
-Svarer en kilde ikke, vises dens seneste liste. En kilde fjernes ved at slette dens linje i `KILDER` nederst i `hent/kilder.mjs`.
+Et job fjernes ved næste hentning, når fristen er gået, eller kilden ikke længere viser det. Svarer en kilde ikke, vises dens seneste liste i højst to døgn. Falder antallet brat, ventes et døgn, før jobbene fjernes, i tilfælde af at siden bare er bygget om. En kilde fjernes ved at slette dens linje i `KILDER` nederst i `hent/kilder.mjs`.
+
+## Nyheder
+`npm run nyheder` skriver `data/nyheder.json`: overskrift, dato, kilde og link fra Grønlands Erhverv, Sermitsiaq (emnerne SIK, overenskomst, arbejdsmarked og erhverv) og KNR. GE og SIK har robotspærre på deres egne sider. Den går vi ikke uden om. GE's feed er sat op og virker, så snart GE åbner for `SuliffiitBot`.
 
 ## Database
 Jobsiden har sit eget Supabase-projekt (`uayykpeszaokzyeajjoh`), adskilt fra init.gl. Kør filerne i `supabase/migrations/` i rækkefølge.

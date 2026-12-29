@@ -9,6 +9,7 @@
     "typecheck": "tsc -b",
     "preview": "vite preview",
     "hent": "node hent/hent.mjs",
+    "nyheder": "node hent/nyheder.mjs",
     "test": "node --test hent/hent.test.mjs"
   },
   "dependencies": {

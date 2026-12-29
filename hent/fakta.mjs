@@ -7,7 +7,7 @@ export const BYER = [ // navn, bredde, længde, kommune, andre navne
   ['Kangerlussuaq', 67.01, -50.69, 'Qeqqata'], ['Sisimiut', 66.94, -53.67, 'Qeqqata'], ['Sarfannguit', 66.9, -52.86, 'Qeqqata'],
   ['Itilleq', 66.58, -53.5, 'Qeqqata'], ['Kangaamiut', 65.82, -53.34, 'Qeqqata'], ['Maniitsoq', 65.42, -52.9, 'Qeqqata'],
   ['Atammik', 64.8, -52.18, 'Qeqqata'], ['Napasoq', 65.04, -52.38, 'Qeqqata'],
-  ['Nuuk', 64.18, -51.72, 'Sermersooq', 'nuussuaq', 'qinngorput', 'nuummi'], ['Kapisillit', 64.43, -50.27, 'Sermersooq'],
+  ['Nuuk', 64.18, -51.72, 'Sermersooq', 'nuussuaq', 'qinngorput', 'nuummi', 'nuukullak'], ['Kapisillit', 64.43, -50.27, 'Sermersooq'],
   ['Kangerluarsoruseq', 63.7, -51.55, 'Sermersooq'], ['Qeqertarsuatsiaat', 63.09, -50.68, 'Sermersooq'], ['Paamiut', 61.99, -49.67, 'Sermersooq', 'frederikshåb'],
   ['Narsarsuaq', 61.16, -45.43, 'Kujalleq'], ['Narsaq', 60.91, -46.05, 'Kujalleq'], ['Igaliku', 60.99, -45.42, 'Kujalleq'],
   ['Qaqortoq', 60.72, -46.04, 'Kujalleq', 'qaqortumi'], ['Alluitsup Paa', 60.46, -45.57, 'Kujalleq'], ['Nanortalik', 60.14, -45.24, 'Kujalleq'],
@@ -31,11 +31,14 @@ const BRANCHER = [
   ['handel', /salgsmed|salgskons|butikschef|sælger/i],
   ['skole', /lærer|pædagog|skole|undervis|børnehave|vuggestue|daginstitution|dagtilbud|fritid|institution|atuarfi|meeqq|perorsaa|ilinniartits|studievejled|uddannelse|barnehjælp|støtteperson|censor|akuleri|kulturskole/i],
   ['sundhed', /læge|syge|sundhed|social|omsorg|pleje|plejer|terapeut|tandl|jordemoder|behandler|psykolog|rådgiver.*(familie|børn)|familie|hjemmehjælp|hjemmesyge|støttekorps|flyver|pension|handicap|bosted|alderdom|døgn|massør|portør|bioanalyt|napparsi/i],
+  ['hotel', /gastronomi/i],
+  ['skole', /adjunkt|ph\.?d|videnskabelig/i],
   ['sikkerhed', /politi|betjent|fængsel|anstalt|brand|redning|beredskab|security|vagt|kriminal/i],
+  ['teknik', /lufthavn|airport|mittarfik|commander|sensoroperat|danmarkshavn/i],
   ['hav', /fisk|skipper|sømand|matros|styrmand|trawler|produktionsmedarb|fabrik|havn|maskinchef|skib|laks|reje|tunisass|stevedor|terminal/i],
   ['hotel', /hotel|restaurant|kok\b|kokke|køkken|tjener|café|cafe|cater|bager|stuepige|reception|housekeep|guide|turis|waiter|chef de|bartender|hovmester|opvask|burger|smørrebrød|take-?away|ernæring|\bchef – kitchen|head chef|sunset boulevard|kantine|konditor|cook/i],
   ['teknik', /tømrer|elektrik|vvs|murer|maler|mekaniker|maskin|teknik|ingeniør|smed|svejs|montør|håndværk|entrepr|bygge|pedel|ejendom|vicevært|chauffør|lager|drift|projektleder|konstruk|landmål|worker|labourer|electric|millwright|beton|aircraft|strukt|operator|handyman|værksted|flymek|camp|technician|construction|rigger|welder|mining|mine|anlæg|rørlæg|kran|glarmester|bådeb|renovation|miljøarbejd|flight|pilot|materiale|forsyning|maintenance|carpenter|ironwork|formand/i],
-  ['handel', /butik|salg|sælger|kasse|indkøb|detail|delikatesse|slagter|varem|retail|torrak|jysk|ilva|spar |pisattat|produktchef|kunde|shop|afdelingsleder.*(pisiffik|brugsen)|frisør|barber|rengør|cleaning|service/i],
+  ['handel', /butik|salg|sælger|kasse|indkøb|detail|delikatesse|slagter|varem|retail|torrak|jysk|ilva|spar |pisattat|produktchef|kunde|shop|afdelingsleder.*(pisiffik|brugsen)|frisør|barber|rengør|cleaning|service|postbud|ekspedient/i],
 ]
 const TAG = { undervisning: 'skole', 'social og sundhed': 'sundhed', 'ingeniør og teknik': 'teknik', 'industri og håndværk': 'teknik', 'handel og service': 'handel', 'salg og kommunikation': 'handel' }
 export function branche(titel, tags = []) {
@@ -60,7 +63,7 @@ export function dato(tekst, opslaaet) {
 }
 
 export const rens = s => (s ?? '').replace(/\u00a0/g, ' ').replace(/\s*\(copy\)/gi, '').replace(/\s+/g, ' ').trim().replace(/[.\s]+$/, '')
-const FAST = { 'Hs Greenland': 'HS Greenland' }
+const FAST = { 'Hs Greenland': 'HS Greenland', 'Kpmmune Kujalleq': 'Kommune Kujalleq', 'Permagreen Greenland': 'Permagreen Grønland' }
 export function firma(navn) {
   let n = rens(navn).replace(/,?\s*\b(a\/s|aps|i\/s|ltd\.?|p\/s)(?=[\s,]|$)\.?/gi, '').replace(/\s+,/g, ',').trim().replace(/,$/, '')
   if (n.length > 5 && n === n.toUpperCase()) n = n.toLowerCase().replace(/(^|[\s-])\p{L}/gu, x => x.toUpperCase())
@@ -76,6 +79,9 @@ const dage = (a, b) => Math.abs(Date.parse(a) - Date.parse(b)) / 864e5
 export function erSamme(a, b) {
   if (a.by && b.by && a.by !== b.by) return false
   if (a.kilder[0].navn === b.kilder[0].navn) return rens(a.titel).toLowerCase() === rens(b.titel).toLowerCase() && (a.under ?? '') === (b.under ?? '') && a.firma === b.firma && a.by === b.by && a.frist === b.frist
+  // Præcis samme titel og frist hos to kilder er samme job, også når de skriver arbejdsgiveren forskelligt
+  const ta = [...ord(a.titel)].join(' '), ens = ta && ta === [...ord(b.titel)].join(' ')
+  if (ens && a.frist === b.frist && (!a.firma || !b.firma || (a.frist && (a.selvstyre || b.selvstyre || ta.split(' ').length >= 3)))) return true
   if (!sammeFirma(a.firma, b.firma) && !(a.selvstyre && b.selvstyre)) return false
   const A = [a.titel, a.under].filter(Boolean).map(ord), B = [b.titel, b.under].filter(Boolean).map(ord)
   const l = Math.max(...A.flatMap(x => B.map(y => lighed(x, y))))
@@ -88,7 +94,7 @@ export function samlDubletter(liste) {
     const s = ud.find(x => !x.kilder.some(k => k.navn === j.kilder[0].navn && k.url !== j.kilder[0].url && x.kilder.length > 1) && erSamme(x, j))
     if (!s) { ud.push({ ...j, kilder: [...j.kilder] }); continue }
     for (const k of j.kilder) if (!s.kilder.some(x => x.navn === k.navn)) s.kilder.push(k)
-    s.by ||= j.by; if (j.titelKl) { s.titelKl ??= j.titelKl; s.underKl ??= j.underKl } s.kommune ||= j.kommune; s.frist ??= j.frist; s.bolig ||= j.bolig; s.under ||= j.under
+    s.by ||= j.by; s.firma ||= j.firma; if (j.titelKl) { s.titelKl ??= j.titelKl; s.underKl ??= j.underKl } s.kommune ||= j.kommune; s.frist ??= j.frist; s.bolig ||= j.bolig; s.under ||= j.under
     if (j.opslaaet && (!s.opslaaet || j.opslaaet < s.opslaaet)) s.opslaaet = j.opslaaet
   }
   return ud
