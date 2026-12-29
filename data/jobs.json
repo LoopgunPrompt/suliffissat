@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-29T23:31:32.367Z",
+ "hentet": "2026-12-29T23:45:58.853Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -9,7 +9,8 @@
   {
    "navn": "SJOB",
    "antal": 85,
-   "ok": true
+   "ok": false,
+   "fejl": "kun 0 opslag mod 85 sidst"
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
