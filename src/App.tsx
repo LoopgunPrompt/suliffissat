@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { overskrift, passer, udenSkjulte, type Job, type Soegning } from '../supabase/functions/jobagent/match'
 import { BYER, KOMMUNER } from './byer'
-import { DATA_URL, NAVN, SUPABASE_URL } from './config'
+import { ANSVARLIG, DATA_URL, NAVN, SUPABASE_URL } from './config'
 import { Admin } from './Admin'
 import { AgentForm, Dialog, KontoForm } from './Dialoger'
 import { Fjord } from './Fjord'
@@ -201,7 +201,7 @@ export default function App() {
       )}
 
       <footer><div className="wrap">
-        <div><h2>{t.om}</h2><p>{t.omTekst}</p>{data && <p>{t.opdateret(fmt(data.hentet, sprog, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'America/Nuuk' }))}</p>}<p className="goer"><button type="button" onClick={() => gaaTil('kontakt')}>{t.kontakt.titel}</button><button type="button" onClick={() => gaaTil('privatliv')}>{t.privatliv}</button></p></div>
+        <div><h2>{t.om}</h2><p>{t.omTekst}</p>{data && <p>{t.opdateret(fmt(data.hentet, sprog, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'America/Nuuk' }))}</p>}<p>{ANSVARLIG}</p><p className="goer"><button type="button" onClick={() => gaaTil('kontakt')}>{t.kontakt.titel}</button><button type="button" onClick={() => gaaTil('privatliv')}>{t.privatliv}</button></p></div>
         {data && <div><h2>{t.kilder}</h2><p>{opslag.length > 0 && `${t.job.egne} (${opslag.length}), `}{data.kilder.map((k, i) => <span key={k.navn}>{i > 0 && ', '}{k.navn} ({k.antal}{!k.ok && `, ${t.kildeFejl}`})</span>)}</p></div>}
       </div></footer>
 

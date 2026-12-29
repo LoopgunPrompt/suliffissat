@@ -14,7 +14,7 @@ Svarer en kilde ikke, vises dens seneste liste. En kilde fjernes ved at slette d
 
 ## Database
 Jobsiden har sit eget Supabase-projekt (`uayykpeszaokzyeajjoh`), adskilt fra init.gl. Kør filerne i `supabase/migrations/` i rækkefølge.
-Administratorer står i tabellen `admins`. Tilføj en, når personen har oprettet en bruger: `insert into admins(user_id) select id from auth.users where email = '...';`
+Administratorer styres af tabellen `admin_emails`: en adresse derfra bliver administrator, når den har en bruger med bekræftet e-mail.
 Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` er sat ind i `index.ts`. Ret begge steder.
 
 ## Job fra virksomheder og statistik
@@ -26,5 +26,3 @@ Tabeller: `virksomhedsjob`, `jobside_log`, `skjulte_job`, `beskeder`. Besøgstal
 2. Udgiv funktionen `jobagent` (uden JWT-krav) med hemmelighederne `RESEND_API_KEY`, `MAIL_FRA` og `SITE_URL`.
 3. Sæt `SUPABASE_URL` og nøglen i `src/config.ts` og repo-variablen `SUPABASE_URL` i GitHub Actions.
 
-## Før siden udgives
-Udfyld `ANSVARLIG` i `src/config.ts`, så privatlivspolitikken viser, hvem der står bag.

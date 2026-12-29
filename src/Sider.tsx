@@ -23,7 +23,7 @@ export function Kontakt({ t }: { t: Tekst }) {
 
 const POLITIK = {
   da: [
-    ['Hvem er ansvarlig?', ANSVARLIG || 'Navn og kontaktoplysninger på den ansvarlige udfyldes, før siden åbner.'],
+    ['Hvem er ansvarlig?', `${ANSVARLIG}, står bag ${NAVN} og er ansvarlig for dine oplysninger. Skriv til os på siden Kontakt.`],
     ['Når du bare kigger', 'Vi bruger ingen cookies til statistik. Vi tæller besøg, sider og klik på job, om du bruger mobil eller computer, og hvilken hjemmeside du kom fra. Vi gemmer ikke din IP-adresse eller andet, der peger på dig. Tallene slettes efter 13 måneder.'],
     ['Når du gemmer job uden at logge ind', 'De gemte job og dit sprogvalg ligger kun i din egen browser.'],
     ['Når du opretter en bruger', 'Vi gemmer din e-mail, en omregnet udgave af din adgangskode, som ingen kan læse, dine jobagenter og dine gemte job. Vi bruger dem kun til at give dig de funktioner, du selv har slået til.'],
@@ -35,7 +35,7 @@ const POLITIK = {
     ['Jobopslagene', `${NAVN} viser titel, arbejdsgiver, sted og frist fra offentlige opslag og linker til kilden. Vi gemmer ikke annonceteksten eller navne på kontaktpersoner. Vil du have et opslag fjernet, så skriv til os på siden Kontakt.`],
   ],
   en: [
-    ['Who is responsible?', ANSVARLIG || 'The name and contact details of the person responsible will be added before the site opens.'],
+    ['Who is responsible?', `${ANSVARLIG}, runs ${NAVN} and is responsible for your data. Write to us on the Contact page.`],
     ['When you just look around', 'We use no cookies for statistics. We count visits, pages and clicks on jobs, whether you use a phone or a computer, and which website you came from. We do not store your IP address or anything else that points to you. The figures are deleted after 13 months.'],
     ['When you save jobs without logging in', 'The saved jobs and your choice of language stay in your own browser.'],
     ['When you create an account', 'We store your email, a scrambled version of your password that nobody can read, your job alerts and your saved jobs. We only use them for the features you have turned on.'],
