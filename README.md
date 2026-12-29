@@ -16,6 +16,10 @@ Svarer en kilde ikke, vises dens seneste liste. En kilde fjernes ved at slette d
 Brugere og jobagenter ligger i samme Supabase-projekt som init.gl (`cozygdgasiigkujiuknr`) og deler login med det. Tabeller: `jobagenter`, `gemte_job`, `jobagent_sendt`.
 Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` er sat ind i `index.ts`. Ret begge steder.
 
+## Job fra virksomheder og statistik
+Virksomheder opretter job på `#opret`. En administrator godkender dem på `#admin`, hvor besøgstallene også ligger. Administratorer er dem, som `public.er_admin()` fra init.gl godkender.
+Tabeller: `virksomhedsjob`, `jobside_log`. Besøgstal gemmes uden cookies, IP-adresser og id.
+
 ## Opsætning af jobagent
 1. Kør SQL-filen i `supabase/migrations/` i Supabase.
 2. Udgiv funktionen `jobagent` (uden JWT-krav) med hemmelighederne `RESEND_API_KEY`, `MAIL_FRA` og `SITE_URL`.

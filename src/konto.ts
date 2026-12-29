@@ -16,7 +16,10 @@ export function useKonto() {
   const [nyKode, setNyKode] = useState(false)
   const [agenter, setAgenter] = useState<Agent[]>([])
   const [gemte, setGemte] = useState<string[]>(() => lager.hent('gemte', []))
+  const [admin, setAdmin] = useState<boolean | null>(null)
   const id = bruger?.id
+
+  useEffect(() => { setAdmin(null); if (sb && id) void sb.rpc('er_admin').then(r => setAdmin(r.data === true)) }, [id])
 
   useEffect(() => {
     if (!sb) return
@@ -52,6 +55,6 @@ export function useKonto() {
   const sletAgent = async (aid: string) => { await sb!.from('jobagenter').delete().eq('id', aid); await hentAgenter() }
   const logUd = async () => { await sb!.auth.signOut(); setGemte([]) }
   const sletBruger = async () => { const r = await sb!.rpc('slet_min_bruger'); if (r.error) return false; await sb!.auth.signOut({ scope: 'local' }); setGemte([]); return true }
-  return { bruger, nyKode, setNyKode, agenter, gemte, skiftGemt, opretAgent, retAgent, sletAgent, logUd, sletBruger }
+  return { bruger, admin, nyKode, setNyKode, agenter, gemte, skiftGemt, opretAgent, retAgent, sletAgent, logUd, sletBruger }
 }
 export type Konto = ReturnType<typeof useKonto>

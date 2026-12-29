@@ -2,8 +2,15 @@
 export type Job = {
   id: string; titel: string; under: string; titelKl?: string; underKl?: string; firma: string; by: string; kommune: string; branche: string
   opslaaet: string | null; frist: string | null; bolig: boolean; laerling: boolean; deltid: boolean; midlertidig: boolean
-  kilder: { navn: string; url: string }[]; set: string
+  kilder: { navn: string; url: string }[]; set: string; opslag?: string
 }
+/** Job, som en virksomhed selv har oprettet på siden. */
+export type Opslag = { id: string; titel: string; firma: string; by: string; kommune: string; branche: string; beskrivelse: string; ansoeg: string; frist: string; bolig: boolean; deltid: boolean; midlertidig: boolean; laerling: boolean; godkendt_tid: string }
+export const egetId = (id: string) => 'e' + id.replace(/-/g, '').slice(0, 15)
+export const fraOpslag = (o: Opslag, side: string): Job => ({
+  id: egetId(o.id), titel: o.titel, under: '', firma: o.firma, by: o.by, kommune: o.kommune, branche: o.branche, opslaaet: o.godkendt_tid.slice(0, 10), frist: o.frist,
+  bolig: o.bolig, laerling: o.laerling, deltid: o.deltid, midlertidig: o.midlertidig, kilder: [{ navn: 'Suliffik Nutaaq', url: `${side}/?opslag=${o.id}` }], set: o.godkendt_tid, opslag: o.id,
+})
 export type Soegning = { q?: string; branche?: string; by?: string; kommune?: string; bolig?: boolean; deltid?: boolean; midlertidig?: boolean; laerling?: boolean }
 
 export function passer(j: Job, s: Soegning): boolean {

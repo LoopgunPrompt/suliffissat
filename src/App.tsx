@@ -2,14 +2,20 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { overskrift, passer, type Job, type Soegning } from '../supabase/functions/jobagent/match'
 import { BYER, KOMMUNER } from './byer'
 import { DATA_URL, NAVN, SUPABASE_URL } from './config'
+import { Admin } from './Admin'
 import { AgentForm, Dialog, KontoForm } from './Dialoger'
+import { Fjord } from './Fjord'
+import { Ikon } from './Ikon'
 import { Kort } from './Kort'
 import { lager, useKonto, type Konto } from './konto'
 import { LoenTjek } from './Loen'
+import { Opret, OpslagVis } from './Opret'
 import { BRANCHER, TEKST, type Branche, type Sprog, type Tekst } from './tekst'
+import { fraOpslag, log, useOpslag } from './virksomhed'
 
-type Side = '' | 'min-side' | 'loen'
-const side = (): Side => (location.hash === '#min-side' ? 'min-side' : location.hash === '#loen' ? 'loen' : '')
+const SIDER = ['min-side', 'loen', 'opret', 'admin'] as const
+type Side = '' | (typeof SIDER)[number]
+const side = (): Side => SIDER.find(x => location.hash === `#${x}`) ?? ''
 type Data = { hentet: string; kilder: { navn: string; antal: number; ok: boolean }[]; jobs: Job[] }
 const TIL = ['bolig', 'deltid', 'midlertidig', 'laerling'] as const
 const ANTAL = 30
@@ -32,33 +38,23 @@ const tilUrl = (s: Soegning) => {
 export const beskriv = (s: Soegning, t: Tekst) =>
   [s.q && `"${s.q}"`, s.branche && t.brancher[s.branche], s.by || (s.kommune && KOMMUNER[s.kommune]), ...TIL.map(k => s[k] && t[k])].filter(Boolean).join(', ') || t.agent.alle
 
-function Hus({ b, lys }: { b: string; lys: boolean }) {
-  return (
-    <svg viewBox="0 0 100 104" aria-hidden="true" className={`hus ${b}`}>
-      <rect x="66" y="8" width="9" height="24" fill="#14262E" /><path d="M10 46 50 10l40 36v58H10z" fill="currentColor" />
-      <path d="M4 50 50 8l46 42" fill="none" stroke="#14262E" strokeWidth="7" />
-      <g fill={lys ? '#FFD36B' : '#F4F8FA'} stroke="#fff" strokeWidth="3"><rect x="41" y="33" width="18" height="16" /><rect x="20" y="62" width="19" height="20" /></g>
-      <path d="M29.5 62v20M20 72h19" stroke="#fff" strokeWidth="2" /><rect x="56" y="62" width="20" height="42" fill="#fff" /><rect x="59" y="65" width="14" height="39" fill="#14262E" />
-    </svg>
-  )
-}
-
-function Raekke({ j, t, sprog, idag, konto }: { j: Job; t: Tekst; sprog: Sprog; idag: string; konto: Konto }) {
+function Raekke({ j, t, sprog, idag, konto, aabn }: { j: Job; t: Tekst; sprog: Sprog; idag: string; konto: Konto; aabn: (id: string) => void }) {
+  const klik = (e: { preventDefault: () => void }) => { log('klik', '', j.id); if (j.opslag) { e.preventDefault(); aabn(j.opslag) } }
   const titel = overskrift(j), kl = [j.underKl, j.titelKl].find(x => x && x !== titel), gemt = konto.gemte.includes(j.id)
   const n = j.frist ? dageTil(j.frist, idag) : 99, k = j.kilder[0], ny = dageTil(idag, (j.opslaaet ?? j.set).slice(0, 10)) <= 1
   const maerker = [j.bolig && t.bolig, j.deltid && t.deltid, j.midlertidig && t.midlertidig, j.laerling && t.laerling].filter(Boolean)
   return (
     <li>
-      <i className={`gavl ${j.branche}`} title={t.brancher[j.branche]} />
+      <Ikon b={j.branche} titel={t.brancher[j.branche]} />
       <div className="hvad">
-        <h3><a href={k.url} target="_blank" rel="noopener noreferrer">{titel}</a>{ny && <em>{t.ny}</em>}</h3>
+        <h3><a onClick={klik} href={k.url} target="_blank" rel="noopener noreferrer">{titel}</a>{ny && <em>{t.ny}</em>}</h3>
         {kl && <p lang="kl" className="kl">{kl}</p>}
         <p>{[j.firma, j.by || (j.kommune && KOMMUNER[j.kommune] !== j.firma && KOMMUNER[j.kommune])].filter(Boolean).join(', ')}</p>
         {maerker.length > 0 && <p className="maerker">{maerker.join(', ')}</p>}
       </div>
       <div className="naar"><span>{j.frist ? `${t.frist} ${fmt(j.frist, sprog)}` : t.loebende}</span>{n <= 7 && <strong>{n === 0 ? t.idag : n === 1 ? t.imorgen : t.dage(n)}</strong>}</div>
       <div className="goer">
-        <a href={k.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.se} ${k.navn}: ${titel}`}>{t.se} {k.navn}</a>
+        <a onClick={klik} href={k.url} target="_blank" rel="noopener noreferrer" aria-label={`${j.opslag ? t.job.laes : `${t.se} ${k.navn}`}: ${titel}`}>{j.opslag ? t.job.laes : `${t.se} ${k.navn}`}</a>
         <button type="button" aria-pressed={gemt} aria-label={`${t.gem}: ${titel}`} onClick={() => void konto.skiftGemt(j.id)}>{gemt ? t.gemt : t.gem}</button>
         {j.kilder.length > 1 && <span>{t.ogsaa} {j.kilder.slice(1).map((x, i) => <span key={x.navn}>{i > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.navn}</a></span>)}</span>}
       </div>
@@ -66,7 +62,7 @@ function Raekke({ j, t, sprog, idag, konto }: { j: Job; t: Tekst; sprog: Sprog; 
   )
 }
 
-function MinSide({ t, sprog, jobs, idag, konto, vis, skiftKode }: { t: Tekst; sprog: Sprog; jobs: Job[]; idag: string; konto: Konto; vis: (s: Soegning) => void; skiftKode: () => void }) {
+function MinSide({ t, sprog, jobs, idag, konto, vis, skiftKode, aabn }: { t: Tekst; sprog: Sprog; jobs: Job[]; idag: string; konto: Konto; vis: (s: Soegning) => void; skiftKode: () => void; aabn: (id: string) => void }) {
   const [slet, setSlet] = useState(false), [fejl, setFejl] = useState(false)
   const gemte = jobs.filter(j => konto.gemte.includes(j.id)), vaek = konto.gemte.length - gemte.length
   return (
@@ -83,7 +79,7 @@ function MinSide({ t, sprog, jobs, idag, konto, vis, skiftKode }: { t: Tekst; sp
       </section>}
       <section><h2>{t.gemte}</h2>
         {gemte.length === 0 && <p>{t.ingenGemte}</p>}
-        <ul className="jobs">{gemte.map(j => <Raekke key={j.id} {...{ j, t, sprog, idag, konto }} />)}</ul>
+        <ul className="jobs">{gemte.map(j => <Raekke key={j.id} {...{ j, t, sprog, idag, konto, aabn }} />)}</ul>
         {vaek > 0 && jobs.length > 0 && <p className="hvem">{t.udloebet(vaek)}</p>}
       </section>
       {konto.bruger && <section>{slet
@@ -100,18 +96,23 @@ export default function App() {
   const [paa, setPaa] = useState<Side>(side), minside = paa === 'min-side'
   const [dialog, setDialog] = useState<'' | 'login' | 'agent' | 'kode'>('')
   const [afmeld, setAfmeld] = useState(() => new URLSearchParams(location.search).get('afmeld')), [afmeldt, setAfmeldt] = useState(false)
-  const konto = useKonto(), t = TEKST[sprog], idag = idagNuuk()
+  const konto = useKonto(), t = TEKST[sprog], idag = idagNuuk(), { opslag, hent: hentOpslag } = useOpslag()
+  const [opslagId, setOpslagId] = useState(() => new URLSearchParams(location.search).get('opslag') ?? ''), vist = opslag.find(o => o.id === opslagId)
+  useEffect(() => log('visning', paa), [paa])
+  // Den, der opretter en bruger for at slå et job op, kommer tilbage til formularen, når mailen er bekræftet.
+  useEffect(() => { if (paa === 'opret') lager.gem('videre', konto.bruger ? null : 'opret') }, [paa, konto.bruger])
 
   const hent = useCallback(async () => {
     setFejl(false)
     try { const r = await fetch(DATA_URL); if (!r.ok) throw new Error(String(r.status)); setData(await r.json() as Data) } catch { setFejl(true) }
   }, [])
   useEffect(() => { void hent(); const i = setInterval(() => void hent(), 30 * 6e4); return () => clearInterval(i) }, [hent])
-  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN} – ${paa === 'loen' ? TEKST[sprog].loen.titel : TEKST[sprog].h1}` }, [sprog, paa])
+  useEffect(() => { lager.gem('sprog', sprog); document.documentElement.lang = sprog; document.title = `${NAVN}? – ${paa === 'loen' ? TEKST[sprog].loen.titel : paa === 'opret' ? TEKST[sprog].job.titel : paa === 'admin' ? 'Administrator' : TEKST[sprog].h1}` }, [sprog, paa])
   useEffect(() => { const f = () => { setPaa(side()); setS(fraUrl()) }; addEventListener('popstate', f); return () => removeEventListener('popstate', f) }, [])
   // Var brugeren i gang med en jobagent, da login blev nødvendigt, fortsætter den bagefter, også når mailen åbnes senere.
   useEffect(() => {
     if (!konto.bruger) return
+    if (lager.hent<string | null>('videre', null) === 'opret') { lager.gem('videre', null); setPaa('opret'); history.replaceState(null, '', `${location.pathname}#opret`); return }
     const v = lager.hent<Soegning | null>('ventende', null)
     if (v) { lager.gem('ventende', null); setS(v); setPaa(''); history.replaceState(null, '', tilUrl(v)); setDialog('agent') }
   }, [konto.bruger])
@@ -123,7 +124,7 @@ export default function App() {
   }
   const gaaTil = (til: Side, sg: Soegning = s) => { setPaa(til); setS(sg); setMax(ANTAL); history.pushState(null, '', tilUrl(sg) + (til && `#${til}`)); scrollTo(0, 0) }
 
-  const jobs = useMemo(() => data?.jobs.filter(j => !j.frist || j.frist >= idag) ?? [], [data, idag])
+  const jobs = useMemo(() => [...opslag.map(o => fraOpslag(o, '')), ...(data?.jobs ?? [])].filter(j => !j.frist || j.frist >= idag), [data, opslag, idag])
   const findes = useMemo(() => new Set(jobs.map(j => j.by)), [jobs])
   const { liste, prBranche, prBy, prKommune } = useMemo(() => {
     const tael = (l: Job[], k: 'branche' | 'by' | 'kommune') => l.reduce<Record<string, number>>((o, j) => { o[j[k]] = (o[j[k]] ?? 0) + 1; return o }, {})
@@ -138,9 +139,12 @@ export default function App() {
   return (
     <>
       <header className={paa ? 'lav' : ''}>
+        {!paa && <Fjord />}
         <div className="wrap top">
-          <button type="button" className="logo" onClick={() => gaaTil('', {})}>{NAVN}</button>
+          <button type="button" className="logo" onClick={() => gaaTil('', {})}>{NAVN}?</button>
           <div className="menu">
+            {konto.admin && <button type="button" aria-current={paa === 'admin' ? 'page' : undefined} onClick={() => gaaTil('admin')}>Administrator</button>}
+            <button type="button" aria-current={paa === 'opret' ? 'page' : undefined} onClick={() => gaaTil('opret')}>{t.job.titel}</button>
             <button type="button" aria-current={paa === 'loen' ? 'page' : undefined} onClick={() => gaaTil('loen')}>{t.loen.titel}</button>
             <button type="button" onClick={() => (minside ? gaaTil('') : gaaTil('min-side'))}>{minside ? t.tilbage : konto.bruger ? t.minside : SUPABASE_URL ? t.login : t.gemte}</button>
             <button type="button" lang={sprog === 'da' ? 'en' : 'da'} onClick={() => setSprog(sprog === 'da' ? 'en' : 'da')}>{sprog === 'da' ? 'English' : 'Dansk'}</button>
@@ -151,14 +155,15 @@ export default function App() {
           <div className="wrap bygd" role="group" aria-label={t.vaelgBranche}>
             {BRANCHER.map((b: Branche) => (
               <button key={b} type="button" aria-pressed={s.branche === b} className={s.branche && s.branche !== b ? 'svag' : ''} onClick={() => ret({ branche: s.branche === b ? '' : b })}>
-                <Hus b={b} lys={s.branche === b} /><span className="skilt">{t.brancher[b]}<b>{data ? prBranche[b] ?? 0 : ''}</b></span>
+                <Ikon b={b} /><span className="skilt">{t.brancher[b]}<b>{data ? prBranche[b] ?? 0 : ''}</b></span>
               </button>
             ))}
           </div>
         </>}
       </header>
 
-      {paa === 'loen' ? <LoenTjek sprog={sprog} visJob={branche => gaaTil('', { branche })} /> : minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} vis={sg => gaaTil('', sg)} skiftKode={() => setDialog('kode')} /> : (
+      {paa === 'opret' ? <Opret {...{ t, konto }} fmt={d => fmt(d, sprog)} aendret={() => void hentOpslag()} /> : paa === 'admin' ? <Admin {...{ t, konto }} fmt={d => fmt(d, 'da')} titelPaa={id => { const j = jobs.find(x => x.id === id); return j ? overskrift(j) : '' }} aendret={() => void hentOpslag()} />
+        : paa === 'loen' ? <LoenTjek sprog={sprog} visJob={branche => gaaTil('', { branche })} /> : minside ? <MinSide {...{ t, sprog, jobs, idag, konto }} aabn={setOpslagId} vis={sg => gaaTil('', sg)} skiftKode={() => setDialog('kode')} /> : (
         <main className="wrap liste">
           <aside>{jobs.length > 0 && <Kort findes={findes} antal={prBy} by={s.by} vaelg={by => ret({ by, kommune: '' })} t={t} />}</aside>
           <section>
@@ -181,7 +186,7 @@ export default function App() {
                 <label className="sort">{t.sorter}<select value={sorter} onChange={e => setSorter(e.target.value as 'nyest')}><option value="nyest">{t.nyest}</option><option value="snart">{t.snart}</option></select></label>
               </div>
               {liste.length === 0 && <p className="tom">{t.ingen}</p>}
-              <ul className="jobs">{liste.slice(0, max).map(j => <Raekke key={j.id} {...{ j, t, sprog, idag, konto }} />)}</ul>
+              <ul className="jobs">{liste.slice(0, max).map(j => <Raekke key={j.id} {...{ j, t, sprog, idag, konto, aabn: setOpslagId }} />)}</ul>
               {liste.length > max && <button type="button" className="knap flere" onClick={() => setMax(max + ANTAL)}>{t.flere(Math.min(ANTAL, liste.length - max))}</button>}
             </>}
           </section>
@@ -190,9 +195,10 @@ export default function App() {
 
       <footer><div className="wrap">
         <div><h2>{t.om}</h2><p>{t.omTekst}</p>{data && <p>{t.opdateret(fmt(data.hentet, sprog, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'America/Nuuk' }))}</p>}</div>
-        {data && <div><h2>{t.kilder}</h2><p>{data.kilder.map((k, i) => <span key={k.navn}>{i > 0 && ', '}{k.navn} ({k.antal}{!k.ok && `, ${t.kildeFejl}`})</span>)}</p></div>}
+        {data && <div><h2>{t.kilder}</h2><p>{opslag.length > 0 && `${t.job.egne} (${opslag.length}), `}{data.kilder.map((k, i) => <span key={k.navn}>{i > 0 && ', '}{k.navn} ({k.antal}{!k.ok && `, ${t.kildeFejl}`})</span>)}</p></div>}
       </div></footer>
 
+      {vist && <Dialog titel={vist.titel} luk={() => { setOpslagId(''); if (new URLSearchParams(location.search).has('opslag')) history.replaceState(null, '', tilUrl(s)) }} lukTekst={t.agent.luk}><OpslagVis o={vist} t={t} frist={fmt(vist.frist, sprog)} /></Dialog>}
       {dialog === 'login' && !konto.bruger && <Dialog titel={t.opretAgent} luk={() => { setDialog(''); if (!konto.bruger) lager.gem('ventende', null) }} lukTekst={t.agent.luk}><KontoForm t={t} start="opret" faerdig={() => undefined} /></Dialog>}
       {dialog === 'agent' && konto.bruger && <Dialog titel={t.agent.titel} luk={() => setDialog('')} lukTekst={t.agent.luk}><AgentForm t={t} sprog={sprog} soegning={Object.fromEntries(Object.entries(s).filter(([, v]) => v))} navn={beskriv(s, t)} konto={konto} /></Dialog>}
       {dialog === 'kode' && konto.bruger && <Dialog titel={t.skiftKode} luk={() => setDialog('')} lukTekst={t.agent.luk}><KontoForm t={t} start="nykode" faerdig={() => undefined} /></Dialog>}
