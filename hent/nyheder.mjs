@@ -18,7 +18,7 @@ const poster = x => x.split('<item>').slice(1).map(r => {
 export const laesGE = x => poster(x).filter(p => p.url.startsWith('https://sulisitsisut.gl/nyheder/')) // feedet har også de grønlandske og engelske udgaver
 const ge = async () => {
   const x = await (await hent('https://sulisitsisut.gl/feed/?post_type=nyheder')).text()
-  if (!x.includes('<rss')) throw new Error('GE afviser automatisk hentning') // robotspærre: vi går ikke uden om den, men GE kan åbne for SuliffiitBot
+  if (!x.includes('<rss')) throw new Error('GE afviser automatisk hentning') // sker af og til. Vi går ikke uden om spærren, men prøver igen næste time
   return laesGE(x)
 }
 export const laesKNR = x => poster(x).filter(p => p.url.startsWith('https://knr.gl/') && relevant(p.titel))
