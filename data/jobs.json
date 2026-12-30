@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30T13:03:02.160Z",
+ "hentet": "2026-12-30T14:06:33.120Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -18,7 +18,7 @@
   },
   {
    "navn": "Avannaata Kommunia",
-   "antal": 7,
+   "antal": 8,
    "ok": true
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "navn": "Kommune Kujalleq",
-   "antal": 25,
+   "antal": 28,
    "ok": true
   },
   {
@@ -198,6 +198,72 @@
    "set": "2026-12-30T02:08:10.467Z"
   },
   {
+   "id": "79fcf2f35a",
+   "titel": "Majoriaq Uddannelsesvejleder i Nanortalik",
+   "under": "",
+   "firma": "Kommune Kujalleq",
+   "by": "Nanortalik",
+   "kommune": "Kujalleq",
+   "branche": "skole",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommune Kujalleq",
+     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-326"
+    }
+   ],
+   "set": "2026-12-30T14:06:33.108Z"
+  },
+  {
+   "id": "fb4ca1fd49",
+   "titel": "Majoriaq uddannelsesvejleder Narsaq",
+   "under": "",
+   "firma": "Kommune Kujalleq",
+   "by": "Narsaq",
+   "kommune": "Kujalleq",
+   "branche": "skole",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommune Kujalleq",
+     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-325"
+    }
+   ],
+   "set": "2026-12-30T14:06:33.108Z"
+  },
+  {
+   "id": "643d5fbe87",
+   "titel": "Majoriaq uddannelsesvejleder Qaqortoq",
+   "under": "",
+   "firma": "Kommune Kujalleq",
+   "by": "Qaqortoq",
+   "kommune": "Kujalleq",
+   "branche": "skole",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommune Kujalleq",
+     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-327"
+    }
+   ],
+   "set": "2026-12-30T14:06:33.108Z"
+  },
+  {
    "id": "4976006585",
    "titel": "Pisortatut Nunap immikkoortuani nakorsami Vibeke Sørensenimi pissarsiarineqarsinnaapput, ukunatigut:",
    "under": "",
@@ -218,6 +284,28 @@
     }
    ],
    "set": "2026-12-30T02:08:10.467Z"
+  },
+  {
+   "id": "a63ad568b6",
+   "titel": "Socialmedhjælper til Bygdekontoret i ikerasak",
+   "under": "",
+   "firma": "Avannaata Kommunia",
+   "by": "",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Avannaata Kommunia",
+     "url": "https://www.avannaata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=301226-1"
+    }
+   ],
+   "set": "2026-12-30T14:06:33.108Z"
   },
   {
    "id": "9ae00660b0",
