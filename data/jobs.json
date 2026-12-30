@@ -1,9 +1,9 @@
 {
- "hentet": "2026-12-30T16:55:30.787Z",
+ "hentet": "2026-12-30T17:51:23.423Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 236,
+   "antal": 237,
    "ok": true
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 73,
+   "antal": 74,
    "ok": true
   },
   {
@@ -220,6 +220,28 @@
    "set": "2026-12-30T15:57:15.686Z"
   },
   {
+   "id": "5a07f446d1",
+   "titel": "Kok eller Køkkenleder til Elevhjemmet",
+   "under": "",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "",
+   "kommune": "Sermersooq",
+   "branche": "hotel",
+   "opslaaet": null,
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1371-26"
+    }
+   ],
+   "set": "2026-12-30T17:51:23.406Z"
+  },
+  {
    "id": "5d848de7f0",
    "titel": "Læge med klinisk erfaring søges til vikariat på Aasiaat Regionssygehus",
    "under": "",
@@ -240,6 +262,34 @@
     }
    ],
    "set": "2026-12-30T02:08:10.467Z"
+  },
+  {
+   "id": "2a964c2aca",
+   "titel": "Lønkonsulent",
+   "under": "Nukissiorfiit søger lønkonsulent til hovedkontoret",
+   "titelKl": "Aningaasarsiat pillugit siunnersorti",
+   "underKl": "Nukissiorfiit qullersaqarfimmut aningaasarsiat pillugit siunnersortissarsiorpoq",
+   "firma": "Nukissiorfiit",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "kontor",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "suli.gl",
+     "url": "https://suli.gl/da/find-job/loenkonsulent-adfc8a7c/"
+    },
+    {
+     "navn": "Nukissiorfiit",
+     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-181"
+    }
+   ],
+   "set": "2026-12-30T16:55:30.771Z"
   },
   {
    "id": "79fcf2f35a",
@@ -284,28 +334,6 @@
     }
    ],
    "set": "2026-12-30T14:06:33.108Z"
-  },
-  {
-   "id": "2a964c2aca",
-   "titel": "Nukissiorfiit søger lønkonsulent til hovedkontoret",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": null,
-   "frist": "2027-01-20",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-181"
-    }
-   ],
-   "set": "2026-12-30T16:55:30.771Z"
   },
   {
    "id": "4976006585",
