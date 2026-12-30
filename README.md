@@ -27,6 +27,9 @@ Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` og `admin.
 Virksomheder opretter job på `#opret`. En administrator godkender dem på `#admin`, hvor besøgstallene også ligger. Administratoren kan også fremhæve job, skjule opslag, som en kilde vil have fjernet, og læse beskeder fra kontaktformularen.
 Tabeller: `virksomhedsjob`, `jobside_log`, `skjulte_job`, `beskeder`. Besøgstal gemmes uden cookies, IP-adresser og id.
 
+## Skift af administrator
+Administratoren skal skifte fra info@angallatit.gl til info@suliffiit.gl med `supabase/senere/skift_administrator.sql`, men først når domænet er købt, og indbakken virker.
+
 ## Mails til administratoren
 Funktionen `jobagent` sender også én samlet mail, når et virksomhedsjob venter på godkendelse, nogen har skrevet, eller en kilde har fejlet i 6 timer. Hver sag giver kun én mail. Mangler at blive lagt op: `20261230010000_adminmails.sql` og den nye udgave af funktionen.
 
