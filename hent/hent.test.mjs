@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { branche, dato, erSamme, findBy, firma, samlDubletter } from './fakta.mjs'
 import { laesMindkey, laesMindkeyNy, laesSjob } from './kilder.mjs'
+import { adminMail, sager } from '../supabase/functions/jobagent/admin.ts'
 import { rssDato, relevant, saml } from './nyheder.mjs'
 import { datoKl, laesEmply, laesSide } from './virksomheder.mjs'
 
@@ -65,4 +66,14 @@ test('nyheder', () => {
   assert.equal(rssDato('tir, 29 dec 2026 12:03:39 -0200'), '2026-12-29')
   assert.equal(relevant('KNI ansætter ny administrerende direktør'), true); assert.equal(relevant('USA har angrebet Cuba'), false)
   assert.equal(saml({ A: [{ titel: 'x', url: 'u', dato: '2026-12-01' }], B: [{ titel: 'x', url: 'u', dato: '2026-12-01' }, { titel: 'gl', url: 'v', dato: '2026-01-01' }] }, '2026-12-30').length, 1)
+})
+
+test('mail til administratoren', () => {
+  const nu = Date.parse('2026-12-30T12:00:00Z'), k = t => ({ navn: 'SJOB', ok: false, fejl: 'HTTP 500', fejlSiden: `2026-12-30T${t}:00:00Z` })
+  assert.equal(sager([], [], [k('11'), { navn: 'KNI', ok: true }], nu).length, 0) // kort udfald giver ingen mail
+  const s = sager([{ id: '1', titel: 'Kok <b>', firma: 'Café' }], [{ id: '2', emne: 'fjern' }], [k('05')], nu)
+  assert.deepEqual(s.map(x => x.noegle), ['job:1', 'besked:2', 'kilde:SJOB'])
+  const m = adminMail(s, 'https://www.suliffiit.gl')
+  assert.equal(m.emne, 'Suliffiit: 1 job til godkendelse, 1 ny besked, 1 kilde fejler')
+  assert.ok(m.html.includes('Kok &lt;b&gt;') && m.text.includes('https://www.suliffiit.gl/#admin'))
 })

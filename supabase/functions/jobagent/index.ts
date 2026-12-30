@@ -1,6 +1,7 @@
 // Sender jobagenternes mails. Kaldes af GitHub Actions efter hver indsamling.
 // Kaldet er åbent, men ufarligt: hvert job sendes højst én gang pr. agent, og hyppigheden overholdes altid.
 import { createClient } from 'npm:@supabase/supabase-js@2'
+import { adminMail, sager } from './admin.ts'
 import { fraOpslag, overskrift, passer, udenSkjulte, type Job, type Opslag, type Soegning } from './match.ts'
 
 const DATA = 'https://raw.githubusercontent.com/LoopgunPrompt/suliffissat/main/data/jobs.json'
@@ -24,6 +25,26 @@ function mail(a: Agent, jobs: Job[], side: string, afmeld: string) {
   return { emne, html, text }
 }
 
+type Kilder = Parameters<typeof sager>[2]
+async function skrivTilAdmin(kilder: Kilder, side: string) {
+  const [job, beskeder, gamle] = await Promise.all([
+    db.from('virksomhedsjob').select('id,titel,firma').eq('status', 'afventer').gte('frist', new Date().toISOString().slice(0, 10)).limit(200),
+    db.from('beskeder').select('id,emne').eq('klaret', false).limit(200), db.from('adminmails').select('noegle').limit(1000)])
+  const fejl = job.error ?? beskeder.error ?? gamle.error; if (fejl) throw new Error(fejl.message)
+  const alle = sager(job.data!, beskeder.data!, kilder), noegler = new Set(alle.map(x => x.noegle))
+  const loest = gamle.data!.map(x => x.noegle as string).filter(n => !noegler.has(n))
+  if (loest.length) await db.from('adminmails').delete().in('noegle', loest)
+  if (!alle.length) return 0
+  // Reservér først, som ved jobagenterne, så to samtidige kørsler ikke sender det samme.
+  const r = await db.from('adminmails').upsert(alle.map(({ noegle }) => ({ noegle })), { onConflict: 'noegle', ignoreDuplicates: true }).select('noegle')
+  if (r.error) throw new Error(r.error.message)
+  const ids = new Set(r.data.map(x => x.noegle)), nye = alle.filter(x => ids.has(x.noegle)); if (!nye.length) return 0
+  const m = adminMail(nye, side)
+  const svar = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: `Bearer ${env('RESEND_API_KEY')}`, 'content-type': 'application/json' }, body: JSON.stringify({ from: env('MAIL_FRA'), to: env('ADMIN_MAIL') || 'info@suliffiit.gl', subject: m.emne, html: m.html, text: m.text }) }).catch(() => null)
+  if (!svar?.ok) { await db.from('adminmails').delete().in('noegle', [...ids]); throw new Error('Resend afviste mailen til administratoren') } // prøves igen næste gang
+  return nye.length
+}
+
 Deno.serve(async req => {
   const url = new URL(req.url), fnUrl = `${env('SUPABASE_URL')}/functions/v1/jobagent`, side = env('SITE_URL').replace(/\/$/, '')
   const token = url.searchParams.get('afmeld')
@@ -36,7 +57,10 @@ Deno.serve(async req => {
   if (!env('RESEND_API_KEY') || !env('MAIL_FRA') || !side) return Response.json({ fejl: 'RESEND_API_KEY, MAIL_FRA eller SITE_URL mangler' }, { status: 503 })
 
   const { data: skjulte } = await db.from('skjulte_job').select('url')
-  const jobs = udenSkjulte((await (await fetch(DATA)).json() as { jobs: Job[] }).jobs, new Set((skjulte ?? []).map(x => x.url as string)))
+  const data = await (await fetch(DATA)).json() as { jobs: Job[]; kilder: Kilder }
+  let admin: number | string = 0
+  try { admin = await skrivTilAdmin(data.kilder, side) } catch (e) { admin = String(e) } // må ikke stoppe jobagenterne
+  const jobs = udenSkjulte(data.jobs, new Set((skjulte ?? []).map(x => x.url as string)))
   const { data: egne } = await db.from('virksomhedsjob').select('*').eq('status', 'godkendt').gte('frist', new Date().toISOString().slice(0, 10)).limit(1000)
   jobs.push(...((egne ?? []) as Opslag[]).map(o => fraOpslag(o, side)))
   const { data: agenter, error } = await db.from('jobagenter').select('*').eq('aktiv', true).limit(1000)
@@ -59,5 +83,5 @@ Deno.serve(async req => {
     else { fejl++; await db.from('jobagent_sendt').delete().eq('agent_id', a.id).in('job_id', [...ids]) } // prøves igen næste gang
     await new Promise(x => setTimeout(x, 600)) // Resends grænse for kald pr. sekund
   }
-  return Response.json({ agenter: agenter.length, sendt, fejl })
+  return Response.json({ agenter: agenter.length, sendt, fejl, admin })
 })

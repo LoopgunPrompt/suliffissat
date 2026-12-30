@@ -21,14 +21,17 @@ Et job fjernes ved næste hentning, når fristen er gået, eller kilden ikke læ
 ## Database
 Jobsiden har sit eget Supabase-projekt (`uayykpeszaokzyeajjoh`), adskilt fra init.gl. Kør filerne i `supabase/migrations/` i rækkefølge.
 Administratorer styres af tabellen `admin_emails`: en adresse derfra bliver administrator, når den har en bruger med bekræftet e-mail.
-Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` er sat ind i `index.ts`. Ret begge steder.
+Funktionen `jobagent` er lagt op som én fil: indholdet af `match.ts` og `admin.ts` er sat ind i `index.ts`. Ret begge steder.
 
 ## Job fra virksomheder og statistik
 Virksomheder opretter job på `#opret`. En administrator godkender dem på `#admin`, hvor besøgstallene også ligger. Administratoren kan også fremhæve job, skjule opslag, som en kilde vil have fjernet, og læse beskeder fra kontaktformularen.
 Tabeller: `virksomhedsjob`, `jobside_log`, `skjulte_job`, `beskeder`. Besøgstal gemmes uden cookies, IP-adresser og id.
 
+## Mails til administratoren
+Funktionen `jobagent` sender også én samlet mail, når et virksomhedsjob venter på godkendelse, nogen har skrevet, eller en kilde har fejlet i 6 timer. Hver sag giver kun én mail. Mangler at blive lagt op: `20261230010000_adminmails.sql` og den nye udgave af funktionen.
+
 ## Opsætning af jobagent
 1. Kør SQL-filen i `supabase/migrations/` i Supabase.
-2. Udgiv funktionen `jobagent` (uden JWT-krav) med hemmelighederne `RESEND_API_KEY`, `MAIL_FRA` og `SITE_URL`.
+2. Udgiv funktionen `jobagent` (uden JWT-krav) med hemmelighederne `RESEND_API_KEY`, `MAIL_FRA`, `SITE_URL` og `ADMIN_MAIL` (info@suliffiit.gl, som også bruges, hvis den mangler).
 3. Sæt `SUPABASE_URL` og nøglen i `src/config.ts` og repo-variablen `SUPABASE_URL` i GitHub Actions.
 

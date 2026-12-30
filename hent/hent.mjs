@@ -21,7 +21,7 @@ for (const [navn, fn] of KILDER) {
   else if (brat) { fejl = `kun ${liste.length} opslag mod ${foer} sidst`; liste = null }
   // Svarer kilden ikke, beholdes listen i to døgn. Derefter kan vi ikke længere vide, om jobbene findes, og så fjernes de.
   raa[navn] = liste ?? (timer(navn) < 48 ? gammel[navn] ?? [] : [])
-  status.push({ navn, antal: raa[navn].length, ok: !fejl, ...(fejl && { fejl }) })
+  status.push({ navn, antal: raa[navn].length, ok: !fejl, ...(fejl && { fejl, fejlSiden: fejlSiden[navn] }) })
   console.log(fejl ? 'FEJL' : 'ok  ', navn, raa[navn].length, fejl)
 }
 cache._fejlSiden = fejlSiden
