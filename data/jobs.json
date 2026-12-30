@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30T01:08:31.379Z",
+ "hentet": "2026-12-30T02:08:10.491Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -13,7 +13,7 @@
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 73,
+   "antal": 72,
    "ok": true
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "navn": "Nukissiorfiit",
-   "antal": 12,
+   "antal": 9,
    "ok": true
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "navn": "Grønlands Selvstyre",
-   "antal": 56,
+   "antal": 53,
    "ok": true
   },
   {
@@ -153,6 +153,72 @@
   }
  ],
  "jobs": [
+  {
+   "id": "bd1053076b",
+   "titel": "2 dygtige lægesekretærer eller Sundhedsadministrativ Koordinatorer søges til Dr. Ingrids Hospital",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "kontor",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-848-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-30T02:08:10.467Z"
+  },
+  {
+   "id": "5d848de7f0",
+   "titel": "Læge med klinisk erfaring søges til vikariat på Aasiaat Regionssygehus",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Aasiaat",
+   "kommune": "Qeqertalik",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": true,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-840-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-30T02:08:10.467Z"
+  },
+  {
+   "id": "4976006585",
+   "titel": "Pisortatut Nunap immikkoortuani nakorsami Vibeke Sørensenimi pissarsiarineqarsinnaapput, ukunatigut:",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Qaanaaq",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-859-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-30T02:08:10.467Z"
+  },
   {
    "id": "9ae00660b0",
    "titel": "Ejendomsservicemedarbejder",
@@ -4178,28 +4244,6 @@
    "set": "2026-12-11T00:00:00.000Z"
   },
   {
-   "id": "17cb95c5e3",
-   "titel": "Genopslag - Lagermand til Distrikt Nuuk",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-171"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
    "id": "34b75213a7",
    "titel": "Heliski mountain guide (IFMGA/UIAGM)",
    "under": "Heliski Mountain Guide",
@@ -4217,28 +4261,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/heliski-mountain-guide-ifmgauiagm-ab88d7e5/"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "id": "9b8cbcee5e",
-   "titel": "HR-konsulent med interesse for personaleområdet og ledelsesrådgivning",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "",
-   "kommune": "",
-   "branche": "kontor",
-   "opslaaet": null,
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-173"
     }
    ],
    "set": "2026-12-11T00:00:00.000Z"
@@ -5427,28 +5449,6 @@
    "set": "2026-12-08T00:00:00.000Z"
   },
   {
-   "id": "58536d7dd5",
-   "titel": "Fuldmægtig til barselsvikariat - Borgerservice i Paamiut",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Paamiut",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": null,
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": true,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1296-26"
-    }
-   ],
-   "set": "2026-12-08T00:00:00.000Z"
-  },
-  {
    "id": "cc52e7a846",
    "titel": "Kontorchef til Erhvervs- og Handelsafdelingen",
    "under": "",
@@ -5575,29 +5575,6 @@
    "set": "2026-12-08T00:00:00.000Z"
   },
   {
-   "id": "9eea9f86ef",
-   "titel": "Bliv en del af noget større – Afdelingsleder søges til Pilutaq i Sisimiut",
-   "under": "",
-   "titelKl": "Pingaarutilimmut peqataalerit - Pilutami Sisimiuniittumi immikkoortortami aqutsisussarsiorpugut",
-   "firma": "Pilutaq Sisimiut",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "kontor",
-   "opslaaet": "2026-12-07",
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/bliv-en-del-af-noget-storre-afdelingsleder-soges-til-pilutaq-i-sisimiut/ic6qw5/da"
-    }
-   ],
-   "set": "2026-12-07T00:00:00.000Z"
-  },
-  {
    "id": "3c2e46390b",
    "titel": "Debitorbogholder søges til Greenland Airports",
    "under": "",
@@ -5722,29 +5699,6 @@
     }
    ],
    "titelKl": "ALLAGARSIUTEQQITAQ initalik / Isumaginninnermut, Suliffeqarnermut, Ilaqutariinnut Nunamullu Namminermut Naalakkersuisoqarfik Isumaginninnermut Ilaqutariinnullu Immikkoortortaqarfimmi inatsisilerituussarsiorpoq",
-   "set": "2026-12-07T00:00:00.000Z"
-  },
-  {
-   "id": "2bb8cb2767",
-   "titel": "Grønlandsk underviser",
-   "under": "",
-   "titelKl": "Kalaallisut Ilinniartitsisoq",
-   "firma": "Campus Kujalleq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "skole",
-   "opslaaet": "2026-12-07",
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/gronlandsk-underviser/85cf1i/da"
-    }
-   ],
    "set": "2026-12-07T00:00:00.000Z"
   },
   {
@@ -6768,29 +6722,6 @@
    "set": "2026-12-09T00:00:00.000Z"
   },
   {
-   "id": "a83c15e962",
-   "titel": "Råstofmyndighedens Afdeling for Teknik & Tilsyn søger teknisk-administrativ profil",
-   "under": "",
-   "titelKl": "Aatsitassanut oqartussaqarfiup Teknikkimut Nakkutilliinermullu immikkoortortaqarfia teknikkikkut allaffissornermik ilisimasalimmik sulisussarsiorpoq",
-   "firma": "Departementet for Erhverv, Energi, Justitsområdet og Ligestilling",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-11-30",
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/rastofmyndighedens-afdeling-for-teknik-tilsyn-soger-teknisk-administrativ-profi/0j1gz0/da"
-    }
-   ],
-   "set": "2026-11-30T00:00:00.000Z"
-  },
-  {
    "id": "85cfd4ea76",
    "titel": "2 tømrere søges i sjak – Nuuk",
    "under": "",
@@ -7143,28 +7074,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "cfb4098a67",
-   "titel": "Dronning Ingridip Napparsimmavissuani sungiusaavik oqalutsimik/ ikiortimik pissarsiorpoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-805-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "f9c15f244d",
    "titel": "Ejendomsassistent Ilulissat",
    "under": "",
@@ -7451,28 +7360,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "c374934419",
-   "titel": "Genopslag - Distriktkoordinator/Lagermand Aasiaat",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-170"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "b07e6c8067",
    "titel": "Genopslag - Elektriker søges til Qeqertarsuaq",
    "under": "",
@@ -7666,28 +7553,6 @@
     {
      "navn": "World of Greenland",
      "url": "https://www.worldofgreenland.com/kok-brasserie-ulo"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "27a2ee9dbd",
-   "titel": "Kom til Grønland og få en helt unik introduktionsstilling i ortopædkirurgi",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-815-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
@@ -8282,28 +8147,6 @@
     {
      "navn": "Air Greenland",
      "url": "https://airgreenland.recruiting.mindkey-app.com/da-DK/vacancy/2026-078"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "3d24c1624d",
-   "titel": "Aasianni Kigutileriffimmut pisortatut kigutileriffimmi assistenti",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-29",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-844-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
