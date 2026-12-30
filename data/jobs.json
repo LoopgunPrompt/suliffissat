@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30T08:21:21.368Z",
+ "hentet": "2026-12-30T09:56:38.164Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -78,7 +78,7 @@
   },
   {
    "navn": "Grønlands Selvstyre",
-   "antal": 53,
+   "antal": 52,
    "ok": true
   },
   {
@@ -9336,29 +9336,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/el-projektleder-ccfc69fe/"
-    }
-   ],
-   "set": "2026-11-03T00:00:00.000Z"
-  },
-  {
-   "id": "feab96b0d1",
-   "titel": "IT-supportelever med lyst til at lærer og levere ypperlig service til kolleger og samarbejdspartnere",
-   "under": "",
-   "titelKl": "IT-ip atortorissaarutai pillugit ikiuisutut ilinniartut suleqatiminnik suleqatigisartakkaminnillu ilikkagaqarusussuseqartut kiffartuusserusussuseqartullu",
-   "firma": "Digitaliseringsstyrelsen",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": "2026-11-03",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/it-ip-atortorissaarutai-pillugit-ikiuisutut-ilinniartut-suleqatiminnik-suleqatigi/j3q12i/da"
     }
    ],
    "set": "2026-11-03T00:00:00.000Z"
