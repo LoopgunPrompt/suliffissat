@@ -1,9 +1,9 @@
 {
- "hentet": "2026-12-30T14:59:37.141Z",
+ "hentet": "2026-12-30T15:57:15.696Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 234,
+   "antal": 235,
    "ok": true
   },
   {
@@ -28,12 +28,12 @@
   },
   {
    "navn": "Kommune Qeqertalik",
-   "antal": 10,
+   "antal": 11,
    "ok": true
   },
   {
    "navn": "Kommune Kujalleq",
-   "antal": 28,
+   "antal": 29,
    "ok": true
   },
   {
@@ -174,6 +174,28 @@
     }
    ],
    "set": "2026-12-30T02:08:10.467Z"
+  },
+  {
+   "id": "72c00d7aa4",
+   "titel": "2 sundhedsassistenter eller lign.søges til vikariater i Narsaq",
+   "under": "",
+   "firma": "Kommune Kujalleq",
+   "by": "Narsaq",
+   "kommune": "Kujalleq",
+   "branche": "sundhed",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-13",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": true,
+   "kilder": [
+    {
+     "navn": "Kommune Kujalleq",
+     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-328"
+    }
+   ],
+   "set": "2026-12-30T15:57:15.686Z"
   },
   {
    "id": "5d848de7f0",
@@ -1436,7 +1458,7 @@
    "kommune": "Kujalleq",
    "branche": "skole",
    "opslaaet": "2026-12-22",
-   "frist": "2027-01-12",
+   "frist": "2026-12-30",
    "bolig": false,
    "laerling": false,
    "deltid": false,
@@ -6132,6 +6154,28 @@
    "set": "2026-12-04T00:00:00.000Z"
   },
   {
+   "id": "81d280df7b",
+   "titel": "Qeqertarsuaq - Qeqertarsuup Atuarfia søger en lærer",
+   "under": "",
+   "firma": "Kommune Qeqertalik",
+   "by": "Qeqertarsuaq",
+   "kommune": "Qeqertalik",
+   "branche": "skole",
+   "opslaaet": "2026-12-04",
+   "frist": "2027-02-08",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommune Qeqertalik",
+     "url": "https://www.qeqertalik.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=Dec26-03"
+    }
+   ],
+   "set": "2026-12-30T15:57:15.686Z"
+  },
+  {
    "id": "ce9b3a1021",
    "titel": "Driftsmedarbejder",
    "under": "Driftsmedarbejder til Varmeværket i Nuuk",
@@ -6380,6 +6424,34 @@
     }
    ],
    "set": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "id": "9e5043d409",
+   "titel": "Souschef",
+   "under": "Souschef til Sikkersoq",
+   "titelKl": "Tullersorti",
+   "underKl": "Sikkersoq tullersortissarsiorpoq",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "kontor",
+   "opslaaet": "2026-12-03",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "suli.gl",
+     "url": "https://suli.gl/da/find-job/souschef-copy-1e3c8e82/"
+    },
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1370-26"
+    }
+   ],
+   "set": "2026-11-18T00:00:00.000Z"
   },
   {
    "id": "3dcc5c2abc",
@@ -8844,10 +8916,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/souschef-copy-3a17e148/"
-    },
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1370-26"
     }
    ],
    "set": "2026-11-18T00:00:00.000Z"
