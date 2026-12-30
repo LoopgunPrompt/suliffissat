@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30T17:51:23.423Z",
+ "hentet": "2026-12-30T18:58:50.935Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -9,7 +9,9 @@
   {
    "navn": "SJOB",
    "antal": 81,
-   "ok": true
+   "ok": false,
+   "fejl": "kun 0 opslag mod 81 sidst",
+   "fejlSiden": "2026-12-30T18:57:44.526Z"
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
@@ -134,12 +136,16 @@
   {
    "navn": "Permagreen Grønland",
    "antal": 10,
-   "ok": true
+   "ok": false,
+   "fejl": "www.permagreen.gl: HTTP 406",
+   "fejlSiden": "2026-12-30T18:57:44.526Z"
   },
   {
    "navn": "Comby",
    "antal": 2,
-   "ok": true
+   "ok": false,
+   "fejl": "comby.gl: HTTP 406",
+   "fejlSiden": "2026-12-30T18:57:44.526Z"
   },
   {
    "navn": "Brøndum Grønland",
