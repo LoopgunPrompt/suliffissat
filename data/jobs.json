@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30T14:06:33.120Z",
+ "hentet": "2026-12-30T14:59:37.141Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -13,7 +13,7 @@
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 72,
+   "antal": 73,
    "ok": true
   },
   {
@@ -8844,6 +8844,10 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/souschef-copy-3a17e148/"
+    },
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1370-26"
     }
    ],
    "set": "2026-11-18T00:00:00.000Z"
