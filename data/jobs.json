@@ -1,9 +1,9 @@
 {
- "hentet": "2026-12-30T15:57:15.696Z",
+ "hentet": "2026-12-30T16:55:30.787Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 235,
+   "antal": 236,
    "ok": true
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "navn": "Nukissiorfiit",
-   "antal": 9,
+   "antal": 11,
    "ok": true
   },
   {
@@ -176,6 +176,28 @@
    "set": "2026-12-30T02:08:10.467Z"
   },
   {
+   "id": "643d5fbe87",
+   "titel": "2 Majoriaq uddannelsesvejleder Qaqortoq",
+   "under": "",
+   "firma": "Kommune Kujalleq",
+   "by": "Qaqortoq",
+   "kommune": "Kujalleq",
+   "branche": "skole",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-20",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommune Kujalleq",
+     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-327"
+    }
+   ],
+   "set": "2026-12-30T14:06:33.108Z"
+  },
+  {
    "id": "72c00d7aa4",
    "titel": "2 sundhedsassistenter eller lign.søges til vikariater i Narsaq",
    "under": "",
@@ -264,14 +286,14 @@
    "set": "2026-12-30T14:06:33.108Z"
   },
   {
-   "id": "643d5fbe87",
-   "titel": "Majoriaq uddannelsesvejleder Qaqortoq",
+   "id": "2a964c2aca",
+   "titel": "Nukissiorfiit søger lønkonsulent til hovedkontoret",
    "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "skole",
-   "opslaaet": "2026-12-30",
+   "firma": "Nukissiorfiit",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "kontor",
+   "opslaaet": null,
    "frist": "2027-01-20",
    "bolig": false,
    "laerling": false,
@@ -279,11 +301,11 @@
    "midlertidig": false,
    "kilder": [
     {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-327"
+     "navn": "Nukissiorfiit",
+     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-181"
     }
    ],
-   "set": "2026-12-30T14:06:33.108Z"
+   "set": "2026-12-30T16:55:30.771Z"
   },
   {
    "id": "4976006585",
@@ -328,6 +350,34 @@
     }
    ],
    "set": "2026-12-30T14:06:33.108Z"
+  },
+  {
+   "id": "37250df4ff",
+   "titel": "Teamleder",
+   "under": "Nukissiorfiit søger Teamleder til Nanortalik",
+   "titelKl": "Suleqatigiinni aqutsisoq",
+   "underKl": "Nukissiorfiit Nanortalimmut Suleqatigiinni aqutsisussarsiorpoq",
+   "firma": "Nukissiorfiit",
+   "by": "Nanortalik",
+   "kommune": "Kujalleq",
+   "branche": "kontor",
+   "opslaaet": "2026-12-30",
+   "frist": "2027-01-29",
+   "bolig": true,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "suli.gl",
+     "url": "https://suli.gl/da/find-job/teamleder-c59c8f7b/"
+    },
+    {
+     "navn": "Nukissiorfiit",
+     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-180"
+    }
+   ],
+   "set": "2026-12-30T16:55:30.770Z"
   },
   {
    "id": "9ae00660b0",
@@ -542,7 +592,7 @@
    "id": "95efae89c9",
    "titel": "Radioekspedient til Aasiaat Radio",
    "under": "",
-   "titelKl": "Tusass Aasiaat Radiomut radiokkut sullissisussanik marlunnik pissarsiorpoq",
+   "titelKl": "Tusass Aasiaat Radiomut radiokkut sullissisussanik pissarsiorpoq",
    "firma": "Tusass",
    "by": "Aasiaat",
    "kommune": "Qeqertalik",
