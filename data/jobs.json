@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-31T02:06:13.899Z",
+ "hentet": "2026-12-31T02:59:20.403Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -8,7 +8,7 @@
   },
   {
    "navn": "SJOB",
-   "antal": 81,
+   "antal": 77,
    "ok": true
   },
   {
@@ -154,6 +154,94 @@
  ],
  "jobs": [
   {
+   "id": "0951a73046",
+   "titel": "Anæstesisygeplejersker til Regionssygehuset Ilulissat, søges løbende i 2027",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Ilulissat",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-726-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "177ac73a1c",
+   "titel": "Dronning Ingridip Napparsimmavissuani qinnguartaavik qinnguartaasartumik (radiograf) pissarsiorpoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-601-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "cfb4098a67",
+   "titel": "Dronning Ingridip Napparsimmavissuani sungiusaavik oqalutsimik/ ikiortimik pissarsiorpoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-805-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "d24db92fef",
+   "titel": "K2 søger sygeplejersker til fastansættelse eller vikariat i 2027",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": true,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-717-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
    "id": "fc56c433b9",
    "titel": "Kommunikationspartner til Operations & Safety",
    "under": "",
@@ -176,13 +264,13 @@
    "set": "2026-12-31T02:06:13.867Z"
   },
   {
-   "id": "bd1053076b",
-   "titel": "2 dygtige lægesekretærer eller Sundhedsadministrativ Koordinatorer søges til Dr. Ingrids Hospital",
+   "id": "1ef907f3a5",
+   "titel": "Læger eller speciallæger søges til 2027 til Regionssygehuset i Qaqortoq",
    "under": "",
    "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
+   "by": "Qaqortoq",
+   "kommune": "Kujalleq",
+   "branche": "sundhed",
    "opslaaet": null,
    "frist": "2026-12-31",
    "bolig": false,
@@ -192,10 +280,120 @@
    "kilder": [
     {
      "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-848-suliffeqarfik-nassuiaataa"
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-537-suliffeqarfik-nassuiaataa"
     }
    ],
-   "set": "2026-12-30T02:08:10.467Z"
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "dcacd2e94d",
+   "titel": "Psykiatrisk afdeling på Dronning Ingrids Hospital i Nuuk, søger sygeplejersker der ønsker vikariat",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": true,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-764-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "b11fa36e2b",
+   "titel": "Social- og sundhedsassistenter til sengeafdelingen på Regionssygehuset Ilulissat",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Ilulissat",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-725-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "0b8f91c51f",
+   "titel": "Sygeplejersker til Ambulatoriet på Regionssygehuset Ilulissat, søges hurtigst muligt",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Ilulissat",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-770-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "edbb7baf15",
+   "titel": "Sygeplejersker til sengeafdeling på regionssygehuset Ilulissat, søges løbende i 2027",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Ilulissat",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-727-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
+  },
+  {
+   "id": "7e03a83eab",
+   "titel": "Tarrarsuisarfimmi saaffiginnittarfimmioq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2026-12-31",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-750-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2026-12-31T02:59:20.391Z"
   },
   {
    "id": "643d5fbe87",
@@ -262,28 +460,6 @@
     }
    ],
    "set": "2026-12-30T17:51:23.406Z"
-  },
-  {
-   "id": "5d848de7f0",
-   "titel": "Læge med klinisk erfaring søges til vikariat på Aasiaat Regionssygehus",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": true,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-840-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-30T02:08:10.467Z"
   },
   {
    "id": "2a964c2aca",
@@ -400,28 +576,6 @@
     }
    ],
    "set": "2026-12-30T22:48:12.252Z"
-  },
-  {
-   "id": "4976006585",
-   "titel": "Pisortatut Nunap immikkoortuani nakorsami Vibeke Sørensenimi pissarsiarineqarsinnaapput, ukunatigut:",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Qaanaaq",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-859-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-30T02:08:10.467Z"
   },
   {
    "id": "a63ad568b6",
@@ -6194,7 +6348,8 @@
    "id": "60c417aace",
    "titel": "Kontorchef for Økonomi og Jura i Departementet for Børn, Unge, Justitsområdet og Ligestilling",
    "under": "",
-   "firma": "Departementet for Børn, Unge, Justitsområdet og Ligestilling",
+   "titelKl": "Meeqqanut, Inuusuttunut, Inatsisit Atuutsinneqarnerannut Naligiissitaanermullu Naalakkersuisoqarfimmi Aningaasaqarnermut Inatsisilerinermullu Allaffimmi pisortaq",
+   "firma": "Departementet for Børn, Unge, Familier og Justitsområdet",
    "by": "Nuuk",
    "kommune": "Sermersooq",
    "branche": "kontor",
@@ -6206,15 +6361,10 @@
    "midlertidig": false,
    "kilder": [
     {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/kontorchef-for-okonomi-og-jura-i-departementet-for-born-unge-justitsomradet-og-ligestilling/2454035"
-    },
-    {
      "navn": "Grønlands Selvstyre",
      "url": "https://naalakkersuisut.career.emply.com/ad/meeqqanut-inuusuttunut-inatsisit-atuutsinneqarnerannut-naligiissitaanermullu-na/ooxph5/da"
     }
    ],
-   "titelKl": "Meeqqanut, Inuusuttunut, Inatsisit Atuutsinneqarnerannut Naligiissitaanermullu Naalakkersuisoqarfimmi Aningaasaqarnermut Inatsisilerinermullu Allaffimmi pisortaq",
    "set": "2026-12-01T00:00:00.000Z"
   },
   {
