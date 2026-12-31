@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-31T13:02:07.231Z",
+ "hentet": "2026-12-31T14:06:10.349Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -108,7 +108,7 @@
   },
   {
    "navn": "Hotel Hans Egede",
-   "antal": 1,
+   "antal": 0,
    "ok": true
   },
   {
@@ -7227,28 +7227,6 @@
     {
      "navn": "Hotel SØMA",
      "url": "https://hotelsoma.com/job_bank/hotel-assistant-sisimiut/"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "93b53cf0c4",
-   "titel": "Hotelchef til Grønlands førende hotelkæde",
-   "under": "",
-   "firma": "Hotel Hans Egede",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "hotel",
-   "opslaaet": null,
-   "frist": null,
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Hotel Hans Egede",
-     "url": "https://hhe.gl/ledige_stillinger/hotelchef-til-groenlands-foerende-hotelkaede/"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
