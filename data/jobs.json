@@ -1,9 +1,9 @@
 {
- "hentet": "2026-12-31T09:58:44.351Z",
+ "hentet": "2026-12-31T10:55:41.069Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 217,
+   "antal": 218,
    "ok": true
   },
   {
@@ -10738,6 +10738,28 @@
     }
    ],
    "set": "2026-07-22T00:00:00.000Z"
+  },
+  {
+   "id": "aa2258ca5e",
+   "titel": "Lastvognsmekaniker",
+   "under": "Mekaniker søges til spændende ombygningsprojekt af tankvogne",
+   "firma": "Work in Greenland",
+   "by": "Ilulissat",
+   "kommune": "Avannaata",
+   "branche": "teknik",
+   "opslaaet": "2026-07-22",
+   "frist": "2027-02-08",
+   "bolig": true,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": true,
+   "kilder": [
+    {
+     "navn": "suli.gl",
+     "url": "https://suli.gl/da/find-job/lastvognsmekaniker-b309ac4e/"
+    }
+   ],
+   "set": "2026-12-31T10:55:41.058Z"
   },
   {
    "id": "6052c6ef6e",
