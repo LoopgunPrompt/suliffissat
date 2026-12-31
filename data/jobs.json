@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-31T01:05:01.310Z",
+ "hentet": "2026-12-31T02:06:13.899Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -13,7 +13,7 @@
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 74,
+   "antal": 60,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "navn": "Qeqqata Kommunia",
-   "antal": 24,
+   "antal": 23,
    "ok": true
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "navn": "Kommune Kujalleq",
-   "antal": 29,
+   "antal": 27,
    "ok": true
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "navn": "KNR",
-   "antal": 2,
+   "antal": 1,
    "ok": true
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "navn": "Air Greenland",
-   "antal": 18,
+   "antal": 19,
    "ok": true
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "navn": "Grønlands Selvstyre",
-   "antal": 52,
+   "antal": 46,
    "ok": true
   },
   {
@@ -153,6 +153,28 @@
   }
  ],
  "jobs": [
+  {
+   "id": "fc56c433b9",
+   "titel": "Kommunikationspartner til Operations & Safety",
+   "under": "",
+   "firma": "Air Greenland",
+   "by": "",
+   "kommune": "",
+   "branche": "kontor",
+   "opslaaet": null,
+   "frist": null,
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Air Greenland",
+     "url": "https://airgreenland.recruiting.mindkey-app.com/da-DK/vacancy/2026-104"
+    }
+   ],
+   "set": "2026-12-31T02:06:13.867Z"
+  },
   {
    "id": "bd1053076b",
    "titel": "2 dygtige lægesekretærer eller Sundhedsadministrativ Koordinatorer søges til Dr. Ingrids Hospital",
@@ -1567,28 +1589,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/mekaniker-8c4e3add/"
-    }
-   ],
-   "set": "2026-12-22T00:00:00.000Z"
-  },
-  {
-   "id": "b820b13e5b",
-   "titel": "Narsap Atuarfia søger 1 lærer",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "skole",
-   "opslaaet": "2026-12-22",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-316"
     }
    ],
    "set": "2026-12-22T00:00:00.000Z"
@@ -3516,7 +3516,7 @@
     },
     {
      "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1310-26"
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1334-26"
     }
    ],
    "set": "2026-12-16T00:00:00.000Z"
@@ -4360,28 +4360,6 @@
    "set": "2026-12-15T00:00:00.000Z"
   },
   {
-   "id": "5cc10b6da8",
-   "titel": "Atuarfik Inussuk søger støttepersoner",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1308-26"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
    "id": "83b7071529",
    "titel": "Elektriker",
    "under": "En elektriker søges til Nukissiorfiit Aasiaat",
@@ -4619,28 +4597,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/raadgivningslaerer-bd869ade/"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "id": "691b4ed453",
-   "titel": "Socialhjælper søges til Børnehaven Dr. Ingrid",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1297-26"
     }
    ],
    "set": "2026-12-11T00:00:00.000Z"
@@ -5049,50 +5005,6 @@
    "set": "2026-12-11T00:00:00.000Z"
   },
   {
-   "id": "c386b6a3ca",
-   "titel": "Atuarfik Hans Lynge søger Støttepersoner",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1302-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "39eae72e3a",
-   "titel": "Barne- og Socialmedhjælper søges til Paarsisor",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1299-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
    "id": "e98faf778a",
    "titel": "Data Engineer",
    "under": "Data Engineer til Data Management",
@@ -5147,33 +5059,6 @@
    "set": "2026-12-09T00:00:00.000Z"
   },
   {
-   "id": "55cf9869ea",
-   "titel": "EUD-Turisme Uddannelseschef",
-   "under": "",
-   "firma": "Campus Kujalleq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "skole",
-   "opslaaet": "2026-12-09",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/eud-turisme-uddannelseschef/2457067"
-    },
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/eud-turisme-uddannelseschef/x6v19u/da"
-    }
-   ],
-   "titelKl": "Takornariatitsinermut ilinniartitsinermi pisortaq",
-   "set": "2026-12-10T00:00:00.000Z"
-  },
-  {
    "id": "f42c5008de",
    "titel": "Formand til Trawlerservice",
    "under": "",
@@ -5194,33 +5079,6 @@
     }
    ],
    "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "53445a6eed",
-   "titel": "Genopslag - 1 Socialrådgivere søges til Døgn- og Visitationsafdelingen i Socialstyrelsen",
-   "under": "",
-   "firma": "Socialstyrelsen",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": "2026-12-09",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/genopslag-1-socialradgivere-soges-til-dogn-og-visitationsafdelingen-i-socialstyrelsen/2457089"
-    },
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/allagarsiuteqqitaq-isumaginninnermut-aqutsisoqarfik-ulloq-unnuarlu-inissitsiter/kff2vh/da"
-    }
-   ],
-   "titelKl": "Allagarsiuteqqitaq - Isumaginninnermut Aqutsisoqarfik Ulloq unnuarlu inissitsiterinermullu immikkoortortaqarfik isumaginninnermut siunnersortimik ataatsimik pissarsiorpoq",
-   "set": "2026-12-10T00:00:00.000Z"
   },
   {
    "id": "df22165f6f",
@@ -5247,138 +5105,6 @@
     }
    ],
    "titelKl": "Atorfimmik inuttassarsiueqqinneq-Allagaatilerisoq",
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "4ac982af53",
-   "titel": "Ilasiaq skolen søger støtteperson",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1305-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "214d6b0edf",
-   "titel": "Kommuneqarfik Sermersooq søger en Indkøber",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "handel",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1298-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "79d69e3da0",
-   "titel": "Kommuneqarfik Sermersooq søger støtteperson til Nuussuup Atuarfia",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1304-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "0abc9c4547",
-   "titel": "Nuussuup Atuarfia - AKO Neriusaaq søger Støttepersoner",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1306-26"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "7ccdba3d05",
-   "titel": "Pædagog - GENOPSLAG",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "skole",
-   "opslaaet": "2026-12-09",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-277"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "6dff63ffc2",
-   "titel": "Pædagog til Paarsisor i Ittoqqortoormiit",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Ittoqqortoormiit",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1301-26"
-    }
-   ],
    "set": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -5532,29 +5258,6 @@
     }
    ],
    "titelKl": "Nuummi qullersaqarfimmi allaffimmi fuldmægtigi/akileraartarnermut aamma sulisitsisutut nakkutilliinermut akitsuusersuinermut siunnersorti",
-   "set": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "id": "8b732e9ac6",
-   "titel": "Skattestyrelsen søger en konsulent/specialkonsulent til Økonomiafdelingen",
-   "under": "",
-   "titelKl": "Akileraartarnermut Aqutsisoqarfik aningaasaqarnermut immikkoortortaqarfimmut siunnersortimik /immikkut siunnersortissamik pissarsiorpoq",
-   "firma": "Grønlands Selvstyre",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": "2026-12-08",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/skattestyrelsen-soger-en-konsulent-specialkonsulent-til-okonomiafdelingen/kmymwz/da"
-    }
-   ],
    "set": "2026-12-08T00:00:00.000Z"
   },
   {
@@ -5955,29 +5658,6 @@
    "set": "2026-12-04T00:00:00.000Z"
   },
   {
-   "id": "a3416e32d7",
-   "titel": "Har du styr på økonomien – og kan du omsætte tal til viden og beslutninger? Departementet for Erhverv og Råstoffer søger en økonomimedarbejder/konsulent med",
-   "under": "",
-   "titelKl": "Aningaasaqarneq ilisimasaqarluarfigaajuk – kisitsisillu ilisimasanngortissinnaavigit, aalajangiininngortissinnaallugillu? Naatsorsuutinik, aningaasaqarnermik aqutsinermik, misissueqqissaarnermillu soqutigisalimmik Inuussutissarsiornermut Aatsitassanullu Naalakkersuisoqarfik aningaasaqarnermut suleqatissarsiorpoq/siunnersortissarsiorpoq",
-   "firma": "Departementet for Erhverv, Energi, Justitsområdet og Ligestilling",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": "2026-12-04",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/aningaasaqarneq-ilisimasaqarluarfigaajuk-kisitsisillu-ilisimasanngortissinnaavi/3zs2uq/da"
-    }
-   ],
-   "set": "2026-12-07T00:00:00.000Z"
-  },
-  {
    "id": "d22c83a1b9",
    "titel": "IT-supporter",
    "under": "IT-supporter til nyt etableret IT-supportfunktion",
@@ -6048,29 +5728,6 @@
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261202"
-    }
-   ],
-   "set": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "id": "94f361ec0f",
-   "titel": "Projektleder",
-   "under": "",
-   "titelKl": "SULINIUTINUT AQUTSISOQ",
-   "firma": "Grønlands Selvstyre",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-04",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/suliniutinut-aqutsisoq/oh4vlt/da"
     }
    ],
    "set": "2026-12-04T00:00:00.000Z"
@@ -6374,33 +6031,6 @@
     }
    ],
    "set": "2026-11-18T00:00:00.000Z"
-  },
-  {
-   "id": "3dcc5c2abc",
-   "titel": "Bibliotekar som teamleder",
-   "under": "",
-   "firma": "Nunatta Atuagaateqarfia",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "handel",
-   "opslaaet": "2026-12-02",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/bibliotekar-som-teamleder/2454785"
-    },
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/atuagaatilerisoq-suleqatigiinni-aqutsisoq/nedln6/da"
-    }
-   ],
-   "titelKl": "Atuagaatilerisoq suleqatigiinni aqutsisoq",
-   "set": "2026-12-03T00:00:00.000Z"
   },
   {
    "id": "eddb938468",
@@ -7144,28 +6774,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "8a353a5bb6",
-   "titel": "En Socialhjælper søges til Meeqqerivik Tikiusaaq",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2027-01-06",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1334-26"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "055ec36d00",
    "titel": "Er du vores nye Kok?",
    "under": "",
@@ -7606,28 +7214,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "9e5c5fc49b",
-   "titel": "Medicinstuderende assistentstillinger ved Dr. Margrethes Sundhedscenter, Paamiut tilbydes",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Paamiut",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-783-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "a53e2d52ea",
    "titel": "Oliefyrstekniker til Nuuk",
    "under": "",
@@ -7672,28 +7258,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "7c3b513c55",
-   "titel": "Oversygeplejerske søges til K2 – Parenkymkirurgisk afdeling, Dronning Ingrids Hospital, Nuuk",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-847-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "38ad184548",
    "titel": "Projektassistent",
    "under": "",
@@ -7711,28 +7275,6 @@
     {
      "navn": "EMJ-Atcon",
      "url": "https://emj-atcon.gl/media/egwdqove/261210_projektassistent_da.pdf"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "5c33eeb294",
-   "titel": "Projektstilling som kommunikationskonsulent i Det Grønlandske Sundhedsvæsen, Nuuk, Grønland",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-854-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
@@ -7870,72 +7412,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "50405eecaa",
-   "titel": "Studieadjunkt til Afdeling for Sprog, Litteratur & Medier",
-   "under": "",
-   "firma": "Ilisimatusarfik",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Ilisimatusarfik",
-     "url": "https://da.uni.gl/media/dngka5s4/dk-studieadjunkt-til-slm.pdf"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "163d01820e",
-   "titel": "Sygeplejerske med interesse for psykiatrisk sygepleje søges til Psykiatrisk afdeling i Grønland",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-850-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "631e603fbd",
-   "titel": "Sygeplejersker til Medicinsk Sengeafdeling M1 & M2 – Dronning Ingrids Hospital, Nuuk",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-811-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "5506735d74",
    "titel": "Terapeutteamet søger fysioterapeut eller ergoterapeut til Tasiilaq",
    "under": "",
@@ -8046,28 +7522,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "c2281196fd",
-   "titel": "Vi søger sundhedsassistenter til sengeafdelingen",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-677-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "09d3fe354f",
    "titel": "Vi søger tjener til Hotel Nordbo & Restaurant Tunit",
    "under": "",
@@ -8085,28 +7539,6 @@
     {
      "navn": "Hotel Nordbo",
      "url": "https://www.hotelnordbo.gl/ledige-stillinger/tjener-til-hotel-nordbo"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "7962b51288",
-   "titel": "Vikariat som onkologisk sygeplejerske søges til Medicinsk Dagafsnit Dronning Ingrids Hospital - Nuuk",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": true,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-810-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
@@ -8267,28 +7699,6 @@
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-178"
-    }
-   ],
-   "set": "2026-11-27T00:00:00.000Z"
-  },
-  {
-   "id": "2f98b677f2",
-   "titel": "Økonomidirektør for KNR",
-   "under": "",
-   "firma": "KNR",
-   "by": "",
-   "kommune": "",
-   "branche": "kontor",
-   "opslaaet": "2026-11-27",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "KNR",
-     "url": "https://knr.gl/da/stillingsbeskrivelse/?VID=39-26"
     }
    ],
    "set": "2026-11-27T00:00:00.000Z"
@@ -8679,28 +8089,6 @@
    "set": "2026-11-23T00:00:00.000Z"
   },
   {
-   "id": "a31cbe4bb5",
-   "titel": "2 Miljøarbejder til Familiecenter i Maniitsoq",
-   "under": "",
-   "firma": "Qeqqata Kommunia",
-   "by": "Maniitsoq",
-   "kommune": "Qeqqata",
-   "branche": "sundhed",
-   "opslaaet": "2026-11-19",
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Qeqqata Kommunia",
-     "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-175"
-    }
-   ],
-   "set": "2026-11-19T00:00:00.000Z"
-  },
-  {
    "id": "63695532d7",
    "titel": "Børnetalsmand",
    "under": "",
@@ -8886,28 +8274,6 @@
     }
    ],
    "set": "2026-11-17T00:00:00.000Z"
-  },
-  {
-   "id": "fda0d51995",
-   "titel": "Barne- og socialmedhjælper til Paarsisor",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-30",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1300-26"
-    }
-   ],
-   "set": "2026-11-16T00:00:00.000Z"
   },
   {
    "id": "d3f4a1f7b2",
