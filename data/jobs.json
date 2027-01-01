@@ -1,9 +1,9 @@
 {
- "hentet": "2026-12-31T23:43:25.203Z",
+ "hentet": "2027-01-01T01:15:19.739Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 218,
+   "antal": 191,
    "ok": true
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "navn": "Grønlands Selvstyre",
-   "antal": 46,
+   "antal": 45,
    "ok": true
   },
   {
@@ -3125,28 +3125,6 @@
    "set": "2026-12-17T00:00:00.000Z"
   },
   {
-   "id": "1981967bf5",
-   "titel": "Liftmontør",
-   "under": "Liftmøntør",
-   "firma": "Emj-Atcon Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-17",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/liftmontoer-cb1e8b74/"
-    }
-   ],
-   "set": "2026-12-17T00:00:00.000Z"
-  },
-  {
    "id": "33a139c2fb",
    "titel": "Lærer",
    "under": "Atuarfik Inussuk søger lærer til trin 3",
@@ -3339,28 +3317,6 @@
     {
      "navn": "Avannaata Kommunia",
      "url": "https://www.avannaata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=171226-1"
-    }
-   ],
-   "set": "2026-12-17T00:00:00.000Z"
-  },
-  {
-   "id": "4765424d2f",
-   "titel": "Tømrere",
-   "under": "8 dedikerede tømrere til byggeopgave i Maniitsoq",
-   "firma": "EOR Greenland",
-   "by": "Maniitsoq",
-   "kommune": "Qeqqata",
-   "branche": "teknik",
-   "opslaaet": "2026-12-17",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/toemrere-5f796989/"
     }
    ],
    "set": "2026-12-17T00:00:00.000Z"
@@ -5053,8 +5009,6 @@
    "id": "d5f0a75e56",
    "titel": "Torrak Fashion Sisimiut søger ny kollega",
    "under": "",
-   "titelKl": "Torrak Fashion Sisimiuni suleqatissarsiorpoq 👗",
-   "underKl": "Torrak Fashion Sisimiuni suleqatissarsiorpoq",
    "firma": "Pisiffik",
    "by": "Sisimiut",
    "kommune": "Qeqqata",
@@ -5063,13 +5017,9 @@
    "frist": "2026-12-31",
    "bolig": false,
    "laerling": false,
-   "deltid": true,
+   "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/torrak-fashion-sisimiut-soeger-ny-kollega-35a3d323/"
-    },
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261206"
@@ -5309,11 +5259,9 @@
    "id": "86ddb8d24d",
    "titel": "SPAR Ikerasannguaq søger salgsmedarbejdere",
    "under": "",
-   "titelKl": "SPAR Ikerasannguaq juullilernerani sulisussarsiorpoq",
-   "underKl": "SPAR Ikerasannguaq juullilernerani sulisussarsiorpoq",
    "firma": "Pisiffik",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
+   "by": "",
+   "kommune": "",
    "branche": "handel",
    "opslaaet": "2026-12-09",
    "frist": "2026-12-31",
@@ -5322,10 +5270,6 @@
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/spar-ikerasannguaq-soeger-salgsmedarbejdere-c5d184ca/"
-    },
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261205"
@@ -5535,23 +5479,17 @@
    "id": "29211a22c3",
    "titel": "Fritidshjemmet Sikkersoq søger 2 personale",
    "under": "",
-   "titelKl": "Ornittagaq Sikkersoq inunnik isumaginninnermi ikiortinik marlunnik sulisussarsiorpoq",
-   "underKl": "Ornittagaq Sikkersoq inunnik isumaginninnermi ikiortinik marlunnik sulisussarsiorpoq",
    "firma": "Qeqqata Kommunia",
-   "by": "Sisimiut",
+   "by": "",
    "kommune": "Qeqqata",
    "branche": "skole",
    "opslaaet": "2026-12-07",
-   "frist": "2026-12-31",
-   "bolig": true,
+   "frist": null,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/fritidshjemmet-sikkersoq-soeger-2-personale-c859ef54/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-180"
@@ -5862,8 +5800,6 @@
    "id": "ebc5dc7758",
    "titel": "PISATTAT Sisimiut søger julehjælp salgsmedarbejder",
    "under": "",
-   "titelKl": "PISATTAT Sisimiut juullilernerani sulisussarsiorpoq",
-   "underKl": "PISATTAT Sisimiut juullilernerani sulisussarsiorpoq",
    "firma": "Pisiffik",
    "by": "Sisimiut",
    "kommune": "Qeqqata",
@@ -5873,12 +5809,8 @@
    "bolig": false,
    "laerling": false,
    "deltid": false,
-   "midlertidig": true,
+   "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/pisattat-sisimiut-soeger-julehjaelp-salgsmedarbejder-dadbab6a/"
-    },
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261202"
@@ -5910,25 +5842,19 @@
   },
   {
    "id": "ce9b3a1021",
-   "titel": "Driftsmedarbejder",
-   "under": "Driftsmedarbejder til Varmeværket i Nuuk",
-   "titelKl": "Ingerlatsinermi sulisoq",
-   "underKl": "Nuummi Kiassaateqarfik sulisussarsiorpoq",
+   "titel": "Driftsmedarbejder til Varmeværket i Nuuk",
+   "under": "",
    "firma": "Nukissiorfiit",
    "by": "Nuuk",
    "kommune": "Sermersooq",
    "branche": "teknik",
-   "opslaaet": "2026-12-03",
+   "opslaaet": null,
    "frist": "2026-12-31",
    "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/driftsmedarbejder-3e665acd/"
-    },
     {
      "navn": "Nukissiorfiit",
      "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-168"
@@ -6190,23 +6116,17 @@
    "id": "eddb938468",
    "titel": "Kontorfuldmægtig søges til bygdekontoret i Itilleq",
    "under": "",
-   "titelKl": "Allaffimmi fuldmægtigissarsiorpoq",
-   "underKl": "Allaffimmi fuldmægtigissarsiorpoq",
    "firma": "Qeqqata Kommunia",
    "by": "Itilleq",
    "kommune": "Qeqqata",
    "branche": "kontor",
    "opslaaet": "2026-12-02",
-   "frist": "2026-12-31",
-   "bolig": true,
+   "frist": null,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/kontorfuldmaegtig-soeges-til-bygdekontoret-i-itilleq-eb7772e8/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-179"
@@ -6363,50 +6283,6 @@
     {
      "navn": "Grønlands Selvstyre",
      "url": "https://naalakkersuisut.career.emply.com/ad/meeqqanut-inuusuttunut-inatsisit-atuutsinneqarnerannut-naligiissitaanermullu-na/ooxph5/da"
-    }
-   ],
-   "set": "2026-12-01T00:00:00.000Z"
-  },
-  {
-   "id": "5a05d4125d",
-   "titel": "Køkken Dame/Mand",
-   "under": "Kan du lave mad der smager? så er det dig vi har brug for",
-   "firma": "BB Catering",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "hotel",
-   "opslaaet": "2026-12-01",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/koekken-damemand-75be579c/"
-    }
-   ],
-   "set": "2026-12-01T00:00:00.000Z"
-  },
-  {
-   "id": "b774bcec66",
-   "titel": "Opvasker/medhjælp",
-   "under": "ungarbejder job til kantine",
-   "firma": "BB Catering",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "hotel",
-   "opslaaet": "2026-12-01",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/opvaskermedhjaelp-9f486c04/"
     }
    ],
    "set": "2026-12-01T00:00:00.000Z"
@@ -8284,29 +8160,6 @@
    "set": "2026-11-19T00:00:00.000Z"
   },
   {
-   "id": "01a183c38a",
-   "titel": "Jurist (AC -fuldmægtig) til Departementet for Fiskeri, Fangst, Landbrug og Selvforsyning",
-   "under": "",
-   "titelKl": "Inatsisileritooq (AC -fuldmægtig) Aalisarnermut, Piniarnermut, Nunalerinermut Imminullu Pilersornermut Naalakkersuisoqarfimmut",
-   "firma": "Departementet for Fiskeri, Fangst, Landbrug og Selvforsyning",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": "2026-11-18",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/jurist-ac-fuldmaegtig-til-departementet-for-fiskeri-fangst-landbrug-og-selvfo/ibhodx/da"
-    }
-   ],
-   "set": "2026-11-18T00:00:00.000Z"
-  },
-  {
    "id": "9e5043d409",
    "titel": "Souschef",
    "under": "Souschef søges til Paarsisoq",
@@ -8482,28 +8335,6 @@
    "set": "2026-11-12T00:00:00.000Z"
   },
   {
-   "id": "ddfd7a5a41",
-   "titel": "Cook – Help Launch Café Uilok in Greenland",
-   "under": "Location: Qasigiannguit, Greenland",
-   "firma": "Min Tank",
-   "by": "Qasigiannguit",
-   "kommune": "Qeqertalik",
-   "branche": "hotel",
-   "opslaaet": "2026-11-12",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/cook-help-launch-cafe-uilok-in-greenland-eb3a2bb1/"
-    }
-   ],
-   "set": "2026-11-12T00:00:00.000Z"
-  },
-  {
    "id": "429026aa90",
    "titel": "Lufthavnschef til Nuuk Lufthavn",
    "under": "",
@@ -8546,52 +8377,6 @@
     }
    ],
    "set": "2026-11-12T00:00:00.000Z"
-  },
-  {
-   "id": "ec6572c04b",
-   "titel": "Waiter / Front-of-House Team Member – Café Uilok, Greenland",
-   "under": "Location: Qasigiannguit, Greenland",
-   "firma": "Min Tank",
-   "by": "Qasigiannguit",
-   "kommune": "Qeqertalik",
-   "branche": "hotel",
-   "opslaaet": "2026-11-12",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/waiter-front-of-house-team-member-cafe-uilok-greenland-d5d5078a/"
-    }
-   ],
-   "set": "2026-11-12T00:00:00.000Z"
-  },
-  {
-   "id": "29a7cf1a52",
-   "titel": "Lærere søges til Nalunnguarfiup Atuarfia",
-   "under": "",
-   "titelKl": "Nalunnguarfiup atuarfia ilinniartitsisunik timelærerinillu pissarsiorpoq",
-   "underKl": "Ilinniartitsisumik timelærerimillu Nalunnguarfiup Atuarfia pissarsiorpoq",
-   "firma": "Qeqqata Kommunia",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "skole",
-   "opslaaet": "2026-11-10",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/laerere-soeges-til-nalunnguarfiup-atuarfia-325f5be7/"
-    }
-   ],
-   "set": "2026-11-10T00:00:00.000Z"
   },
   {
    "id": "eddeb03fec",
@@ -9158,8 +8943,6 @@
    "id": "0e522d5f4f",
    "titel": "Salgsmedarbejder søges til Sunset Boulevard Qinngorput",
    "under": "",
-   "titelKl": "Sunset Boulevard Qinngorpumi tuniniaanermi suleqatissarsiorpoq",
-   "underKl": "Sunset Boulevard Qinngorput tuniniaanermi suleqatissarsiorpo",
    "firma": "Pisiffik",
    "by": "Nuuk",
    "kommune": "Sermersooq",
@@ -9171,10 +8954,6 @@
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/salgsmedarbejder-soeges-til-sunset-boulevard-qinngorput-6fd18f27/"
-    },
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261019"
@@ -9234,56 +9013,6 @@
    "set": "2026-10-21T00:00:00.000Z"
   },
   {
-   "id": "76dd015246",
-   "titel": "Cook",
-   "under": "Become our new collegues, service expert and help us create",
-   "firma": "Hungry Host Catering- Services",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "hotel",
-   "opslaaet": "2026-10-20",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/cook-a8ba6ba1/"
-    }
-   ],
-   "set": "2026-10-20T00:00:00.000Z"
-  },
-  {
-   "id": "b3a8cd1a24",
-   "titel": "Plejehjemmet QUPANUK i Sisimiut søger en sundhedshjælper",
-   "under": "",
-   "titelKl": "Utoqqaat Angerlarsimaffiat QUPANUK peqqissaanermi ikiortimik pissarsiorpoq",
-   "underKl": "Utoqqaat Angerlarsimaffiat QUPANUK peqqissaanermi ikiortimik",
-   "firma": "Qeqqata Kommunia",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "sundhed",
-   "opslaaet": "2026-10-20",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/plejehjemmet-qupanuk-i-sisimiut-soeger-en-sundhedshjaelper-6f4fe90e/"
-    },
-    {
-     "navn": "Qeqqata Kommunia",
-     "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-149"
-    }
-   ],
-   "set": "2026-10-20T00:00:00.000Z"
-  },
-  {
    "id": "4b4d4fee4f",
    "titel": "Kunne du tænke dig at arbejde på et specielt sted som Pituffik der er amerikansk militærbase, hvor der er mange forskellige nationaliteter",
    "under": "Vi søger en tømrerlærling til vores tømrerafdeling",
@@ -9309,10 +9038,8 @@
   },
   {
    "id": "5b92386497",
-   "titel": "QUPANUK i Sisimiut søger en sundhedshjælper",
+   "titel": "Sundhedshjælper til QUPANUK i Sisimiut",
    "under": "",
-   "titelKl": "Utoqqaat Angerlarsimaffiat QUPANUK peqqissaanermi ikiortimik pissarsiorpoq",
-   "underKl": "Utoqqaat Angerlarsimaffiat QUPANUK peqqissaanermi ikiortimik",
    "firma": "Qeqqata Kommunia",
    "by": "Sisimiut",
    "kommune": "Qeqqata",
@@ -9324,10 +9051,6 @@
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/qupanuk-i-sisimiut-soeger-en-sundhedshjaelper-8657dd7c/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-148"
@@ -9353,28 +9076,6 @@
     {
      "navn": "Pisiffik",
      "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261016"
-    }
-   ],
-   "set": "2026-10-14T00:00:00.000Z"
-  },
-  {
-   "id": "ebf73e30a8",
-   "titel": "ELEKTRIKERE og VVS-MONTØRER",
-   "under": "Workingreenland ApS, søger ELEKTRIKERE og VVS-MONTØRER",
-   "firma": "Work in Greenland",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "teknik",
-   "opslaaet": "2026-10-14",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/elektrikere-og-vvs-montoerer-2c62162a/"
     }
    ],
    "set": "2026-10-14T00:00:00.000Z"
@@ -9816,24 +9517,18 @@
   {
    "id": "e558db5d5f",
    "titel": "Skoleleder søges til Sarfannguit Atuarfia",
-   "under": "Sarfannguit Atuarfia i Sarfannguit, søger vi en skoleleder",
-   "titelKl": "Sarfannguit Atuarfia pisortassarsiorpoq",
-   "underKl": "Sarfannguit Atuarfianut atuarfimmi aqutsisussarsiorpugut",
+   "under": "",
    "firma": "Qeqqata Kommunia",
    "by": "Sarfannguit",
    "kommune": "Qeqqata",
    "branche": "skole",
    "opslaaet": "2026-09-23",
    "frist": "2026-12-31",
-   "bolig": true,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/skoleleder-soeges-til-sarfannguit-atuarfia-e1ba5c56/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-140"
@@ -9998,28 +9693,6 @@
     }
    ],
    "set": "2026-09-15T00:00:00.000Z"
-  },
-  {
-   "id": "fb404e0a42",
-   "titel": "Regnskabschef",
-   "under": "fagligt stærk Regnskabschef",
-   "firma": "Work in Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": "2026-09-12",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/regnskabschef-90b35708/"
-    }
-   ],
-   "set": "2026-09-12T00:00:00.000Z"
   },
   {
    "id": "5218cc1f36",
@@ -10249,28 +9922,6 @@
     }
    ],
    "set": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "id": "fba8d3de15",
-   "titel": "Bygningstruktør lærlinge",
-   "under": "Bygningstruktør lærlinge søges til KJ Greenland",
-   "firma": "Kj Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-08-25",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": true,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/laerlingepladser/bygningstruktoer-laerlinge-9097c839/"
-    }
-   ],
-   "set": "2026-08-25T00:00:00.000Z"
   },
   {
    "id": "5d3617547b",
@@ -10674,50 +10325,6 @@
    "set": "2026-07-27T00:00:00.000Z"
   },
   {
-   "id": "54f992c07b",
-   "titel": "Afdelingsleder",
-   "under": "Afdelingsleder – Sydgrønland",
-   "firma": "Work in Greenland",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "kontor",
-   "opslaaet": "2026-07-22",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/afdelingsleder-81b36721/"
-    }
-   ],
-   "set": "2026-07-22T00:00:00.000Z"
-  },
-  {
-   "id": "e6e7c4c436",
-   "titel": "EL-Serviceleder",
-   "under": "",
-   "firma": "Work in Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "handel",
-   "opslaaet": "2026-07-22",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/el-serviceleder-a195074a/"
-    }
-   ],
-   "set": "2026-07-22T00:00:00.000Z"
-  },
-  {
    "id": "aa2258ca5e",
    "titel": "Lastvognsmekaniker",
    "under": "Mekaniker søges til spændende ombygningsprojekt af tankvogne",
@@ -10738,72 +10345,6 @@
     }
    ],
    "set": "2026-12-31T10:55:41.058Z"
-  },
-  {
-   "id": "6052c6ef6e",
-   "titel": "Projektleder VVS",
-   "under": "",
-   "firma": "Work in Greenland",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "teknik",
-   "opslaaet": "2026-07-22",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/projektleder-vvs-20e01840/"
-    }
-   ],
-   "set": "2026-07-22T00:00:00.000Z"
-  },
-  {
-   "id": "7ea0e1afb5",
-   "titel": "Alarmtekniker ABA",
-   "under": "Erfaren service-ABA-tekniker søges",
-   "firma": "Work in Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-07-21",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/alarmtekniker-aba-2fe49b67/"
-    }
-   ],
-   "set": "2026-07-21T00:00:00.000Z"
-  },
-  {
-   "id": "499faad296",
-   "titel": "VVS-Montør til afdelingen i Aasiaat",
-   "under": "",
-   "firma": "Work in Greenland",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "teknik",
-   "opslaaet": "2026-07-21",
-   "frist": "2026-12-31",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/vvs-montoer-til-afdelingen-i-aasiaat-c53b6d7b/"
-    }
-   ],
-   "set": "2026-07-21T00:00:00.000Z"
   },
   {
    "id": "8fb1220f47",
@@ -11273,28 +10814,6 @@
     }
    ],
    "set": "2026-06-18T00:00:00.000Z"
-  },
-  {
-   "id": "64bbfa1cbf",
-   "titel": "Brøndum Grønland ApS søger ELEKTRIKERE og VVS-MONTØRER",
-   "under": "",
-   "firma": "Brøndum Grønland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-06-16",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/broendum-groenland-aps-soeger-elektrikere-og-vvs-montoerer-63b9379f/"
-    }
-   ],
-   "set": "2026-06-16T00:00:00.000Z"
   },
   {
    "id": "fa1421f7d4",
