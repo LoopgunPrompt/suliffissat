@@ -1,5 +1,5 @@
 {
- "hentet": "2027-01-01T01:15:19.739Z",
+ "hentet": "2027-01-01T02:17:01.038Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -8,42 +8,42 @@
   },
   {
    "navn": "SJOB",
-   "antal": 77,
+   "antal": 75,
    "ok": true
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 60,
+   "antal": 58,
    "ok": true
   },
   {
    "navn": "Avannaata Kommunia",
-   "antal": 8,
+   "antal": 7,
    "ok": true
   },
   {
    "navn": "Qeqqata Kommunia",
-   "antal": 23,
+   "antal": 19,
    "ok": true
   },
   {
    "navn": "Kommune Qeqertalik",
-   "antal": 11,
+   "antal": 10,
    "ok": true
   },
   {
    "navn": "Kommune Kujalleq",
-   "antal": 27,
+   "antal": 22,
    "ok": true
   },
   {
    "navn": "Pisiffik",
-   "antal": 31,
+   "antal": 18,
    "ok": true
   },
   {
    "navn": "KNR",
-   "antal": 1,
+   "antal": 0,
    "ok": true
   },
   {
@@ -58,12 +58,12 @@
   },
   {
    "navn": "Nukissiorfiit",
-   "antal": 11,
+   "antal": 9,
    "ok": true
   },
   {
    "navn": "Air Greenland",
-   "antal": 19,
+   "antal": 18,
    "ok": true
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "navn": "Grønlands Selvstyre",
-   "antal": 45,
+   "antal": 44,
    "ok": true
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "navn": "Greenland Airports",
-   "antal": 14,
+   "antal": 11,
    "ok": true
   },
   {
@@ -154,94 +154,6 @@
  ],
  "jobs": [
   {
-   "id": "0951a73046",
-   "titel": "Anæstesisygeplejersker til Regionssygehuset Ilulissat, søges løbende i 2027",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-726-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "177ac73a1c",
-   "titel": "Dronning Ingridip Napparsimmavissuani qinnguartaavik qinnguartaasartumik (radiograf) pissarsiorpoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-601-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "cfb4098a67",
-   "titel": "Dronning Ingridip Napparsimmavissuani sungiusaavik oqalutsimik/ ikiortimik pissarsiorpoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-805-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "d24db92fef",
-   "titel": "K2 søger sygeplejersker til fastansættelse eller vikariat i 2027",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": true,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-717-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
    "id": "fc56c433b9",
    "titel": "Kommunikationspartner til Operations & Safety",
    "under": "",
@@ -262,138 +174,6 @@
     }
    ],
    "set": "2026-12-31T02:06:13.867Z"
-  },
-  {
-   "id": "1ef907f3a5",
-   "titel": "Læger eller speciallæger søges til 2027 til Regionssygehuset i Qaqortoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-537-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "dcacd2e94d",
-   "titel": "Psykiatrisk afdeling på Dronning Ingrids Hospital i Nuuk, søger sygeplejersker der ønsker vikariat",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": true,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-764-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "b11fa36e2b",
-   "titel": "Social- og sundhedsassistenter til sengeafdelingen på Regionssygehuset Ilulissat",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-725-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "0b8f91c51f",
-   "titel": "Sygeplejersker til Ambulatoriet på Regionssygehuset Ilulissat, søges hurtigst muligt",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-770-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "edbb7baf15",
-   "titel": "Sygeplejersker til sengeafdeling på regionssygehuset Ilulissat, søges løbende i 2027",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-727-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
-  },
-  {
-   "id": "7e03a83eab",
-   "titel": "Tarrarsuisarfimmi saaffiginnittarfimmioq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-750-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2026-12-31T02:59:20.391Z"
   },
   {
    "id": "643d5fbe87",
@@ -3848,28 +3628,6 @@
    "set": "2026-12-15T00:00:00.000Z"
   },
   {
-   "id": "4020c89093",
-   "titel": "GENOPSLAG: Materialemand til Brandvæsenet i Ilulissat",
-   "under": "",
-   "firma": "Avannaata Kommunia",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "sikkerhed",
-   "opslaaet": "2026-12-15",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Avannaata Kommunia",
-     "url": "https://www.avannaata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=151226-1"
-    }
-   ],
-   "set": "2026-12-15T00:00:00.000Z"
-  },
-  {
    "id": "68f354257f",
    "titel": "Hjemmehjælper På Hjemmehjælpskontoret i Ilulissat",
    "under": "",
@@ -4639,28 +4397,6 @@
    "set": "2026-12-11T00:00:00.000Z"
   },
   {
-   "id": "247b76f7c7",
-   "titel": "Mittarfik Nuuk søger Airport Briefing Officer (Havnebetjent)",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sikkerhed",
-   "opslaaet": "2026-12-11",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=201-2026"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
    "id": "8057836b69",
    "titel": "PI/SPS Socialpædagogisk Seminarium søger en serviceorienteret kontorfuldmægtig",
    "under": "",
@@ -4918,50 +4654,6 @@
    "set": "2026-12-10T00:00:00.000Z"
   },
   {
-   "id": "3c6b685af2",
-   "titel": "Kangaatsiaq - Fagområde Inoqarfik søger en driftsleder",
-   "under": "",
-   "firma": "Kommune Qeqertalik",
-   "by": "Kangaatsiaq",
-   "kommune": "Qeqertalik",
-   "branche": "teknik",
-   "opslaaet": "2026-12-10",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Qeqertalik",
-     "url": "https://www.qeqertalik.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=Dec26-06"
-    }
-   ],
-   "set": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "443646e83f",
-   "titel": "Redaktionssekretær til Radioavisen i KNR Nyheder",
-   "under": "",
-   "firma": "KNR",
-   "by": "",
-   "kommune": "",
-   "branche": "kontor",
-   "opslaaet": "2026-12-10",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "KNR",
-     "url": "https://knr.gl/da/stillingsbeskrivelse/?VID=41-26"
-    }
-   ],
-   "set": "2026-12-10T00:00:00.000Z"
-  },
-  {
    "id": "5de72513e2",
    "titel": "Souschef til ny daginstitution",
    "under": "",
@@ -4979,50 +4671,6 @@
     {
      "navn": "Kommune Kujalleq",
      "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-308"
-    }
-   ],
-   "set": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "bc1accf51e",
-   "titel": "Terminalarbejdere søges til Kangerlussuaq",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Kangerlussuaq",
-   "kommune": "Qeqqata",
-   "branche": "hav",
-   "opslaaet": "2026-12-10",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=200-2026"
-    }
-   ],
-   "set": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "d5f0a75e56",
-   "titel": "Torrak Fashion Sisimiut søger ny kollega",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "handel",
-   "opslaaet": "2026-12-10",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261206"
     }
    ],
    "set": "2026-12-10T00:00:00.000Z"
@@ -5251,28 +4899,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/paa-vegne-af-inussuk-as-som-vedligeholder-pituffik-space-base-soeger-underleverandoer-v2x-service-en-el-ingenioer-til-ce-afdelingen-f2bc8822/"
-    }
-   ],
-   "set": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "86ddb8d24d",
-   "titel": "SPAR Ikerasannguaq søger salgsmedarbejdere",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "handel",
-   "opslaaet": "2026-12-09",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261205"
     }
    ],
    "set": "2026-12-09T00:00:00.000Z"
@@ -5613,28 +5239,6 @@
    "set": "2026-12-07T00:00:00.000Z"
   },
   {
-   "id": "3bd9a912f8",
-   "titel": "Retssekretær til Kriminalretten ved Qaasuitsoq Kredsret i Ilulissat",
-   "under": "",
-   "firma": "Kriminalretten ved Qaasuitsoq Kredsret i Ilulissat",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "kontor",
-   "opslaaet": "2026-12-07",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/retssekretaer-til-kriminalretten-ved-qaasuitsoq-kredsret-i-ilulissat/2456025"
-    }
-   ],
-   "set": "2026-12-07T00:00:00.000Z"
-  },
-  {
    "id": "da76b849af",
    "titel": "Tømrer / Sanasoq",
    "under": "Sanasoq / Tømrer",
@@ -5699,28 +5303,6 @@
     }
    ],
    "set": "2026-12-05T00:00:00.000Z"
-  },
-  {
-   "id": "8032a227fa",
-   "titel": "Chauffør søges til Pisiffik Maniitsoq",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Maniitsoq",
-   "kommune": "Qeqqata",
-   "branche": "teknik",
-   "opslaaet": "2026-12-04",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261201"
-    }
-   ],
-   "set": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "5a56315ad4",
@@ -5797,28 +5379,6 @@
    "set": "2026-12-04T00:00:00.000Z"
   },
   {
-   "id": "ebc5dc7758",
-   "titel": "PISATTAT Sisimiut søger julehjælp salgsmedarbejder",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "handel",
-   "opslaaet": "2026-12-04",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261202"
-    }
-   ],
-   "set": "2026-12-04T00:00:00.000Z"
-  },
-  {
    "id": "81d280df7b",
    "titel": "Qeqertarsuaq - Qeqertarsuup Atuarfia søger en lærer",
    "under": "",
@@ -5839,28 +5399,6 @@
     }
    ],
    "set": "2026-12-30T15:57:15.686Z"
-  },
-  {
-   "id": "ce9b3a1021",
-   "titel": "Driftsmedarbejder til Varmeværket i Nuuk",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-168"
-    }
-   ],
-   "set": "2026-12-03T00:00:00.000Z"
   },
   {
    "id": "d4aff05a19",
@@ -5966,55 +5504,6 @@
    "set": "2026-12-03T00:00:00.000Z"
   },
   {
-   "id": "3400098bca",
-   "titel": "Kulusuk lufthavn søger AFIS Operatør",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Kulusuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-03",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=197-2026"
-    }
-   ],
-   "set": "2026-12-03T00:00:00.000Z"
-  },
-  {
-   "id": "e0690262ea",
-   "titel": "Kaassassuk søger projektmedarbejdere",
-   "under": "",
-   "firma": "Kaassassuk",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": "2026-12-03",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/kaassassuk-soger-projektmedarbejdere/2455495"
-    },
-    {
-     "navn": "Grønlands Selvstyre",
-     "url": "https://naalakkersuisut.career.emply.com/ad/kaassassuk-suliniummi-peqataasussamik-pissarsiorpoq/ydfih1/da"
-    }
-   ],
-   "titelKl": "Kaassassuk suliniummi peqataasussamik pissarsiorpoq",
-   "set": "2026-12-04T00:00:00.000Z"
-  },
-  {
    "id": "9084e28b28",
    "titel": "Lærer",
    "under": "",
@@ -6032,28 +5521,6 @@
     {
      "navn": "Kommune Kujalleq",
      "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-300"
-    }
-   ],
-   "set": "2026-12-03T00:00:00.000Z"
-  },
-  {
-   "id": "0c598d8a89",
-   "titel": "Regnskabschef",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "kontor",
-   "opslaaet": "2026-12-03",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-302"
     }
    ],
    "set": "2026-12-03T00:00:00.000Z"
@@ -7020,50 +6487,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "b07e6c8067",
-   "titel": "Genopslag - Elektriker søges til Qeqertarsuaq",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Qeqertarsuaq",
-   "kommune": "Qeqertalik",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-174"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "651f49db1f",
-   "titel": "Ground Equipment Technician til Ilulissat",
-   "under": "",
-   "firma": "Air Greenland",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": null,
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Air Greenland",
-     "url": "https://airgreenland.recruiting.mindkey-app.com/da-DK/vacancy/2026-094"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "e4f825f2c6",
    "titel": "Handyman til teknisk afdeling",
    "under": "",
@@ -7284,28 +6707,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "2f81dc77d3",
-   "titel": "Pædagog til Vuggestue Uiloq",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1353-26"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "b8fa037ba9",
    "titel": "Sensoroperatør",
    "under": "",
@@ -7345,28 +6746,6 @@
     {
      "navn": "Brøndum Grønland",
      "url": "https://brondum.gl/job/servicemontoer-til-nuuk/"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "01e18b6c9d",
-   "titel": "Souschef til Kammagiit i Nuuk",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": null,
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1349-26"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
@@ -7708,28 +7087,6 @@
    "set": "2026-11-27T00:00:00.000Z"
   },
   {
-   "id": "f711324561",
-   "titel": "A/C-fuldmægtig til Sekretariatet i Kommune Kujalleq",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "kontor",
-   "opslaaet": "2026-11-26",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-293"
-    }
-   ],
-   "set": "2026-11-26T00:00:00.000Z"
-  },
-  {
    "id": "8cd29e29f4",
    "titel": "Kommune Qeqertalik søger en forstander til Alderdoms- og Plejehjemmet i Aasiaat",
    "under": "",
@@ -7794,28 +7151,6 @@
     }
    ],
    "set": "2026-11-26T00:00:00.000Z"
-  },
-  {
-   "id": "346bd68fed",
-   "titel": "Delikatessemedarbejder i Pisiffik Aasiaat",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Aasiaat",
-   "kommune": "Qeqertalik",
-   "branche": "handel",
-   "opslaaet": "2026-11-25",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261113"
-    }
-   ],
-   "set": "2026-11-25T00:00:00.000Z"
   },
   {
    "id": "aae095c55b",
@@ -7883,72 +7218,6 @@
     }
    ],
    "set": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "id": "8d7dbc5a62",
-   "titel": "AC-fuldmægtig til Sekretariatet i Kommune Kujalleq",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "kontor",
-   "opslaaet": "2026-11-24",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-289"
-    }
-   ],
-   "set": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "id": "a33ad2e509",
-   "titel": "Chef for Compliance og Jura Kommune Kujalleq søger en stærk og handlekraftig leder",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "kontor",
-   "opslaaet": "2026-11-24",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-287"
-    }
-   ],
-   "set": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "id": "acc33efc43",
-   "titel": "Kommune Kujalleq søger en Bygde- og udviklingskoordinator",
-   "under": "",
-   "firma": "Kommune Kujalleq",
-   "by": "",
-   "kommune": "Kujalleq",
-   "branche": "kontor",
-   "opslaaet": "2026-11-24",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommune Kujalleq",
-     "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-288"
-    }
-   ],
-   "set": "2026-11-24T00:00:00.000Z"
   },
   {
    "id": "394f10c372",
@@ -8549,28 +7818,6 @@
    "set": "2026-11-06T00:00:00.000Z"
   },
   {
-   "id": "47b211948a",
-   "titel": "Caféerta i Sarfaarsuit Center søger nye cafémedarbejdere",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "hotel",
-   "opslaaet": "2026-11-05",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261105"
-    }
-   ],
-   "set": "2026-11-05T00:00:00.000Z"
-  },
-  {
    "id": "37c2134681",
    "titel": "RAN Driftskonsulent",
    "under": "",
@@ -8642,94 +7889,6 @@
     }
    ],
    "set": "2026-11-03T00:00:00.000Z"
-  },
-  {
-   "id": "6e700c93e8",
-   "titel": "ILVA i Sarfaarsuit Center søger salgsleder",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "handel",
-   "opslaaet": "2026-11-02",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261104"
-    }
-   ],
-   "set": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "id": "eb5e57ce9c",
-   "titel": "JYSK i Sarfaarsuit Center søger 2 salgsledere",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "handel",
-   "opslaaet": "2026-11-02",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261103"
-    }
-   ],
-   "set": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "id": "2a1563969c",
-   "titel": "Pisiffik Sarfaarsuit Center søger salgsleder til Kolonial",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "handel",
-   "opslaaet": "2026-11-02",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261107"
-    }
-   ],
-   "set": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "id": "4ab3d7f231",
-   "titel": "Pisiffik Sarfaarsuit søger Salgsleder til Køl, Frugt & Grønt",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "handel",
-   "opslaaet": "2026-11-02",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261106"
-    }
-   ],
-   "set": "2026-11-02T00:00:00.000Z"
   },
   {
    "id": "7ade64b459",
@@ -8940,28 +8099,6 @@
    "set": "2026-10-22T00:00:00.000Z"
   },
   {
-   "id": "0e522d5f4f",
-   "titel": "Salgsmedarbejder søges til Sunset Boulevard Qinngorput",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "handel",
-   "opslaaet": "2026-10-22",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261019"
-    }
-   ],
-   "set": "2026-10-22T00:00:00.000Z"
-  },
-  {
    "id": "d3809bfa56",
    "titel": "Afdelingsleder til ABC – Angerlarsimaffik Neriusaaq",
    "under": "Neriusaaq i Maniitsoq søger en engageret afdelingsleder",
@@ -9035,50 +8172,6 @@
     }
    ],
    "set": "2026-10-19T00:00:00.000Z"
-  },
-  {
-   "id": "5b92386497",
-   "titel": "Sundhedshjælper til QUPANUK i Sisimiut",
-   "under": "",
-   "firma": "Qeqqata Kommunia",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "sundhed",
-   "opslaaet": "2026-10-15",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Qeqqata Kommunia",
-     "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-148"
-    }
-   ],
-   "set": "2026-10-15T00:00:00.000Z"
-  },
-  {
-   "id": "1735aa4f03",
-   "titel": "Burger King Sarfaarsuit Center søger restaurantmedarbejdere til deltid & fuldtid",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "",
-   "kommune": "",
-   "branche": "hotel",
-   "opslaaet": "2026-10-14",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": true,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20261016"
-    }
-   ],
-   "set": "2026-10-14T00:00:00.000Z"
   },
   {
    "id": "7ba32c0590",
@@ -9513,28 +8606,6 @@
     }
    ],
    "set": "2026-09-24T00:00:00.000Z"
-  },
-  {
-   "id": "e558db5d5f",
-   "titel": "Skoleleder søges til Sarfannguit Atuarfia",
-   "under": "",
-   "firma": "Qeqqata Kommunia",
-   "by": "Sarfannguit",
-   "kommune": "Qeqqata",
-   "branche": "skole",
-   "opslaaet": "2026-09-23",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Qeqqata Kommunia",
-     "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-140"
-    }
-   ],
-   "set": "2026-09-23T00:00:00.000Z"
   },
   {
    "id": "e09b3889c0",
@@ -10076,28 +9147,6 @@
     }
    ],
    "set": "2026-08-12T00:00:00.000Z"
-  },
-  {
-   "id": "6ba5524d7b",
-   "titel": "Genopslag: Bagermester til moderne Centralbageri i Nuuk",
-   "under": "",
-   "firma": "Pisiffik",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "hotel",
-   "opslaaet": "2026-08-05",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Pisiffik",
-     "url": "https://mkjobpisiffik.azurewebsites.net/da-dk/Details.aspx?VID=20260611"
-    }
-   ],
-   "set": "2026-08-05T00:00:00.000Z"
   },
   {
    "id": "81b6dc9a64",
@@ -10865,28 +9914,6 @@
     }
    ],
    "set": "2026-05-29T00:00:00.000Z"
-  },
-  {
-   "id": "c34b92dfa5",
-   "titel": "Sundhedassistenter til QUPANUK i Sisimiut",
-   "under": "",
-   "firma": "Qeqqata Kommunia",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "sundhed",
-   "opslaaet": "2026-05-26",
-   "frist": "2026-12-31",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Qeqqata Kommunia",
-     "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-092"
-    }
-   ],
-   "set": "2026-05-26T00:00:00.000Z"
   },
   {
    "id": "92473aa0aa",
