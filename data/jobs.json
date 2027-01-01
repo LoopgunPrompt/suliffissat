@@ -1,5 +1,5 @@
 {
- "hentet": "2027-01-01T02:17:01.038Z",
+ "hentet": "2027-01-01T03:01:37.948Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -153,6 +153,226 @@
   }
  ],
  "jobs": [
+  {
+   "id": "da7bc74c8e",
+   "titel": "Dronning Ingridip Peqqissaavianut (DIS-imut) meeraaqqerisoq/peqqissaasoq inuttassarsiugaavoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-05",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-867-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "e694fae3c4",
+   "titel": "Dronning Ingridip Peqqissaavianut (DIS-imut) meeraaqqerisumut taartissarsiuineq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-04",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-866-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "00136ccc43",
+   "titel": "Fysioterapeut til en stilling som udviklingskonsulent søges",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "",
+   "kommune": "",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-04",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-775-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "6fa2b8e1ae",
+   "titel": "Kalaallit Nunaanni Inuunerissaavik Steno ph.d.-mik ilinniartussarsiorpoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "",
+   "kommune": "",
+   "branche": "skole",
+   "opslaaet": null,
+   "frist": "2027-01-04",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-855-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "64fb38bb03",
+   "titel": "Post-Introduktionsstilling i Gynækologi/Obstetrik på Kirurgisk Område",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-795-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "dc8b91b6f0",
+   "titel": "Sisimiuni Nunap immikkoortuani napparsimmavik sinitsitsisartutut peqqissaasussarsiorpoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Sisimiut",
+   "kommune": "Qeqqata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-814-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "555b83269f",
+   "titel": "Sygeplejerske til K1 afdeling på Dronning Ingrids Hospital",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-04",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-860-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "3ffc119213",
+   "titel": "Sygeplejersker til den nyoprettede Børne- og Ungeafdeling Miki-Suluk på Dronning Ingrids Hospital",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-03",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-812-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "038a6272ca",
+   "titel": "Uummannami Peqqissaavik peqqissaasussarsiorpoq",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Uummannaq",
+   "kommune": "Avannaata",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-476-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
+  {
+   "id": "b36a2edc29",
+   "titel": "Vi søger en Teknisk Chef til stilling på Dronning Ingrids Hospital",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-03",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-845-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-01T03:01:37.938Z"
+  },
   {
    "id": "fc56c433b9",
    "titel": "Kommunikationspartner til Operations & Safety",
