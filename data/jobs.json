@@ -1,5 +1,5 @@
 {
- "hentet": "2027-01-02T01:05:36.769Z",
+ "hentet": "2027-01-02T02:01:11.078Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -8,17 +8,17 @@
   },
   {
    "navn": "SJOB",
-   "antal": 75,
+   "antal": 69,
    "ok": true
   },
   {
    "navn": "Kommuneqarfik Sermersooq",
-   "antal": 58,
+   "antal": 52,
    "ok": true
   },
   {
    "navn": "Avannaata Kommunia",
-   "antal": 7,
+   "antal": 6,
    "ok": true
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "navn": "Nukissiorfiit",
-   "antal": 9,
+   "antal": 8,
    "ok": true
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "navn": "Greenland Airports",
-   "antal": 11,
+   "antal": 8,
    "ok": true
   },
   {
@@ -242,50 +242,6 @@
    "set": "2027-01-01T03:01:37.938Z"
   },
   {
-   "id": "64fb38bb03",
-   "titel": "Post-Introduktionsstilling i Gynækologi/Obstetrik på Kirurgisk Område",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-795-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2027-01-01T03:01:37.938Z"
-  },
-  {
-   "id": "dc8b91b6f0",
-   "titel": "Sisimiuni Nunap immikkoortuani napparsimmavik sinitsitsisartutut peqqissaasussarsiorpoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Sisimiut",
-   "kommune": "Qeqqata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-814-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2027-01-01T03:01:37.938Z"
-  },
-  {
    "id": "555b83269f",
    "titel": "Sygeplejerske til K1 afdeling på Dronning Ingrids Hospital",
    "under": "",
@@ -325,28 +281,6 @@
     {
      "navn": "Sundhedsvæsenet",
      "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-812-suliffeqarfik-nassuiaataa"
-    }
-   ],
-   "set": "2027-01-01T03:01:37.938Z"
-  },
-  {
-   "id": "038a6272ca",
-   "titel": "Uummannami Peqqissaavik peqqissaasussarsiorpoq",
-   "under": "",
-   "firma": "Sundhedsvæsenet",
-   "by": "Uummannaq",
-   "kommune": "Avannaata",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Sundhedsvæsenet",
-     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-476-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2027-01-01T03:01:37.938Z"
@@ -4206,28 +4140,6 @@
    "set": "2026-12-16T00:00:00.000Z"
   },
   {
-   "id": "3a1cddaf90",
-   "titel": "En pædagog søges til AKO Neriusaaq",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1314-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
    "id": "87ef5293a0",
    "titel": "Fisk og Skalddyrsafdelingen ved Grønlands Naturinstitut søger en programkoordinator",
    "under": "",
@@ -4253,50 +4165,6 @@
    ],
    "titelKl": "Pinngortitaleriffik Pilersaarusiornermi ataqatigiissaarisartussamik pissarsiorpoq",
    "set": "2026-12-15T00:00:00.000Z"
-  },
-  {
-   "id": "aae6a742f7",
-   "titel": "Integreret daginstution Qivioq søger en socialhjælper",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1318-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "7421ba839a",
-   "titel": "Ippiarsuk søger Sundhedsassistent",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1316-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "a29b257024",
@@ -4344,28 +4212,6 @@
     {
      "navn": "Nukissiorfiit",
      "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-177"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "e61d227f95",
-   "titel": "To Pædagoger til AKO Miniklub Qinngorput",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1312-26"
     }
    ],
    "set": "2026-12-14T00:00:00.000Z"
@@ -4527,28 +4373,6 @@
    "set": "2026-12-11T00:00:00.000Z"
   },
   {
-   "id": "6a672f5ee3",
-   "titel": "Kommunikationsmedarbejder",
-   "under": "",
-   "firma": "Avannaata Kommunia",
-   "by": "",
-   "kommune": "Avannaata",
-   "branche": "teknik",
-   "opslaaet": "2026-12-11",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Avannaata Kommunia",
-     "url": "https://www.avannaata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=11122026-1"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
    "id": "6bed402ae4",
    "titel": "Koordinator til Inussuk i Fængslet i Nuuk",
    "under": "",
@@ -4651,28 +4475,6 @@
    ],
    "titelKl": "Ilinniartunut Aqqutissiuisumik pissarsiorneq",
    "set": "2026-12-17T00:00:00.000Z"
-  },
-  {
-   "id": "53315caffa",
-   "titel": "Teamleder til el-distribution og varmeforsyning i Uummannaq",
-   "under": "",
-   "firma": "Nukissiorfiit",
-   "by": "Uummannaq",
-   "kommune": "Avannaata",
-   "branche": "teknik",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Nukissiorfiit",
-     "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-176"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "91b7c9bad1",
@@ -5339,28 +5141,6 @@
    "set": "2026-12-07T00:00:00.000Z"
   },
   {
-   "id": "39c277326d",
-   "titel": "Mittarfik Qaqortoq søger terminalarbejdere",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-07",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=199-2026"
-    }
-   ],
-   "set": "2026-12-07T00:00:00.000Z"
-  },
-  {
    "id": "fdb612f78c",
    "titel": "Murer",
    "under": "Murer / Qammaasoq",
@@ -5571,35 +5351,14 @@
    "set": "2026-12-09T00:00:00.000Z"
   },
   {
-   "id": "968cfbe521",
-   "titel": "GENOPSLAG: konsulent til Regnskabsafdelingen i Ilulissat",
-   "under": "",
-   "firma": "Avannaata Kommunia",
-   "by": "Ilulissat",
-   "kommune": "Avannaata",
-   "branche": "kontor",
-   "opslaaet": "2026-12-03",
-   "frist": null,
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/genopslag-konsulent-til-regnskabsafdelingen-i-ilulissat/2454748"
-    }
-   ],
-   "set": "2026-12-03T00:00:00.000Z"
-  },
-  {
    "id": "b891522446",
    "titel": "Grønlands Naturinstitut søger en Forsker til optællinger af pattedyr-bestande",
    "under": "",
+   "titelKl": "Pinngortitaleriffik miluumasut kisinneqartarnissaannut ilisimatusartussarsiorpoq",
    "firma": "Grønlands Naturinstitut",
    "by": "Nuuk",
    "kommune": "Sermersooq",
-   "branche": "handel",
+   "branche": "kontor",
    "opslaaet": "2026-12-03",
    "frist": "2027-01-07",
    "bolig": false,
@@ -5608,15 +5367,10 @@
    "midlertidig": false,
    "kilder": [
     {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/gronlands-naturinstitut-soger-en-forsker-til-optaellinger-af-pattedyr-bestande/2455123"
-    },
-    {
      "navn": "Grønlands Selvstyre",
      "url": "https://naalakkersuisut.career.emply.com/ad/pinngortitaleriffik-miluumasut-kisinneqartarnissaannut-ilisimatusartussarsiorpoq/zzys0b/da"
     }
    ],
-   "titelKl": "Pinngortitaleriffik miluumasut kisinneqartarnissaannut ilisimatusartussarsiorpoq",
    "set": "2026-12-03T00:00:00.000Z"
   },
   {
@@ -5749,6 +5503,7 @@
    "id": "f05781d80f",
    "titel": "MIO søger projektleder til landsdækkende forældreundersøgelse",
    "under": "",
+   "titelKl": "MIO nuna tamakkerlugu angajoqqaat pillugit misissuinissamut aqutsisussarsiorpoq",
    "firma": "MIO",
    "by": "Nuuk",
    "kommune": "Sermersooq",
@@ -5761,38 +5516,11 @@
    "midlertidig": false,
    "kilder": [
     {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/mio-soger-projektleder-til-landsdaekkende-foraeldreundersogelse/2454811"
-    },
-    {
      "navn": "Grønlands Selvstyre",
      "url": "https://naalakkersuisut.career.emply.com/ad/mio-nuna-tamakkerlugu-angajoqqaat-pillugit-misissuinissamut-aqutsisussarsiorpoq/lfeemv/da"
     }
    ],
-   "titelKl": "MIO nuna tamakkerlugu angajoqqaat pillugit misissuinissamut aqutsisussarsiorpoq",
    "set": "2026-12-03T00:00:00.000Z"
-  },
-  {
-   "id": "dee4732590",
-   "titel": "Port Agent søges hos Eimskip Greenland Agency i Nuuk!",
-   "under": "",
-   "firma": "Eimskip",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "handel",
-   "opslaaet": "2026-12-02",
-   "frist": null,
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/port-agent-soges-hos-eimskip-greenland-agency-i-nuuk/2454522"
-    }
-   ],
-   "set": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "1a6c132d1b",
@@ -5828,19 +5556,15 @@
    "under": "",
    "firma": "Air Greenland",
    "by": "",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-02",
+   "kommune": "",
+   "branche": "kontor",
+   "opslaaet": null,
    "frist": null,
    "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "SJOB",
-     "url": "https://www.sjob.gl/job-dk/technical-purchaser-supervisor/2454254"
-    },
     {
      "navn": "Air Greenland",
      "url": "https://airgreenland.recruiting.mindkey-app.com/da-DK/vacancy/2026-086"
@@ -6719,28 +6443,6 @@
    "set": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "3820278c3f",
-   "titel": "Kangillinnguit Atuarfiat søger rådgivningslærer for specialklasser",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1315-26"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "id": "59b1ff32f2",
    "titel": "Kok søges til Brasserie Ulo",
    "under": "",
@@ -6758,28 +6460,6 @@
     {
      "navn": "World of Greenland",
      "url": "https://www.worldofgreenland.com/kok-brasserie-ulo"
-    }
-   ],
-   "set": "2026-11-29T00:00:00.000Z"
-  },
-  {
-   "id": "8a1ed1de0a",
-   "titel": "Konsulent til Majoriaq Tasiilaq",
-   "under": "",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Tasiilaq",
-   "kommune": "Sermersooq",
-   "branche": "kontor",
-   "opslaaet": null,
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1317-26"
     }
    ],
    "set": "2026-11-29T00:00:00.000Z"
@@ -7320,28 +7000,6 @@
    "set": "2026-11-25T00:00:00.000Z"
   },
   {
-   "id": "152f925202",
-   "titel": "Securitymedarbejder søges til lufthavn Kangerlussuaq",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Kangerlussuaq",
-   "kommune": "Qeqqata",
-   "branche": "sikkerhed",
-   "opslaaet": "2026-11-25",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=195-2026"
-    }
-   ],
-   "set": "2026-11-25T00:00:00.000Z"
-  },
-  {
    "id": "7d226ed420",
    "titel": "Unnuarsiortoq",
    "under": "Nuummi Unnuakkut sulisussamik Receptionistissarsiorpoq",
@@ -7737,28 +7395,6 @@
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-168"
-    }
-   ],
-   "set": "2026-11-12T00:00:00.000Z"
-  },
-  {
-   "id": "429026aa90",
-   "titel": "Lufthavnschef til Nuuk Lufthavn",
-   "under": "",
-   "firma": "Greenland Airports, Mittarfeqarfiit",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-11-12",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "Greenland Airports",
-     "url": "https://www.airports.gl/vacancy/?vacancyId=187-2026"
     }
    ],
    "set": "2026-11-12T00:00:00.000Z"
