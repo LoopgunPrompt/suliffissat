@@ -1,5 +1,5 @@
 {
- "hentet": "2027-01-02T02:01:11.078Z",
+ "hentet": "2027-01-02T02:54:44.170Z",
  "kilder": [
   {
    "navn": "suli.gl",
@@ -153,6 +153,50 @@
   }
  ],
  "jobs": [
+  {
+   "id": "c2656ee719",
+   "titel": "Kalaallit Nunaata kujammut isuani timimik pillorissaasutut atorfik!",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "Qaqortoq",
+   "kommune": "Kujalleq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-08",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-849-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-02T02:54:44.161Z"
+  },
+  {
+   "id": "88841fe282",
+   "titel": "Socialfaglig medarbejder med administrative funktioner søges til Det grønlandske Patienthjem",
+   "under": "",
+   "firma": "Sundhedsvæsenet",
+   "by": "",
+   "kommune": "",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-07",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-828-suliffeqarfik-nassuiaataa"
+    }
+   ],
+   "set": "2027-01-02T02:54:44.161Z"
+  },
   {
    "id": "da7bc74c8e",
    "titel": "Dronning Ingridip Peqqissaavianut (DIS-imut) meeraaqqerisoq/peqqissaasoq inuttassarsiugaavoq",
@@ -3295,6 +3339,10 @@
     {
      "navn": "SJOB",
      "url": "https://www.sjob.gl/job-dk/driftsleder-til-ilulissat-regionssygehus/2459441"
+    },
+    {
+     "navn": "Sundhedsvæsenet",
+     "url": "https://peqqik.gl/kl-gl/suliffissarsiorit/26-869-suliffeqarfik-nassuiaataa"
     }
    ],
    "set": "2026-12-16T00:00:00.000Z"
