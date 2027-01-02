@@ -1,9 +1,9 @@
 {
- "hentet": "2027-01-01T23:42:35.677Z",
+ "hentet": "2027-01-02T01:05:36.769Z",
  "kilder": [
   {
    "navn": "suli.gl",
-   "antal": 191,
+   "antal": 175,
    "ok": true
   },
   {
@@ -2706,28 +2706,6 @@
    "set": "2026-12-18T00:00:00.000Z"
   },
   {
-   "id": "feb030b657",
-   "titel": "Rørmontør",
-   "under": "Rørmontør til GIP Industrial Contractors Ltd Greenland",
-   "firma": "GIP Industrial Contractors Greenland",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "teknik",
-   "opslaaet": "2026-12-18",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/roermontoer-7215c9f8/"
-    }
-   ],
-   "set": "2026-12-18T00:00:00.000Z"
-  },
-  {
    "id": "b4f299d0f2",
    "titel": "Servicemedarbejder",
    "under": "",
@@ -4228,6 +4206,28 @@
    "set": "2026-12-16T00:00:00.000Z"
   },
   {
+   "id": "3a1cddaf90",
+   "titel": "En pædagog søges til AKO Neriusaaq",
+   "under": "",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "",
+   "kommune": "Sermersooq",
+   "branche": "skole",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1314-26"
+    }
+   ],
+   "set": "2026-12-14T00:00:00.000Z"
+  },
+  {
    "id": "87ef5293a0",
    "titel": "Fisk og Skalddyrsafdelingen ved Grønlands Naturinstitut søger en programkoordinator",
    "under": "",
@@ -4255,6 +4255,50 @@
    "set": "2026-12-15T00:00:00.000Z"
   },
   {
+   "id": "aae6a742f7",
+   "titel": "Integreret daginstution Qivioq søger en socialhjælper",
+   "under": "",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1318-26"
+    }
+   ],
+   "set": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "id": "7421ba839a",
+   "titel": "Ippiarsuk søger Sundhedsassistent",
+   "under": "",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "",
+   "kommune": "Sermersooq",
+   "branche": "sundhed",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1316-26"
+    }
+   ],
+   "set": "2026-12-14T00:00:00.000Z"
+  },
+  {
    "id": "a29b257024",
    "titel": "IT-supporter",
    "under": "",
@@ -4272,118 +4316,6 @@
     {
      "navn": "Kommune Kujalleq",
      "url": "https://www.kujalleq.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-309"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "3a1cddaf90",
-   "titel": "Pædagog",
-   "under": "En pædagog søges til AKO Neriusaaq",
-   "titelKl": "Perorsaasoq",
-   "underKl": "Perorsaasoq AKO Neriusaaq-mut pissarsiariumaneqarpoq",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": "2026-12-14",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/paedagog-5d13b6e9/"
-    },
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1314-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "e61d227f95",
-   "titel": "Pædagog",
-   "under": "To Pædagoger til AKO Miniklub Qinngorput",
-   "titelKl": "Perorsaasoq",
-   "underKl": "AKO Miniklub Qinngutsinni Perorsaasunik marlunnik pissarsiorpoq",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": "2026-12-14",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/paedagog-0920dc1b/"
-    },
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1312-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "aae6a742f7",
-   "titel": "Socialhjælper",
-   "under": "Integreret daginstution Qivioq søger en socialhjælper",
-   "titelKl": "Isumaginninnermi ikiorti",
-   "underKl": "Akuleriinnik meeraateqarfik Qivioq inunnnnik isumanginninnermi ikiortimik pissarsiorpoq",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": "2026-12-14",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/socialhjaelper-fbcf0adb/"
-    },
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1318-26"
-    }
-   ],
-   "set": "2026-12-14T00:00:00.000Z"
-  },
-  {
-   "id": "7421ba839a",
-   "titel": "Sundhedsassistent",
-   "under": "Ippiarsuk søger Sundhedsassistent",
-   "titelKl": "Sundhedsassitent-i",
-   "underKl": "Ippiarsuk Sundhedsassistent-imik pissarsiorpoq",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "sundhed",
-   "opslaaet": "2026-12-14",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/sundhedsassistent-f358345d/"
-    },
-    {
-     "navn": "Kommuneqarfik Sermersooq",
-     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1316-26"
     }
    ],
    "set": "2026-12-14T00:00:00.000Z"
@@ -4412,6 +4344,28 @@
     {
      "navn": "Nukissiorfiit",
      "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-177"
+    }
+   ],
+   "set": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "id": "e61d227f95",
+   "titel": "To Pædagoger til AKO Miniklub Qinngorput",
+   "under": "",
+   "firma": "Kommuneqarfik Sermersooq",
+   "by": "Nuuk",
+   "kommune": "Sermersooq",
+   "branche": "skole",
+   "opslaaet": null,
+   "frist": "2027-01-01",
+   "bolig": false,
+   "laerling": false,
+   "deltid": false,
+   "midlertidig": false,
+   "kilder": [
+    {
+     "navn": "Kommuneqarfik Sermersooq",
+     "url": "https://mkjobsermersooq.azurewebsites.net/da-dk/Details.aspx?VID=1312-26"
     }
    ],
    "set": "2026-12-14T00:00:00.000Z"
@@ -4644,30 +4598,6 @@
    "set": "2026-12-14T00:00:00.000Z"
   },
   {
-   "id": "2c0fe989bb",
-   "titel": "Rådgivningslærer",
-   "under": "Rådgivningslærer for specialklasse til Kangillinnguit Skolen",
-   "titelKl": "Immikkut atuartitsinermi siunnersorti",
-   "underKl": "Kangillinnguit Atuarfiani immikkut atuartitsinermi siunnersorti pissarsiariumaneqarpoq",
-   "firma": "Kommuneqarfik Sermersooq",
-   "by": "Nuuk",
-   "kommune": "Sermersooq",
-   "branche": "skole",
-   "opslaaet": "2026-12-11",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/raadgivningslaerer-bd869ade/"
-    }
-   ],
-   "set": "2026-12-11T00:00:00.000Z"
-  },
-  {
    "id": "ca7ddc0b50",
    "titel": "Studentermedhjælper",
    "under": "Studentermedhjælper til Staben for Velfærd og Arbejdsmarked",
@@ -4725,24 +4655,18 @@
   {
    "id": "53315caffa",
    "titel": "Teamleder til el-distribution og varmeforsyning i Uummannaq",
-   "under": "Bliv en del af et team hos Nukissiorfiit Uummannaq",
-   "titelKl": "Uummannami Suleqatigiinni aqutsisoq innaallagissamik agguaassinermut kiassarnermillu pilersuinermut",
-   "underKl": "Nukissiorfiit Uummannami suleqatigiit ilagilissavatit",
+   "under": "",
    "firma": "Nukissiorfiit",
    "by": "Uummannaq",
    "kommune": "Avannaata",
    "branche": "teknik",
-   "opslaaet": "2026-12-11",
+   "opslaaet": null,
    "frist": "2027-01-01",
-   "bolig": true,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/teamleder-til-el-distribution-og-varmeforsyning-i-uummannaq-0af5aeb8/"
-    },
     {
      "navn": "Nukissiorfiit",
      "url": "https://nukissiorfiit.recruiting.mindkey-app.com/da-DK/vacancy/26-176"
@@ -7696,25 +7620,19 @@
   },
   {
    "id": "ff66a830b8",
-   "titel": "Arbejdskraft til integreret institution Nuniaffik",
-   "under": "Integreret institution Nuniaffik Sisimiut",
-   "titelKl": "Akuleriisitsilluni meeqqerivimmut Nuniaffik-mut sulisunik pissarsiorpoq",
-   "underKl": "Akuleriisitsilluni meeqqerivik Nuniaffik",
+   "titel": "Arbejdskraft til integreret institution Nuniaffik Sisimiut",
+   "under": "",
    "firma": "Qeqqata Kommunia",
    "by": "Sisimiut",
    "kommune": "Qeqqata",
    "branche": "skole",
    "opslaaet": "2026-11-17",
-   "frist": "2027-01-01",
-   "bolig": true,
+   "frist": null,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/arbejdskraft-til-integreret-institution-nuniaffik-fc2e35f4/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-169"
@@ -8801,25 +8719,19 @@
   },
   {
    "id": "649765f802",
-   "titel": "Sisimiut søger arbejdskraft til integreret institution Sisimiut",
-   "under": "Sisimiut søger arbejdskraft til integreret institutioner",
-   "titelKl": "Akuleriisitsilluni meeqqerivinnut aalinagersimasunut socilahjælperinik pissarsiorpoq",
-   "underKl": "Akuleriisitsilluni meeqqerivinnut aalinagersimasunut socilahjælperinik pissarsiorpoq",
+   "titel": "Arbejdskraft til integreret institution Nuka Sisimiut",
+   "under": "",
    "firma": "Qeqqata Kommunia",
    "by": "Sisimiut",
    "kommune": "Qeqqata",
    "branche": "skole",
    "opslaaet": "2026-09-24",
-   "frist": "2027-01-01",
-   "bolig": true,
+   "frist": null,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/sisimiut-soeger-arbejdskraft-til-integreret-institution-sisimiut-1a2b0262/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-141"
@@ -8874,94 +8786,6 @@
     }
    ],
    "set": "2026-09-18T00:00:00.000Z"
-  },
-  {
-   "id": "e3e31dc73c",
-   "titel": "Welder/Svejser",
-   "under": "Svejser til GIP Industrial Contractors Ltd Greenland",
-   "firma": "GIP Industrial Contractors Greenland",
-   "by": "Nanortalik",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-09-18",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/weldersvejser-d922bdb2/"
-    }
-   ],
-   "set": "2026-09-18T00:00:00.000Z"
-  },
-  {
-   "id": "8cb1308595",
-   "titel": "Electrician",
-   "under": "Electrician for GIP Industrial Contractors Ltd Greenland",
-   "firma": "GIP Industrial Contractors Greenland",
-   "by": "Nanortalik",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-09-17",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/electrician-0221c4d9/"
-    }
-   ],
-   "set": "2026-09-17T00:00:00.000Z"
-  },
-  {
-   "id": "63cdec060b",
-   "titel": "Ironworker",
-   "under": "Ironworker for GIP Industrial Contractors Ltd Greenland",
-   "firma": "GIP Industrial Contractors Greenland",
-   "by": "Nanortalik",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-09-17",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/ironworker-2527d6bc/"
-    }
-   ],
-   "set": "2026-09-17T00:00:00.000Z"
-  },
-  {
-   "id": "0a762ac5a8",
-   "titel": "Millwright",
-   "under": "Millwright for GIP Industrial Contractors Ltd Greenland",
-   "firma": "GIP Industrial Contractors Greenland",
-   "by": "Nanortalik",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-09-17",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/millwright-2c80b26e/"
-    }
-   ],
-   "set": "2026-09-17T00:00:00.000Z"
   },
   {
    "id": "3a93d0de4e",
@@ -9145,23 +8969,17 @@
    "id": "f8a698f3f8",
    "titel": "Ernæringshjælper til Angerlarsimaffik Neriusaaq",
    "under": "",
-   "titelKl": "Ernæringshjælperimik pissarsiorpoq Angerlarsimaffik Neriusaaq",
-   "underKl": "Ernæringshjælperissarsiorpoq Angerlarsimaffik Neriusaaq",
    "firma": "Qeqqata Kommunia",
    "by": "Maniitsoq",
    "kommune": "Qeqqata",
    "branche": "hotel",
    "opslaaet": "2026-09-02",
-   "frist": "2027-01-01",
-   "bolig": true,
+   "frist": null,
+   "bolig": false,
    "laerling": false,
    "deltid": false,
    "midlertidig": false,
    "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/ernaeringshjaelper-til-angerlarsimaffik-neriusaaq-ddffef00/"
-    },
     {
      "navn": "Qeqqata Kommunia",
      "url": "https://www.qeqqata.gl/ledige-stillinger/stillingsopslag/?sc_lang=dk&VID=26-134"
@@ -9770,28 +9588,6 @@
    "set": "2026-07-02T00:00:00.000Z"
   },
   {
-   "id": "8e27a16ce9",
-   "titel": "Operatør på forarbejdningsanlæg",
-   "under": "Operatør på forarbejdningsanlæg, Nalunaq Guldmine",
-   "firma": "Nalunaq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-07-02",
-   "frist": "2027-01-01",
-   "bolig": false,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/operatoer-paa-forarbejdningsanlaeg-a9d0ccf7/"
-    }
-   ],
-   "set": "2026-07-02T00:00:00.000Z"
-  },
-  {
    "id": "f326881cb9",
    "titel": "Kunne du tænke dig at arbejde på et specielt sted som Pituffik der er amerikansk militærbase, hvor der er mange forskellige nationaliteter",
    "under": "Vi søger Lagerlærlinge",
@@ -9833,28 +9629,6 @@
     {
      "navn": "suli.gl",
      "url": "https://suli.gl/da/find-job/elektriker-2271c3e7/"
-    }
-   ],
-   "set": "2026-06-30T00:00:00.000Z"
-  },
-  {
-   "id": "67829f4231",
-   "titel": "Minearbejder",
-   "under": "Minearbejder, Nalunaq Guldmine",
-   "firma": "Nalunaq",
-   "by": "Qaqortoq",
-   "kommune": "Kujalleq",
-   "branche": "teknik",
-   "opslaaet": "2026-06-30",
-   "frist": "2027-01-01",
-   "bolig": true,
-   "laerling": false,
-   "deltid": false,
-   "midlertidig": false,
-   "kilder": [
-    {
-     "navn": "suli.gl",
-     "url": "https://suli.gl/da/find-job/minearbejder-4a538501/"
     }
    ],
    "set": "2026-06-30T00:00:00.000Z"
